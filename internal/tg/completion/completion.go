@@ -232,7 +232,7 @@ func identifierRest(tokens hclsyntax.Tokens, document string, offset int) string
 }
 
 // inLocals reports whether pos is in a locals block of indexed.
-func inLocals(indexed *ast.IndexedAST, pos hcl.Pos) bool {
+func inLocals(indexed *ast.IndexedAST, pos protocol.Position) bool {
 	if indexed == nil {
 		return false
 	}
@@ -250,7 +250,7 @@ func inLocals(indexed *ast.IndexedAST, pos hcl.Pos) bool {
 const placeholder = "_"
 
 // declaredByFor reports whether a for expression of document declares name for the reference from pos to offset.
-func declaredByFor(l logger.Logger, document, name string, pos hcl.Pos, offset int) bool {
+func declaredByFor(l logger.Logger, document, name string, pos protocol.Position, offset int) bool {
 	indexed, err := ast.ParseHCLFile("", []byte(document[:offset]+placeholder+document[offset:]))
 	if err != nil {
 		l.Debug("Parsing the document for completion", "error", err)
@@ -284,7 +284,12 @@ func fieldCompletions(
 	}
 
 	root, ok := rootAt(tokens, offset-len(prefix))
-	if !ok || declaredByFor(l, s.Document, variable.Name, root.Range.Start, offset) {
+	if !ok {
+		return completions
+	}
+
+	rootPos := ast.FromHCLPos(s.Document, root.Range.Start)
+	if declaredByFor(l, s.Document, variable.Name, rootPos, offset) {
 		return completions
 	}
 
@@ -292,7 +297,7 @@ func fieldCompletions(
 	reference.End.Character += uint32(len(utf16.Encode([]rune(identifierRest(tokens, s.Document, offset)))))
 
 	cfg, _ := s.FileType.DocsConfig()
-	locals := inLocals(s.AST, root.Range.Start)
+	locals := inLocals(s.AST, rootPos)
 
 	for _, field := range variableFields[s.FileType] {
 		if !strings.HasPrefix(field, prefix) || locals && slices.Contains(localsExcludedFields, field) {
