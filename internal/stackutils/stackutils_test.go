@@ -1,6 +1,7 @@
 package stackutils_test
 
 import (
+	"path/filepath"
 	"terragrunt-ls/internal/stackutils"
 	"testing"
 
@@ -27,13 +28,20 @@ func TestUnitDirs(t *testing.T) {
 		block    string
 		expected []string
 	}{
-		{name: "generated", block: "generated", expected: []string{"/s/.terragrunt-stack/gen"}},
-		{name: "no_dot_terragrunt_stack false", block: "explicit_false", expected: []string{"/s/.terragrunt-stack/ef"}},
-		{name: "no_dot_terragrunt_stack true", block: "in_place", expected: []string{"/s/ip"}},
+		{name: "generated", block: "generated", expected: []string{filepath.FromSlash("/s/.terragrunt-stack/gen")}},
 		{
-			name:     "enabled instances in declaration order",
-			block:    "expanded",
-			expected: []string{"/s/.terragrunt-stack/app-a", "/s/.terragrunt-stack/app-c"},
+			name:     "no_dot_terragrunt_stack false",
+			block:    "explicit_false",
+			expected: []string{filepath.FromSlash("/s/.terragrunt-stack/ef")},
+		},
+		{name: "no_dot_terragrunt_stack true", block: "in_place", expected: []string{filepath.FromSlash("/s/ip")}},
+		{
+			name:  "enabled instances in declaration order",
+			block: "expanded",
+			expected: []string{
+				filepath.FromSlash("/s/.terragrunt-stack/app-a"),
+				filepath.FromSlash("/s/.terragrunt-stack/app-c"),
+			},
 		},
 		{name: "missing", block: "missing"},
 	}
@@ -71,13 +79,16 @@ func TestStackDirs(t *testing.T) {
 		block    string
 		expected []string
 	}{
-		{name: "generated", block: "generated", expected: []string{"/s/.terragrunt-stack/gen"}},
-		{name: "no_dot_terragrunt_stack true", block: "in_place", expected: []string{"/s/ip"}},
+		{name: "generated", block: "generated", expected: []string{filepath.FromSlash("/s/.terragrunt-stack/gen")}},
+		{name: "no_dot_terragrunt_stack true", block: "in_place", expected: []string{filepath.FromSlash("/s/ip")}},
 		{name: "disabled", block: "disabled"},
 		{
-			name:     "instances in declaration order",
-			block:    "expanded",
-			expected: []string{"/s/.terragrunt-stack/env-a", "/s/.terragrunt-stack/env-b"},
+			name:  "instances in declaration order",
+			block: "expanded",
+			expected: []string{
+				filepath.FromSlash("/s/.terragrunt-stack/env-a"),
+				filepath.FromSlash("/s/.terragrunt-stack/env-b"),
+			},
 		},
 		{name: "missing", block: "missing"},
 	}
