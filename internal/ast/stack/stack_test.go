@@ -5,9 +5,9 @@ import (
 	"terragrunt-ls/internal/ast/stack"
 	"testing"
 
-	"github.com/hashicorp/hcl/v2"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"go.lsp.dev/protocol"
 )
 
 const stackFile = `
@@ -74,7 +74,7 @@ func TestStackAttributes(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			t.Parallel()
 
-			node := indexedAST.FindNodeAt(hcl.Pos{Line: tt.line, Column: tt.col})
+			node := indexedAST.FindNodeAt(protocol.Position{Line: uint32(tt.line - 1), Character: uint32(tt.col - 1)})
 			require.NotNil(t, node)
 
 			got, found := tt.get(node)

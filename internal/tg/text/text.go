@@ -3,6 +3,7 @@ package text
 
 import (
 	"strings"
+	"terragrunt-ls/internal/ast"
 	"unicode/utf16"
 
 	"go.lsp.dev/protocol"
@@ -72,22 +73,7 @@ func cursorLine(document string, position protocol.Position) (int, string, int) 
 
 	line = strings.TrimSuffix(line, "\r")
 
-	return start, line, byteOffset(line, position.Character)
-}
-
-// byteOffset returns the byte offset in line of a UTF-16 character offset, or len(line) past the end of line.
-func byteOffset(line string, character uint32) int {
-	var units uint32
-
-	for i, r := range line {
-		if units >= character {
-			return i
-		}
-
-		units += runeUnits(r)
-	}
-
-	return len(line)
+	return start, line, ast.LineByteOffset(line, position.Character)
 }
 
 func utf16Len(s string) uint32 {

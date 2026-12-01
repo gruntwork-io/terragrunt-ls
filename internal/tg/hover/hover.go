@@ -73,24 +73,24 @@ func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, stri
 		return "", "", false
 	}
 
-	pos := ast.ToHCLPos(position)
+	offset := ast.ByteOffset(st.Document, position)
 
-	for n := st.AST.FindNodeAt(pos); n != nil; n = n.Parent {
+	for n := st.AST.FindNodeAt(position); n != nil; n = n.Parent {
 		switch node := n.Node.(type) {
 		case *hclsyntax.FunctionCallExpr:
-			if contains(node.NameRange, pos) {
+			if node.NameRange.ContainsOffset(offset) {
 				return docs.KindFunction, node.Name, true
 			}
 		case *hclsyntax.Block:
-			if contains(node.TypeRange, pos) && isTopLevel(n) {
+			if node.TypeRange.ContainsOffset(offset) && isTopLevel(n) {
 				return docs.KindBlock, node.Type, true
 			}
 		case *hclsyntax.Attribute:
-			if contains(node.NameRange, pos) && isTopLevel(n) {
+			if node.NameRange.ContainsOffset(offset) && isTopLevel(n) {
 				return docs.KindAttribute, node.Name, true
 			}
 		case *hclsyntax.ScopeTraversalExpr:
-			if name, ok := variableTarget(n, node.Traversal, pos); ok {
+			if name, ok := variableTarget(n, node.Traversal, offset); ok {
 				return docs.KindVariable, name, true
 			}
 		}
@@ -99,14 +99,14 @@ func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, stri
 	return "", "", false
 }
 
-// variableTarget returns the variable, or the variable field, that traversal reads at pos.
-func variableTarget(n *ast.IndexedNode, traversal hcl.Traversal, pos hcl.Pos) (string, bool) {
+// variableTarget returns the variable, or the variable field, that traversal reads at offset.
+func variableTarget(n *ast.IndexedNode, traversal hcl.Traversal, offset int) (string, bool) {
 	name := traversal.RootName()
-	if _, ok := docs.LookupVariable(name); !ok || declaredByFor(n, name, pos) {
+	if _, ok := docs.LookupVariable(name); !ok || declaredByFor(n, name, offset) {
 		return "", false
 	}
 
-	if contains(traversal[0].SourceRange(), pos) {
+	if traversal[0].SourceRange().ContainsOffset(offset) {
 		return name, true
 	}
 
@@ -117,32 +117,23 @@ func variableTarget(n *ast.IndexedNode, traversal hcl.Traversal, pos hcl.Pos) (s
 	}
 
 	field, ok := traversal[fieldStep].(hcl.TraverseAttr)
-	if !ok || !contains(field.SrcRange, pos) {
+	if !ok || !field.SrcRange.ContainsOffset(offset) {
 		return "", false
 	}
 
 	return name + "." + field.Name, true
 }
 
-// declaredByFor reports whether a for expression around n declares name for the expressions at pos.
-func declaredByFor(n *ast.IndexedNode, name string, pos hcl.Pos) bool {
+// declaredByFor reports whether a for expression around n declares name for the expressions at offset.
+func declaredByFor(n *ast.IndexedNode, name string, offset int) bool {
 	for p := n.Parent; p != nil; p = p.Parent {
 		expr, ok := p.Node.(*hclsyntax.ForExpr)
-		if ok && (expr.KeyVar == name || expr.ValVar == name) && !contains(expr.CollExpr.Range(), pos) {
+		if ok && (expr.KeyVar == name || expr.ValVar == name) && !expr.CollExpr.Range().ContainsOffset(offset) {
 			return true
 		}
 	}
 
 	return false
-}
-
-// contains reports whether pos is in r, comparing lines and columns, since
-// positions from the client carry no byte offset.
-func contains(r hcl.Range, pos hcl.Pos) bool {
-	afterStart := pos.Line > r.Start.Line || pos.Line == r.Start.Line && pos.Column >= r.Start.Column
-	beforeEnd := pos.Line < r.End.Line || pos.Line == r.End.Line && pos.Column < r.End.Column
-
-	return afterStart && beforeEnd
 }
 
 // isTopLevel reports whether a block or attribute is in the file's body rather

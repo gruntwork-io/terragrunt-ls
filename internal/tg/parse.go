@@ -45,11 +45,13 @@ func restrict(v *venv.Venv, p venv.Policy) (*venv.Venv, *denialRecorder) {
 	return venv.Restrict(v.WithEnvCloned(), p), rec
 }
 
-// newParsingContext builds a terragrunt ParsingContext for the given file and
-// returns a pointer to the HCL diagnostics slice that the parser will populate.
+// newParsingContext builds a terragrunt ParsingContext for filename, whose
+// contents are text, and returns a pointer to the HCL diagnostics slice that
+// the parser will populate. The subjects of diagnostics in filename count bytes
+// in text.
 func newParsingContext(
 	ctx context.Context,
-	filename string,
+	filename, text string,
 ) (context.Context, *config.ParsingContext, *hcl.Diagnostics, error) {
 	parseDiags := &hcl.Diagnostics{}
 
@@ -69,7 +71,7 @@ func newParsingContext(
 	pctx.SkipOutput = true
 	pctx.MaxFoldersToCheck = defaultMaxFoldersToCheck
 	pctx.Parser.DiagnosticsHandler = func(file *hcl.File, hclDiags hcl.Diagnostics) (hcl.Diagnostics, error) {
-		*parseDiags = append(*parseDiags, hclDiags...)
+		*parseDiags = append(*parseDiags, rebaseDiags(file, hclDiags, filename, text)...)
 		return hclDiags, nil
 	}
 
@@ -92,7 +94,7 @@ func ParseTerragruntBuffer(
 	tgLogger := newTGLogger(l)
 	v, denials := restrict(v, p)
 
-	ctx, pctx, parseDiags, err := newParsingContext(ctx, filename)
+	ctx, pctx, parseDiags, err := newParsingContext(ctx, filename, text)
 	if err != nil {
 		l.Error("Error building the Terragrunt parsing context", "error", err)
 
@@ -114,7 +116,7 @@ func ParseTerragruntBuffer(
 
 	filteredDiags := filterHCLDiags(l, *parseDiags, filename, text)
 
-	diags := append(hclDiagsToLSPDiags(filteredDiags), pathDownloadDiagnostics(l, err, filename, text)...)
+	diags := append(hclDiagsToLSPDiags(text, filteredDiags), pathDownloadDiagnostics(l, err, filename, text)...)
 
 	return cfg, append(diags, denials.diagnostics()...)
 }
@@ -142,7 +144,7 @@ func pathDownloadDiagnostics(l logger.Logger, err error, filename, text string) 
 	}
 
 	if local, ok := indexed.Locals[pathDownload.Local]; ok {
-		diag.Range = ast.FromHCLRange(local.Range())
+		diag.Range = ast.FromHCLRange(text, local.Range())
 	}
 
 	return []protocol.Diagnostic{diag}
@@ -161,15 +163,15 @@ func filterHCLDiags(l logger.Logger, diags hcl.Diagnostics, filename, text strin
 			continue
 		}
 
+		if diag.Subject.Filename != filename {
+			continue
+		}
+
 		l.Debug(
 			"Checking to see diag can be filtered.",
 			"diag", diag,
 			"filename", filename,
 		)
-
-		if diag.Subject.Filename != filename {
-			continue
-		}
 
 		key := diagKey{severity: diag.Severity, summary: diag.Summary, detail: diag.Detail, subject: *diag.Subject}
 		if _, ok := seen[key]; ok {
@@ -420,49 +422,22 @@ func isUnresolvableAttributeDiag(diag *hcl.Diagnostic, text string) bool {
 		return false
 	}
 
-	lines := strings.Split(text, "\n")
-	line := diag.Subject.Start.Line - 1 // HCL lines are 1-based
+	before := text[:diag.Subject.Start.Byte]
 
-	if line < 0 || line >= len(lines) {
-		return false
-	}
-
-	// The diagnostic start column points to the "." in "keyword.attr".
-	// Check that the characters immediately before the dot match a known keyword.
-	col := diag.Subject.Start.Column - 1 // HCL columns are 1-based, convert to 0-based
-
-	for _, keyword := range unresolvableKeywords {
-		kLen := len(keyword)
-
-		if col < kLen {
-			continue
-		}
-
-		if lines[line][col-kLen:col] == keyword {
-			return true
-		}
-	}
-
-	return false
+	return slices.ContainsFunc(unresolvableKeywords, func(keyword string) bool {
+		return strings.HasSuffix(before, keyword)
+	})
 }
 
-func hclDiagsToLSPDiags(hclDiags hcl.Diagnostics) []protocol.Diagnostic {
+// hclDiagsToLSPDiags converts hclDiags, whose subjects are in text, to LSP diagnostics.
+func hclDiagsToLSPDiags(text string, hclDiags hcl.Diagnostics) []protocol.Diagnostic {
 	diags := make([]protocol.Diagnostic, 0, len(hclDiags))
 
 	for _, diag := range hclDiags {
 		var diagRange protocol.Range
 
 		if diag.Subject != nil {
-			diagRange = protocol.Range{
-				Start: protocol.Position{
-					Line:      uint32(diag.Subject.Start.Line) - 1,
-					Character: uint32(diag.Subject.Start.Column) - 1,
-				},
-				End: protocol.Position{
-					Line:      uint32(diag.Subject.End.Line) - 1,
-					Character: uint32(diag.Subject.End.Column) - 1,
-				},
-			}
+			diagRange = ast.FromHCLRange(text, *diag.Subject)
 		}
 
 		diags = append(diags, protocol.Diagnostic{
@@ -507,7 +482,7 @@ func ParseStackBuffer(
 	tgLogger := newTGLogger(l)
 	v, denials := restrict(v, p)
 
-	ctx, pctx, parseDiags, err := newParsingContext(ctx, filename)
+	ctx, pctx, parseDiags, err := newParsingContext(ctx, filename, text)
 	if err != nil {
 		l.Error("Error building the Terragrunt parsing context", "error", err)
 
@@ -522,7 +497,7 @@ func ParseStackBuffer(
 
 	filteredDiags := filterHCLDiags(l, *parseDiags, filename, text)
 
-	diags := hclDiagsToLSPDiags(filteredDiags)
+	diags := hclDiagsToLSPDiags(text, filteredDiags)
 
 	return cfg, append(diags, denials.diagnostics()...)
 }
@@ -574,4 +549,29 @@ func (u unitSchema) accepts(file *ast.IndexedAST) bool {
 	}
 
 	return true
+}
+
+// rebaseDiags returns diags with each subject in filename moved from file onto
+// text. Terragrunt labels a bare include block and reparses the result before
+// decoding, so the subjects of decode diagnostics count bytes in that rewritten
+// source rather than in text.
+func rebaseDiags(file *hcl.File, diags hcl.Diagnostics, filename, text string) hcl.Diagnostics {
+	src := string(file.Bytes)
+	rebased := make(hcl.Diagnostics, 0, len(diags))
+
+	for _, diag := range diags {
+		if diag.Subject == nil || diag.Subject.Filename != filename {
+			rebased = append(rebased, diag)
+
+			continue
+		}
+
+		// Terragrunt keeps using diag, and its subject can point into the
+		// parsed AST, so the rebased subject goes on a copy.
+		d := *diag
+		d.Subject = new(ast.RebaseHCLRange(src, text, *diag.Subject))
+		rebased = append(rebased, &d)
+	}
+
+	return rebased
 }

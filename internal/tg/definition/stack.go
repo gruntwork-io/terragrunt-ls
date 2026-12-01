@@ -37,7 +37,7 @@ func StackDefinitionTarget(
 	position protocol.Position,
 	stackDir string,
 ) string {
-	node := s.AST.FindNodeAt(ast.ToHCLPos(position))
+	node := s.AST.FindNodeAt(position)
 	if node == nil {
 		l.Debug("No node found at position", "line", position.Line, "character", position.Character)
 		return ""
