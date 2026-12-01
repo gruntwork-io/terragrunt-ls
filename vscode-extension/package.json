@@ -106,7 +106,7 @@
 		"test": "node ./out/test/runTest.js"
 	},
 	"dependencies": {
-		"glob": "14.0.4",
+		"glob": "14.0.6",
 		"vscode-languageclient": "^11.0.0"
 	},
 	"devDependencies": {
