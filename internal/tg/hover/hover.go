@@ -8,6 +8,7 @@ import (
 	"terragrunt-ls/internal/logger"
 	"terragrunt-ls/internal/tg/store"
 	"terragrunt-ls/internal/tg/text"
+	"terragrunt-ls/internal/tg/valuesblock"
 
 	"github.com/hashicorp/hcl/v2"
 	"github.com/hashicorp/hcl/v2/hclsyntax"
@@ -97,6 +98,35 @@ func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, stri
 	}
 
 	return "", "", false
+}
+
+// GetValueTarget returns the name in the `values.<name>` reference under the cursor in indexed, and false when the
+// cursor is not on one.
+func GetValueTarget(indexed *ast.IndexedAST, position protocol.Position) (string, bool) {
+	n := indexed.FindNodeAt(position)
+	if n == nil {
+		return "", false
+	}
+
+	offset := ast.ByteOffset(string(indexed.HCLFile.Bytes), position)
+
+	expr, ok := n.Node.(*hclsyntax.ScopeTraversalExpr)
+	if !ok || expr.Traversal.RootName() != valuesblock.Root || declaredByFor(n, valuesblock.Root, offset) {
+		return "", false
+	}
+
+	const nameStep = 1
+
+	if len(expr.Traversal) <= nameStep {
+		return "", false
+	}
+
+	name, ok := expr.Traversal[nameStep].(hcl.TraverseAttr)
+	if !ok || !hcl.RangeBetween(expr.Traversal[0].SourceRange(), name.SrcRange).ContainsOffset(offset) {
+		return "", false
+	}
+
+	return name.Name, true
 }
 
 // variableTarget returns the variable, or the variable field, that traversal reads at offset.

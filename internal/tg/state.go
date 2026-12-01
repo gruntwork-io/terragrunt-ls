@@ -16,6 +16,7 @@ import (
 	"terragrunt-ls/internal/tg/rename"
 	"terragrunt-ls/internal/tg/store"
 	"terragrunt-ls/internal/tg/text"
+	"terragrunt-ls/internal/tg/valuesblock"
 	"unicode/utf16"
 
 	"github.com/gruntwork-io/terragrunt/pkg/config"
@@ -100,8 +101,10 @@ func (s *State) updateState(
 		)
 	}
 
+	included := s.isIncluded(filename)
+
 	fileType := DetectFileType(filename)
-	if fileType == store.FileTypeUnknown && (s.isIncluded(filename) || s.unitSchema.accepts(indexedAST)) {
+	if fileType == store.FileTypeUnknown && (included || s.unitSchema.accepts(indexedAST)) {
 		fileType = store.FileTypeShared
 	}
 
@@ -137,6 +140,11 @@ func (s *State) updateState(
 		st.Cfg = cfg
 		st.CfgAsCty = cfgAsCty
 		diags = unitDiags
+
+		if fileType == store.FileTypeShared && included {
+			inInclude := config.ValuesBlockInIncludeError{ConfigPath: filename}
+			diags = append(diags, valuesBlockDiagnostics(indexedAST, inInclude)...)
+		}
 
 	case store.FileTypeStack:
 		stackCfg, stackDiags := ParseStackBuffer(ctx, l, v, p, filename, text)
@@ -183,6 +191,10 @@ func (s *State) Hover(
 	)
 
 	if value, ok := localHover(l, st, position); ok {
+		return newHoverResponse(id, value)
+	}
+
+	if value, ok := valueHover(st, position); ok {
 		return newHoverResponse(id, value)
 	}
 
@@ -233,6 +245,31 @@ func localHover(l logger.Logger, st *store.Store, position protocol.Position) (s
 	rootBody.SetAttributeValue(word, localVal)
 
 	return text.WrapAsHCLCodeFence(strings.TrimSpace(string(f.Bytes()))), true
+}
+
+// valueHover returns the declaration of the value that the `values.<name>` under the cursor names, in Markdown.
+func valueHover(st *store.Store, position protocol.Position) (string, bool) {
+	name, ok := hover.GetValueTarget(st.AST, position)
+	if !ok {
+		return "", false
+	}
+
+	value, ok := lookupValue(st, name)
+	if !ok {
+		return "", false
+	}
+
+	return value.Markdown(), true
+}
+
+// lookupValue returns the declaration of the value name in the values block of st.
+func lookupValue(st *store.Store, name string) (*valuesblock.Value, bool) {
+	block, ok := valuesblock.Find(st.AST.HCLFile)
+	if !ok {
+		return nil, false
+	}
+
+	return block.Lookup(name)
 }
 
 // docsHover returns the reference docs of the block, attribute, or function
@@ -601,6 +638,8 @@ func (s *State) definitionUnit(
 		loc, ok = includeLocation(st.Cfg, docURI, target)
 	case definition.DefinitionContextDependency:
 		loc, ok = dependencyLocation(l, v, st.Cfg, docURI, target)
+	case definition.DefinitionContextValue:
+		loc, ok = valueLocation(st, docURI, target)
 	}
 
 	if !ok {
@@ -622,6 +661,16 @@ func (s *State) definitionStack(
 	docURI uri.URI,
 	position protocol.Position,
 ) lsp.DefinitionResponse {
+	name, context := definition.GetDefinitionTargetWithContext(l, st, position)
+	if context == definition.DefinitionContextValue {
+		loc, ok := valueLocation(st, docURI, name)
+		if !ok {
+			return newEmptyDefinitionResponse(id, docURI, position)
+		}
+
+		return newDefinitionResponse(id, loc)
+	}
+
 	target := definition.StackDefinitionTarget(l, v.FS, st, position, filepath.Dir(docURI.FsPath()))
 	if target == "" {
 		return newEmptyDefinitionResponse(id, docURI, position)
@@ -630,6 +679,16 @@ func (s *State) definitionStack(
 	l.Debug("Stack definition discovered", "target", target)
 
 	return newDefinitionResponse(id, protocol.Location{URI: uri.File(target)})
+}
+
+// valueLocation returns the location of the label of the value block that declares name in the values block of st.
+func valueLocation(st *store.Store, docURI uri.URI, name string) (protocol.Location, bool) {
+	value, ok := lookupValue(st, name)
+	if !ok {
+		return protocol.Location{}, false
+	}
+
+	return protocol.Location{URI: docURI, Range: ast.FromHCLRange(st.Document, value.NameRange)}, true
 }
 
 // includeLocation returns the start of the file that the include block named name points

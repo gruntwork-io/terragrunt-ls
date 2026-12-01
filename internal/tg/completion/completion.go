@@ -9,6 +9,7 @@ import (
 	"terragrunt-ls/internal/logger"
 	"terragrunt-ls/internal/tg/store"
 	"terragrunt-ls/internal/tg/text"
+	"terragrunt-ls/internal/tg/valuesblock"
 	"unicode/utf16"
 
 	"github.com/hashicorp/hcl/v2"
@@ -75,6 +76,7 @@ EOF
 	if      = ${1:true}
 	actions = ["${2:all}"]
 }`},
+	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
 	{label: "download_dir", kind: docs.KindAttribute, snippet: `download_dir = "${1}"`},
 	{label: "prevent_destroy", kind: docs.KindAttribute, snippet: `prevent_destroy = ${1:true}`},
 	{label: "iam_role", kind: docs.KindAttribute, snippet: `iam_role = "arn:aws:iam::${1}:role/${2}"`},
@@ -107,7 +109,15 @@ var stackCandidates = []candidate{
 	{label: "locals", kind: docs.KindBlock, snippet: `locals {
 	${1} = ${2}
 }`},
+	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
 }
+
+// valuesSnippet inserts a values block that declares one value.
+const valuesSnippet = `values {
+	value "${1}" {
+		type = ${2:string}
+	}
+}`
 
 // variableFields are the variable fields that completion offers in each file type.
 var variableFields = map[store.FileType][]string{
@@ -121,6 +131,8 @@ var localsExcludedFields = []string{"path.download"}
 
 // GetCompletions returns the blocks and attributes valid in the document that
 // start with the word under the cursor, or the variable fields before the cursor, each with its description from d.
+// After `values.`, it returns one `values.<name>` for each value that the values block of the document declares,
+// documented with the declaration.
 func GetCompletions(
 	l logger.Logger,
 	d *docs.Docs,
@@ -128,6 +140,10 @@ func GetCompletions(
 	position protocol.Position,
 ) []protocol.CompletionItem {
 	prefix, prefixRange := text.GetCursorWordPrefix(s.Document, position)
+	if strings.HasPrefix(prefix, valuesblock.Root+".") {
+		return valueCompletions(l, s, prefix, prefixRange)
+	}
+
 	if variable, ok := readsVariable(prefix); ok {
 		return fieldCompletions(l, d, s, variable, prefix, prefixRange)
 	}
@@ -249,13 +265,53 @@ func inLocals(indexed *ast.IndexedAST, pos protocol.Position) bool {
 // placeholder is an identifier character that completes a reference that ends at the cursor.
 const placeholder = "_"
 
-// declaredByFor reports whether a for expression of document declares name for the reference from pos to offset.
-func declaredByFor(l logger.Logger, document, name string, pos protocol.Position, offset int) bool {
-	indexed, err := ast.ParseHCLFile("", []byte(document[:offset]+placeholder+document[offset:]))
+// reference is a reference to a variable that ends at the cursor.
+type reference struct {
+	// completed is the document with the reference completed by [placeholder].
+	completed *ast.IndexedAST
+	// rng is the range of the reference, from its root to the end of the identifier under the cursor.
+	rng protocol.Range
+	// root is the start of the root of the reference.
+	root protocol.Position
+}
+
+// referenceAt returns the reference to the variable name that prefix, at prefixRange, starts in document. It returns
+// false when prefix follows a dot, is in a string or a comment, or reads a for expression's variable.
+func referenceAt(
+	l logger.Logger,
+	document, name, prefix string,
+	prefixRange protocol.Range,
+) (reference, bool) {
+	offset := text.GetCursorOffset(document, prefixRange.End)
+
+	tokens, diags := hclsyntax.LexConfig([]byte(document), "", hcl.InitialPos)
+	if diags.HasErrors() {
+		l.Debug("Lexing the document for completion", "error", diags.Error())
+	}
+
+	root, ok := rootAt(tokens, offset-len(prefix))
+	if !ok {
+		return reference{}, false
+	}
+
+	completed, err := ast.ParseHCLFile("", []byte(document[:offset]+placeholder+document[offset:]))
 	if err != nil {
 		l.Debug("Parsing the document for completion", "error", err)
 	}
 
+	rootPos := ast.FromHCLPos(document, root.Range.Start)
+	if declaredByFor(completed, name, rootPos, offset) {
+		return reference{}, false
+	}
+
+	rng := prefixRange
+	rng.End.Character += uint32(len(utf16.Encode([]rune(identifierRest(tokens, document, offset)))))
+
+	return reference{completed: completed, rng: rng, root: rootPos}, true
+}
+
+// declaredByFor reports whether a for expression of indexed declares name for the reference from pos to offset.
+func declaredByFor(indexed *ast.IndexedAST, name string, pos protocol.Position, offset int) bool {
 	for n := indexed.FindNodeAt(pos); n != nil; n = n.Parent {
 		expr, ok := n.Node.(*hclsyntax.ForExpr)
 		if ok && (expr.KeyVar == name || expr.ValVar == name) && !expr.CollExpr.Range().ContainsOffset(offset) {
@@ -264,6 +320,56 @@ func declaredByFor(l logger.Logger, document, name string, pos protocol.Position
 	}
 
 	return false
+}
+
+// valueCompletions returns the `values.<name>` that start with prefix, one for each value that the values block of s
+// declares. prefixRange is the range of prefix.
+func valueCompletions(
+	l logger.Logger,
+	s *store.Store,
+	prefix string,
+	prefixRange protocol.Range,
+) []protocol.CompletionItem {
+	completions := []protocol.CompletionItem{}
+
+	if s.FileType == store.FileTypeValues || s.FileType == store.FileTypeUnknown {
+		return completions
+	}
+
+	ref, ok := referenceAt(l, s.Document, valuesblock.Root, prefix, prefixRange)
+	if !ok {
+		return completions
+	}
+
+	block, ok := valuesblock.Find(ref.completed.HCLFile)
+	if !ok {
+		return completions
+	}
+
+	for i := range block.Values {
+		value := &block.Values[i]
+
+		label := valuesblock.Root + "." + value.Name
+		if !strings.HasPrefix(label, prefix) {
+			continue
+		}
+
+		item := protocol.CompletionItem{
+			Label:            label,
+			Kind:             protocol.CompletionItemKindVariable,
+			InsertTextFormat: protocol.InsertTextFormatPlainText,
+			TextEdit:         &protocol.TextEdit{Range: ref.rng, NewText: label},
+			Documentation:    &protocol.MarkupContent{Kind: protocol.MarkupKindMarkdown, Value: value.Markdown()},
+		}
+
+		if value.Type != "" {
+			item.Detail = protocol.NewOptional(value.Type)
+		}
+
+		completions = append(completions, item)
+	}
+
+	return completions
 }
 
 // fieldCompletions returns the fields of variable valid in s that start with prefix, the text of prefixRange.
@@ -276,28 +382,14 @@ func fieldCompletions(
 	prefixRange protocol.Range,
 ) []protocol.CompletionItem {
 	completions := []protocol.CompletionItem{}
-	offset := text.GetCursorOffset(s.Document, prefixRange.End)
 
-	tokens, diags := hclsyntax.LexConfig([]byte(s.Document), "", hcl.InitialPos)
-	if diags.HasErrors() {
-		l.Debug("Lexing the document for completion", "error", diags.Error())
-	}
-
-	root, ok := rootAt(tokens, offset-len(prefix))
+	ref, ok := referenceAt(l, s.Document, variable.Name, prefix, prefixRange)
 	if !ok {
 		return completions
 	}
 
-	rootPos := ast.FromHCLPos(s.Document, root.Range.Start)
-	if declaredByFor(l, s.Document, variable.Name, rootPos, offset) {
-		return completions
-	}
-
-	reference := prefixRange
-	reference.End.Character += uint32(len(utf16.Encode([]rune(identifierRest(tokens, s.Document, offset)))))
-
 	cfg, _ := s.FileType.DocsConfig()
-	locals := inLocals(s.AST, rootPos)
+	locals := inLocals(s.AST, ref.root)
 
 	for _, field := range variableFields[s.FileType] {
 		if !strings.HasPrefix(field, prefix) || locals && slices.Contains(localsExcludedFields, field) {
@@ -308,7 +400,7 @@ func fieldCompletions(
 			Label:            field,
 			Kind:             protocol.CompletionItemKindVariable,
 			InsertTextFormat: protocol.InsertTextFormatPlainText,
-			TextEdit:         &protocol.TextEdit{Range: reference, NewText: field},
+			TextEdit:         &protocol.TextEdit{Range: ref.rng, NewText: field},
 		}
 
 		if variable.Experiment != "" {

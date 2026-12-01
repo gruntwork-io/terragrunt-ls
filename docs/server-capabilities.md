@@ -12,7 +12,13 @@ When loading a document, the server will use Terragrunt's configuration parsing 
 
 The parse turns on every Terragrunt experiment. See [Experiments](./setup.md#experiments).
 
-In a file other than `terragrunt.hcl` and `terragrunt.stack.hcl`, such as a `root.hcl`, the server reports no errors for `path.include`, `path.read` and `path.stack`, or for a `try` call that reads them. Terragrunt sets these fields only when another file includes or reads the file.
+Terragrunt sets `path.include`, `path.read` and `path.stack` only when another file includes or reads the file. In a file other than `terragrunt.hcl` and `terragrunt.stack.hcl`, such as a `root.hcl`, these fields are not errors, and neither is a `try` call that uses them.
+
+If a configuration has a [`values`](https://docs.terragrunt.com/reference/hcl/blocks/values/) block, the server reports each `values.<name>` that the block does not declare, the same check that `terragrunt hcl validate` runs. Wrapping the reference in `try` or `can` does not hide it. Without a `values` block, Terragrunt does not check values, so the server doesn't either.
+
+A required value that nothing sets is not an error. A unit or stack in a catalog has no `terragrunt.values.hcl`, so the server cannot tell whether anything sets the value.
+
+Terragrunt rejects a `values` block in an included file. The server reports one in `terragrunt.autoinclude.hcl` as an error. It reports one in another included file, such as a `root.hcl`, once a unit that includes the file is open in the editor.
 
 ## HoverProvider
 
@@ -24,6 +30,8 @@ Hovering over a local variable shows its evaluated value. Hovering over the name
 
 Hovering over the `path` variable or one of its fields, such as `path.unit`, shows its docs and a note that the variable is experimental.
 
+Hovering over `values.<name>` shows the `value` block that declares it, with its type, default and `nullable` setting, followed by its description.
+
 ## DefinitionProvider
 
 The server provides the ability to go to definitions.
@@ -31,6 +39,8 @@ The server provides the ability to go to definitions.
 When a Language Server client requests to go to a definition, the server will provide the location of the definition.
 
 At the moment, the only definition target that is supported is includes. When requesting to go to the definition of an include, the server will provide the location of the included file.
+
+Going to the definition of `values.<name>` jumps to the label of the `value` block that declares it.
 
 ## CompletionProvider
 
@@ -48,6 +58,8 @@ After `path.`, the server suggests the fields of the `path` variable that the fi
 - No fields in `terragrunt.values.hcl`, or in an `.hcl` file that is not a Terragrunt configuration.
 
 Terragrunt rejects `path.download` in `locals`, so the server does not suggest it in a `locals` block. The server suggests no fields in a string, a heredoc or a comment. Each suggestion is marked as experimental. A `.` starts a completion request.
+
+After `values.`, the server suggests each value that the file's `values` block declares, with the declaration as its documentation. In a file without a `values` block, it suggests nothing.
 
 ## FormatProvider
 

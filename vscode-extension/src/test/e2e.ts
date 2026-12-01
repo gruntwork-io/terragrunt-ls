@@ -10,6 +10,9 @@ const localReference = new vscode.Position(5, 21);
 // The position of `unit` in `path.unit` on the fixture's inputs line.
 const pathField = new vscode.Position(6, 19);
 
+// The position of `name` in `values.name` on the fixture's inputs line.
+const valueReference = new vscode.Position(7, 21);
+
 // Runs inside the VS Code that runTest.ts launches. VS Code fails the run when the promise rejects.
 export async function run(): Promise<void> {
 	const document = await vscode.workspace.openTextDocument(fixture);
@@ -26,6 +29,10 @@ export async function run(): Promise<void> {
 	const fieldHover = await waitForHover(document.uri, pathField, 30_000);
 	assert.match(fieldHover, /absolute path of the directory of the unit/);
 	assert.match(fieldHover, /Experimental/);
+
+	const valueHover = await waitForHover(document.uri, valueReference, 30_000);
+	assert.match(valueHover, /type = string/);
+	assert.match(valueHover, /The name of the service\./);
 }
 
 // Polls for a hover, since the server answers only after it starts and parses the document.

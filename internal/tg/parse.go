@@ -10,6 +10,7 @@ import (
 	"terragrunt-ls/internal/ast"
 	"terragrunt-ls/internal/logger"
 	"terragrunt-ls/internal/tg/store"
+	"terragrunt-ls/internal/tg/valuesblock"
 
 	"github.com/gruntwork-io/terragrunt/pkg/config"
 	tgLog "github.com/gruntwork-io/terragrunt/pkg/log"
@@ -71,11 +72,33 @@ func newParsingContext(
 	pctx.SkipOutput = true
 	pctx.MaxFoldersToCheck = defaultMaxFoldersToCheck
 	pctx.Parser.DiagnosticsHandler = func(file *hcl.File, hclDiags hcl.Diagnostics) (hcl.Diagnostics, error) {
-		*parseDiags = append(*parseDiags, rebaseDiags(file, hclDiags, filename, text)...)
-		return hclDiags, nil
+		kept := slices.DeleteFunc(slices.Clone(hclDiags), isSuppliedValuesDiag)
+		if len(kept) == 0 {
+			return nil, nil
+		}
+
+		*parseDiags = append(*parseDiags, rebaseDiags(file, kept, filename, text)...)
+
+		return kept, nil
 	}
 
 	return config.WithCaches(ctx), pctx, parseDiags, nil
+}
+
+// missingRequiredValueSummary starts the summary of the diagnostic for a declared value without a default that
+// nothing sets.
+const missingRequiredValueSummary = "Missing required value"
+
+// isSuppliedValuesDiag reports whether diag points into a terragrunt.values.hcl file, or reports a required value that
+// nothing sets, as in a unit in a catalog.
+//
+// When the handler drops such a diagnostic, Terragrunt makes the value unknown and continues the parse.
+func isSuppliedValuesDiag(diag *hcl.Diagnostic) bool {
+	if strings.HasPrefix(diag.Summary, missingRequiredValueSummary) {
+		return true
+	}
+
+	return diag.Subject != nil && DetectFileType(diag.Subject.Filename) == store.FileTypeValues
 }
 
 // ParseTerragruntBuffer parses text as the unit configuration at filename. The
@@ -116,9 +139,71 @@ func ParseTerragruntBuffer(
 
 	filteredDiags := filterHCLDiags(l, *parseDiags, filename, text)
 
-	diags := append(hclDiagsToLSPDiags(text, filteredDiags), pathDownloadDiagnostics(l, err, filename, text)...)
+	diags := slices.Concat(
+		hclDiagsToLSPDiags(text, filteredDiags),
+		pathDownloadDiagnostics(l, err, filename, text),
+		valuesBlockInIncludeDiagnostics(l, err, filename, text),
+		undeclaredValueDiagnostics(l, filename, text),
+	)
 
 	return cfg, append(diags, denials.diagnostics()...)
+}
+
+// valuesBlockInIncludeDiagnostics returns an Error diagnostic for a [config.ValuesBlockInIncludeError] in err. The
+// diagnostic is at the values block when the error names filename, and at the start of the file otherwise.
+func valuesBlockInIncludeDiagnostics(l logger.Logger, err error, filename, text string) []protocol.Diagnostic {
+	var inInclude config.ValuesBlockInIncludeError
+	if !errors.As(err, &inInclude) {
+		return nil
+	}
+
+	if inInclude.ConfigPath != filename {
+		return []protocol.Diagnostic{terragruntLSDiagnostic(inInclude.Error(), protocol.Range{})}
+	}
+
+	indexed, parseErr := ast.ParseHCLFile(filename, []byte(text))
+	if parseErr != nil {
+		l.Debug("Error indexing the buffer for the values block diagnostic", "error", parseErr)
+	}
+
+	return valuesBlockDiagnostics(indexed, inInclude)
+}
+
+// valuesBlockDiagnostics returns an Error diagnostic with the message of err at the values block of indexed, or none
+// when indexed has no values block.
+func valuesBlockDiagnostics(indexed *ast.IndexedAST, err error) []protocol.Diagnostic {
+	block, ok := valuesblock.Find(indexed.HCLFile)
+	if !ok {
+		return nil
+	}
+
+	return []protocol.Diagnostic{terragruntLSDiagnostic(err.Error(), ast.FromHCLRange(string(indexed.HCLFile.Bytes), block.DefRange))}
+}
+
+// undeclaredValueDiagnostics returns an Error diagnostic for each values.<name> in the configuration text at filename
+// that its values block does not declare.
+func undeclaredValueDiagnostics(l logger.Logger, filename, text string) []protocol.Diagnostic {
+	indexed, err := ast.ParseHCLFile(filename, []byte(text))
+	if err != nil {
+		l.Debug("Error indexing the buffer for the undeclared value diagnostics", "error", err)
+	}
+
+	diags, err := valuesblock.UndeclaredReads(indexed.HCLFile, filename)
+	if err != nil {
+		l.Error("Error finding the references to values", "error", err)
+	}
+
+	return hclDiagsToLSPDiags(text, diags)
+}
+
+// terragruntLSDiagnostic returns an Error diagnostic from terragrunt-ls with message at rng.
+func terragruntLSDiagnostic(message string, rng protocol.Range) protocol.Diagnostic {
+	return protocol.Diagnostic{
+		Range:    rng,
+		Severity: protocol.DiagnosticSeverityError,
+		Source:   protocol.NewOptional("terragrunt-ls"),
+		Message:  protocol.String(message),
+	}
 }
 
 // pathDownloadDiagnostics returns an Error diagnostic at the local of a [config.PathDownloadInLocalsError] in err.
@@ -497,7 +582,11 @@ func ParseStackBuffer(
 
 	filteredDiags := filterHCLDiags(l, *parseDiags, filename, text)
 
-	diags := hclDiagsToLSPDiags(text, filteredDiags)
+	diags := slices.Concat(
+		hclDiagsToLSPDiags(text, filteredDiags),
+		valuesBlockInIncludeDiagnostics(l, err, filename, text),
+		undeclaredValueDiagnostics(l, filename, text),
+	)
 
 	return cfg, append(diags, denials.diagnostics()...)
 }
