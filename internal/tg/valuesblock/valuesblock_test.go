@@ -155,10 +155,10 @@ func TestUndeclaredReads(t *testing.T) {
 		{
 			name:     "unguarded read",
 			filename: unitPath,
-			document: declarations + "inputs = {\n  name = values.nam\n}\n",
+			document: declarations + "inputs = {\n  name = values.nme\n}\n",
 			expected: []string{
-				"The values block of this unit does not declare \"nam\".\n\nDid you mean \"name\"?\n\n" +
-					"Fix the reference, or declare \"nam\" in the values block.",
+				"The values block of this unit does not declare \"nme\".\n\nDid you mean \"name\"?\n\n" +
+					"Fix the reference, or declare \"nme\" in the values block.",
 			},
 		},
 		{
