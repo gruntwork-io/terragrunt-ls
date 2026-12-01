@@ -1,18 +1,18 @@
 .vscode/**
 .vscode-test/**
-out/test/**
+# The bundle in dist/ holds the extension and its dependencies, so out/ ships only the server.
+out/**
+!out/terragrunt-ls
+!out/terragrunt-ls.exe
+node_modules/**
 testFixture/**
 **/*.ts
 **/*.map
+*.tsbuildinfo
 .gitignore
 **/tsconfig.json
 **/tsconfig.base.json
+.oxlintrc.json
+.oxfmtrc.json
 contributing.md
 .travis.yml
-client/node_modules/**
-!client/node_modules/vscode-jsonrpc/**
-!client/node_modules/vscode-languageclient/**
-!client/node_modules/vscode-languageserver-protocol/**
-!client/node_modules/vscode-languageserver-types/**
-!client/node_modules/{minimatch,brace-expansion,concat-map,balanced-match}/**
-!client/node_modules/{semver,lru-cache,yallist}/**

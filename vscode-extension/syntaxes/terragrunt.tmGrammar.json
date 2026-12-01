@@ -2,11 +2,7 @@
 	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
 	"name": "Terragrunt",
 	"scopeName": "source.hcl.terragrunt",
-	"patterns": [
-		{ "include": "#comments" },
-		{ "include": "#block" },
-		{ "include": "#expressions" }
-	],
+	"patterns": [{ "include": "#comments" }, { "include": "#block" }, { "include": "#expressions" }],
 	"repository": {
 		"comments": {
 			"patterns": [
@@ -89,9 +85,7 @@
 							"endCaptures": {
 								"0": { "name": "punctuation.section.interpolation.end.hcl" }
 							},
-							"patterns": [
-								{ "include": "#expressions" }
-							]
+							"patterns": [{ "include": "#expressions" }]
 						}
 					]
 				}

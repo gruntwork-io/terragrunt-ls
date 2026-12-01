@@ -9,9 +9,7 @@
 				"panel": "dedicated",
 				"reveal": "never"
 			},
-			"problemMatcher": [
-				"$tsc"
-			]
+			"problemMatcher": ["$tsc"]
 		},
 		{
 			"type": "npm",
@@ -25,9 +23,20 @@
 				"panel": "dedicated",
 				"reveal": "never"
 			},
-			"problemMatcher": [
-				"$tsc-watch"
-			]
+			"problemMatcher": {
+				"owner": "rolldown",
+				"source": "rolldown",
+				"fileLocation": ["relative", "${workspaceFolder}"],
+				"pattern": [
+					{ "regexp": "^\\[(\\w+)\\] (.*)$", "code": 1, "message": 2 },
+					{ "regexp": "^\\s*╭─\\[ (.+):(\\d+):(\\d+) \\]$", "file": 1, "line": 2, "column": 3 }
+				],
+				"background": {
+					"activeAtBeginning": true,
+					"beginsPattern": "changed, rebuilding",
+					"endsPattern": "Rebuilt |Build failed"
+				}
+			}
 		}
 	]
 }

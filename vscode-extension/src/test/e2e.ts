@@ -29,10 +29,18 @@ export async function run(): Promise<void> {
 }
 
 // Polls for a hover, since the server answers only after it starts and parses the document.
-async function waitForHover(uri: vscode.Uri, position: vscode.Position, timeoutMs: number): Promise<string> {
+async function waitForHover(
+	uri: vscode.Uri,
+	position: vscode.Position,
+	timeoutMs: number,
+): Promise<string> {
 	const deadline = Date.now() + timeoutMs;
 	while (Date.now() < deadline) {
-		const hovers = await vscode.commands.executeCommand<vscode.Hover[]>('vscode.executeHoverProvider', uri, position);
+		const hovers = await vscode.commands.executeCommand<vscode.Hover[]>(
+			'vscode.executeHoverProvider',
+			uri,
+			position,
+		);
 		const text = hovers
 			.flatMap((hover) => hover.contents)
 			.map((content) => (typeof content === 'string' ? content : content.value))

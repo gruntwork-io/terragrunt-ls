@@ -1,34 +1,53 @@
 {
 	"name": "terragrunt-ls",
 	"displayName": "Terragrunt Language Server (Official)",
-	"description": "Official Terragrunt Language Server extension by Gruntwork",
-	"author": "Gruntwork",
-	"license": "MPL-2.0",
-	"icon": "images/icon.png",
 	"version": "0.0.5",
+	"description": "Official Terragrunt Language Server extension by Gruntwork",
+	"categories": [],
+	"keywords": [
+		"terragrunt opentofu terraform"
+	],
+	"license": "MPL-2.0",
+	"author": "Gruntwork",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/gruntwork-io/terragrunt-ls.git"
 	},
 	"publisher": "Gruntwork",
-	"categories": [],
-	"keywords": [
-		"terragrunt opentofu terraform"
-	],
-	"engines": {
-		"vscode": "^1.98.0"
+	"main": "./dist/extension",
+	"scripts": {
+		"vscode:prepublish": "npm run compile && ./scripts/package.sh",
+		"compile": "tsc -b && rolldown -c",
+		"watch": "rolldown -c -w",
+		"lint": "oxlint --type-aware",
+		"fmt": "oxfmt",
+		"fmt:check": "oxfmt --check",
+		"pretest": "npm run compile && ./scripts/package.sh",
+		"test": "node ./out/test/runTest.js"
 	},
-	"activationEvents": [
-		"workspaceContains:**/terragrunt.hcl",
-		"workspaceContains:**/terragrunt.stack.hcl",
-		"workspaceContains:**/terragrunt.values.hcl"
-	],
-	"main": "./out/extension",
+	"dependencies": {
+		"glob": "14.0.6",
+		"vscode-languageclient": "^11.0.0"
+	},
+	"devDependencies": {
+		"@types/node": "^26",
+		"@types/vscode": "~1.98.0",
+		"@vscode/test-electron": "^3.1.0",
+		"nodemon": "^3.1.14",
+		"oxfmt": "^0.80.0",
+		"oxlint": "^1.95.0",
+		"oxlint-tsgolint": "^7.0.2008",
+		"rolldown": "^1.3.3",
+		"typescript": "~7.0.2"
+	},
 	"contributes": {
 		"languages": [
 			{
 				"id": "terragrunt",
-				"aliases": ["Terragrunt", "terragrunt"],
+				"aliases": [
+					"Terragrunt",
+					"terragrunt"
+				],
 				"filenames": [
 					"terragrunt.hcl",
 					"terragrunt.stack.hcl",
@@ -97,27 +116,13 @@
 			}
 		}
 	},
-	"scripts": {
-		"vscode:prepublish": "npm run compile && ./scripts/package.sh",
-		"compile": "tsc -b",
-		"watch": "tsc -b -w",
-		"lint": "eslint",
-		"pretest": "npm run compile && ./scripts/package.sh",
-		"test": "node ./out/test/runTest.js"
-	},
-	"dependencies": {
-		"glob": "14.0.4",
-		"vscode-languageclient": "^11.0.0"
-	},
-	"devDependencies": {
-		"@eslint/js": "^10.0.1",
-		"@stylistic/eslint-plugin": "^5.10.0",
-		"@types/node": "^26",
-		"@types/vscode": "~1.98.0",
-		"@vscode/test-electron": "^3.1.0",
-		"eslint": "^10.14.0",
-		"nodemon": "^3.1.14",
-		"typescript": "~6.0.3",
-		"typescript-eslint": "^8.72.1"
+	"activationEvents": [
+		"workspaceContains:**/terragrunt.hcl",
+		"workspaceContains:**/terragrunt.stack.hcl",
+		"workspaceContains:**/terragrunt.values.hcl"
+	],
+	"icon": "images/icon.png",
+	"engines": {
+		"vscode": "^1.98.0"
 	}
 }
