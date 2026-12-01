@@ -1,7 +1,7 @@
 {
 	"$schema": "./node_modules/oxlint/configuration_schema.json",
 	"plugins": ["eslint", "typescript"],
-	"ignorePatterns": ["out", ".vscode-test"],
+	"ignorePatterns": ["out", "dist", ".vscode-test"],
 	"rules": {
 		"curly": "warn",
 		"no-array-constructor": "error",
