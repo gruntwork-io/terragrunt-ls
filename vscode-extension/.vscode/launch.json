@@ -7,12 +7,8 @@
 			"request": "launch",
 			"name": "Launch Terragrunt Extension",
 			"runtimeExecutable": "${execPath}",
-			"args": [
-				"--extensionDevelopmentPath=${workspaceRoot}"
-			],
-			"outFiles": [
-				"${workspaceRoot}/out/**/*.js"
-			],
+			"args": ["--extensionDevelopmentPath=${workspaceRoot}"],
+			"outFiles": ["${workspaceRoot}/out/**/*.js"],
 			"autoAttachChildProcesses": true,
 			"preLaunchTask": {
 				"type": "npm",

@@ -57,6 +57,10 @@ jobs:
       run: npm run lint
       working-directory: vscode-extension
 
+    - name: Check formatting
+      run: npm run fmt:check
+      working-directory: vscode-extension
+
     # Runs the same packaging as release.yml, so it fails on what would break a release, such as
     # @types/vscode moving past engines.vscode.
     - name: Package
