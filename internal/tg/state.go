@@ -649,8 +649,8 @@ func includeLocation(cfg *config.TerragruntConfig, docURI uri.URI, name string) 
 }
 
 // dependencyLocation returns the start of the config that the dependency block named name
-// points at, when that config exists. cfg is nil when the document failed to parse, which
-// yields no location.
+// points at, when config_path evaluated to a known string and that config exists. cfg is nil
+// when the document failed to parse, which yields no location.
 func dependencyLocation(
 	l logger.Logger,
 	v *venv.Venv,
@@ -669,7 +669,12 @@ func dependencyLocation(
 		return protocol.Location{}, false
 	}
 
-	path := cfg.TerragruntDependencies[idx].ConfigPath.AsString()
+	configPath := cfg.TerragruntDependencies[idx].ConfigPath
+	if configPath.IsNull() || !configPath.IsWhollyKnown() || !configPath.Type().Equals(cty.String) {
+		return protocol.Location{}, false
+	}
+
+	path := configPath.AsString()
 	if !filepath.IsAbs(path) {
 		path = filepath.Join(filepath.Dir(docURI.FsPath()), path, "terragrunt.hcl")
 	}

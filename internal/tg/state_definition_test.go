@@ -75,3 +75,47 @@ func TestState_Definition_LocalReference_NotFound(t *testing.T) {
 	assert.Equal(t, docURI, resp.Result.URI)
 	assert.Equal(t, protocol.Position{Line: 1, Character: 18}, resp.Result.Range.Start)
 }
+
+func TestState_Definition_DependencyConfigPathNotKnownString(t *testing.T) {
+	t.Parallel()
+
+	tc := []struct {
+		name  string
+		attrs string
+	}{
+		{name: "list", attrs: `config_path = ["../vpc"]`},
+		{name: "bool", attrs: `config_path = true`},
+		{name: "number", attrs: `config_path = 1`},
+		{name: "unknown string", attrs: `config_path = "${dependency.other.outputs.path}/vpc"`},
+		{
+			name: "null string on a disabled dependency",
+			attrs: `config_path = tostring(null)
+  enabled     = false`,
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			v := venv.MemVenv()
+
+			tmpDir := testutils.WorkDir(t, v)
+			docURI := uri.File(filepath.Join(tmpDir, "terragrunt.hcl"))
+
+			content := `dependency "vpc" {
+  ` + tt.attrs + `
+}
+`
+			l := testutils.NewTestLogger(t)
+			s := tg.NewState(testutils.NewDocs(t))
+			s.OpenDocument(t.Context(), l, v, venv.Policy{}, docURI, content)
+
+			position := protocol.Position{Line: 1, Character: 16}
+			resp := s.Definition(l, v, 1, docURI, position)
+
+			assert.Equal(t, docURI, resp.Result.URI)
+			assert.Equal(t, protocol.Range{Start: position, End: position}, resp.Result.Range)
+		})
+	}
+}
