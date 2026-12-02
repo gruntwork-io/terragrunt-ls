@@ -1,0 +1,185 @@
+{
+  "diagnostics": [
+    "14:22-14:50 error [HCL] Error in function call: Call to function \"get_aws_caller_identity_arn\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:23",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:8:23-8:23"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:23",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:9:23-9:23"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:25",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:10:25-10:25"
+      ]
+    },
+    {
+      "at": "10:52",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:10:52-10:52"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:23",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:11:23-11:23"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:22",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:12:22-12:22"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:22",
+      "hover": "Returns the ARN of the AWS identity behind Terragrunt's credentials.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_caller_identity_arn/)",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:14:22-14:22"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "15:23",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:15:23-15:23"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:23",
+      "definition": [
+        "assume-role/external-id/terragrunt.hcl:16:23-16:23"
+      ]
+    }
+  ],
+  "formats": true
+}

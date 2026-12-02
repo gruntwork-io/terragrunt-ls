@@ -1,0 +1,127 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "outputs-block/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "outputs-block/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:15",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:5:15-5:15"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:16",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:10:16-10:16"
+      ]
+    },
+    {
+      "at": "10:27",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:10:27-10:27"
+      ]
+    },
+    {
+      "at": "10:31",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:10:31-10:31"
+      ]
+    },
+    {
+      "at": "10:39",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:10:39-10:39"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:16",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:11:16-11:16"
+      ]
+    },
+    {
+      "at": "11:27",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:11:27-11:27"
+      ]
+    },
+    {
+      "at": "11:31",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:11:31-11:31"
+      ]
+    },
+    {
+      "at": "11:39",
+      "definition": [
+        "outputs-block/app-override/terragrunt.hcl:11:39-11:39"
+      ]
+    }
+  ],
+  "formats": false
+}

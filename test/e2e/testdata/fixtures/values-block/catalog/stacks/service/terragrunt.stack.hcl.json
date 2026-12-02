@@ -1,0 +1,209 @@
+{
+  "diagnostics": [
+    "1:1-1:7 error [HCL] Missing required value \"name\": The stack at <fixtures>/values-block/catalog/stacks/service/terragrunt.stack.hcl requires the value \"name\", declared on line 2 of its config, and nothing sets it."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:3:12-3:12"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:10",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:6:10-6:10"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:15",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:7:15-7:15"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:16",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:8:16-8:16"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:10",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:11:10-11:10"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:15",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:12:15-12:15"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:18:15-18:15"
+      ]
+    },
+    {
+      "at": "18:31",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:18:31-18:31"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:13",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:19:13-19:13"
+      ]
+    },
+    {
+      "at": "19:19",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:19:19-19:19"
+      ]
+    },
+    {
+      "at": "19:26",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:19:26-19:26"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:22",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:22:22-22:22"
+      ]
+    },
+    {
+      "at": "22:29",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:22:29-22:29"
+      ]
+    },
+    {
+      "at": "23:5",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:23:5-23:5"
+      ]
+    },
+    {
+      "at": "23:22",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:23:22-23:22"
+      ]
+    },
+    {
+      "at": "23:29",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:23:29-23:29"
+      ]
+    }
+  ],
+  "formats": false
+}

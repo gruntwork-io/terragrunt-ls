@@ -1,0 +1,55 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "4:42",
+      "definition": [
+        "regressions/benchmark-parsing-includes/root-terragrunt.hcl:4:42-4:42"
+      ]
+    }
+  ],
+  "formats": false
+}

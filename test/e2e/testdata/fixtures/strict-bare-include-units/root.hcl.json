@@ -1,0 +1,39 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "strict-bare-include-units/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:11",
+        "edits": [
+          "strict-bare-include-units/root.hcl:2:3-2:11 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "strict-bare-include-units/root.hcl:2:3-2:3"
+      ],
+      "references": [
+        "strict-bare-include-units/root.hcl:2:3-2:11"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "strict-bare-include-units/root.hcl:2:15-2:15"
+      ]
+    }
+  ],
+  "formats": false
+}

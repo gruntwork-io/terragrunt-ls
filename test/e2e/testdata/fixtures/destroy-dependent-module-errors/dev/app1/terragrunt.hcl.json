@@ -1,0 +1,120 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:5-2:15",
+        "edits": [
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15 renamed",
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29 renamed"
+        ]
+      },
+      "at": "2:5",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:5"
+      ],
+      "references": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15",
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29"
+      ]
+    },
+    {
+      "at": "2:19",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:19-2:19"
+      ]
+    },
+    {
+      "at": "2:42",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:42-2:42"
+      ]
+    },
+    {
+      "at": "2:66",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:66-2:66"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:19-6:29",
+        "edits": [
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15 renamed",
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29 renamed"
+        ]
+      },
+      "at": "6:13",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15"
+      ],
+      "references": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15",
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:19-6:29",
+        "edits": [
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15 renamed",
+          "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29 renamed"
+        ]
+      },
+      "at": "6:19",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15"
+      ],
+      "references": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:2:5-2:15",
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:19-6:29"
+      ]
+    },
+    {
+      "at": "6:30",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:30-6:30"
+      ]
+    },
+    {
+      "at": "6:37",
+      "definition": [
+        "destroy-dependent-module-errors/dev/app1/terragrunt.hcl:6:37-6:37"
+      ]
+    }
+  ],
+  "formats": true
+}

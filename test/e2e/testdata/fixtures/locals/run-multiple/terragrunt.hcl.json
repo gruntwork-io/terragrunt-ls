@@ -1,0 +1,492 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_another_arg <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_another_arg <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_bar\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_carrot\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_foo\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_input_variable <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_potato\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_random_arg <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_random_arg <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_uuid_input <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo echo_uuid_locals <uuid>\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:6",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:2:3-2:6 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:2:3-2:6"
+      ]
+    },
+    {
+      "at": "2:9",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:2:9-2:9"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:2:18-2:18"
+      ]
+    },
+    {
+      "at": "2:26",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:2:26-2:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:6",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:3:3-3:6 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:3:3-3:6"
+      ]
+    },
+    {
+      "at": "3:9",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:3:9-3:9"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "3:26",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:3:26-3:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:3-5:9",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:5:3-5:9 renamed"
+        ]
+      },
+      "at": "5:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:5:3-5:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:5:3-5:9"
+      ]
+    },
+    {
+      "at": "5:12",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:5:12-5:12"
+      ]
+    },
+    {
+      "at": "5:21",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:5:21-5:21"
+      ]
+    },
+    {
+      "at": "5:29",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:5:29-5:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:10",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:6:3-6:10 renamed"
+        ]
+      },
+      "at": "6:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:6:3-6:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:6:3-6:10"
+      ]
+    },
+    {
+      "at": "6:13",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "6:22",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:6:22-6:22"
+      ]
+    },
+    {
+      "at": "6:30",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:6:30-6:30"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:3-8:9",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:8:3-8:9 renamed"
+        ]
+      },
+      "at": "8:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:8:3-8:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:8:3-8:9"
+      ]
+    },
+    {
+      "at": "8:12",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:8:12-8:12"
+      ]
+    },
+    {
+      "at": "8:21",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:8:21-8:21"
+      ]
+    },
+    {
+      "at": "8:29",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:8:29-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:3-10:13",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:10:3-10:13 renamed"
+        ]
+      },
+      "at": "10:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:10:3-10:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:10:3-10:13"
+      ]
+    },
+    {
+      "at": "10:16",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:10:16-10:16"
+      ]
+    },
+    {
+      "at": "10:25",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:10:25-10:25"
+      ]
+    },
+    {
+      "at": "10:33",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:10:33-10:33"
+      ]
+    },
+    {
+      "at": "10:52",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:10:52-10:52"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:3-11:14",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:11:3-11:14 renamed"
+        ]
+      },
+      "at": "11:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:11:3-11:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:11:3-11:14"
+      ]
+    },
+    {
+      "at": "11:17",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "11:26",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:11:26-11:26"
+      ]
+    },
+    {
+      "at": "11:34",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:11:34-11:34"
+      ]
+    },
+    {
+      "at": "11:53",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:11:53-11:53"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:3-13:7",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:13:3-13:7 renamed"
+        ]
+      },
+      "at": "13:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:13:3-13:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:13:3-13:7"
+      ]
+    },
+    {
+      "at": "13:10",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:13:10-13:10"
+      ]
+    },
+    {
+      "at": "13:19",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:13:19-13:19"
+      ]
+    },
+    {
+      "at": "13:27",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:13:27-13:27"
+      ]
+    },
+    {
+      "at": "13:47",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:13:47-13:47"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:3-15:14",
+        "edits": [
+          "locals/run-multiple/terragrunt.hcl:15:3-15:14 renamed"
+        ]
+      },
+      "at": "15:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:15:3-15:3"
+      ],
+      "references": [
+        "locals/run-multiple/terragrunt.hcl:15:3-15:14"
+      ]
+    },
+    {
+      "at": "15:17",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:15:17-15:17"
+      ]
+    },
+    {
+      "at": "15:26",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:15:26-15:26"
+      ]
+    },
+    {
+      "at": "15:34",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:15:34-15:34"
+      ]
+    },
+    {
+      "at": "15:54",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:15:54-15:54"
+      ]
+    },
+    {
+      "at": "19:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:19:1-19:1"
+      ]
+    },
+    {
+      "at": "19:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:14",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:20:14-20:14"
+      ]
+    },
+    {
+      "at": "20:23",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:20:23-20:23"
+      ]
+    },
+    {
+      "at": "20:31",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:20:31-20:31"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:11",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:21:11-21:11"
+      ]
+    },
+    {
+      "at": "21:20",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:21:20-21:20"
+      ]
+    },
+    {
+      "at": "21:28",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:21:28-21:28"
+      ]
+    },
+    {
+      "at": "21:46",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:21:46-21:46"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:18",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:22:18-22:18"
+      ]
+    },
+    {
+      "at": "22:27",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:22:27-22:27"
+      ]
+    },
+    {
+      "at": "22:35",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:22:35-22:35"
+      ]
+    },
+    {
+      "at": "22:55",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:22:55-22:55"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "23:20",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:23:20-23:20"
+      ]
+    },
+    {
+      "at": "23:29",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:23:29-23:29"
+      ]
+    },
+    {
+      "at": "23:37",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:23:37-23:37"
+      ]
+    },
+    {
+      "at": "23:59",
+      "definition": [
+        "locals/run-multiple/terragrunt.hcl:23:59-23:59"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,177 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "3:27",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:3:27-3:27"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:15",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:7:15-7:15"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:14",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:8:14-8:14"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "9:16",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:9:16-9:16"
+      ]
+    },
+    {
+      "at": "9:29",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:9:29-9:29"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "13:14",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:13:14-13:14"
+      ]
+    },
+    {
+      "at": "13:28",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:13:28-13:28"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:13",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:17:13-17:13"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "18:14",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:18:14-18:14"
+      ]
+    },
+    {
+      "at": "18:30",
+      "definition": [
+        "variables-block/nullable/terragrunt.hcl:18:30-18:30"
+      ]
+    }
+  ],
+  "formats": false
+}

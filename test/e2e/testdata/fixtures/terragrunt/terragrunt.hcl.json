@@ -1,0 +1,198 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "terragrunt/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "terragrunt/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "terragrunt/terragrunt.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "terragrunt/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:15",
+      "definition": [
+        "terragrunt/terragrunt.hcl:5:15-5:15"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:15",
+      "definition": [
+        "terragrunt/terragrunt.hcl:6:15-6:15"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:12",
+      "definition": [
+        "terragrunt/terragrunt.hcl:7:12-7:12"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:15",
+      "definition": [
+        "terragrunt/terragrunt.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:23",
+      "definition": [
+        "terragrunt/terragrunt.hcl:9:23-9:23"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:38",
+      "definition": [
+        "terragrunt/terragrunt.hcl:10:38-10:38"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:16",
+      "definition": [
+        "terragrunt/terragrunt.hcl:13:16-13:16"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:15",
+      "definition": [
+        "terragrunt/terragrunt.hcl:14:15-14:15"
+      ]
+    },
+    {
+      "at": "17:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:17:5-17:5"
+      ]
+    },
+    {
+      "at": "18:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:18:7-18:7"
+      ]
+    },
+    {
+      "at": "18:16",
+      "definition": [
+        "terragrunt/terragrunt.hcl:18:16-18:16"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "19:15",
+      "definition": [
+        "terragrunt/terragrunt.hcl:19:15-19:15"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "terragrunt/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "23:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:23:7-23:7"
+      ]
+    },
+    {
+      "at": "23:16",
+      "definition": [
+        "terragrunt/terragrunt.hcl:23:16-23:16"
+      ]
+    },
+    {
+      "at": "24:7",
+      "definition": [
+        "terragrunt/terragrunt.hcl:24:7-24:7"
+      ]
+    },
+    {
+      "at": "24:16",
+      "definition": [
+        "terragrunt/terragrunt.hcl:24:16-24:16"
+      ]
+    }
+  ],
+  "formats": true
+}

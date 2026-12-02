@@ -1,0 +1,229 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "3:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:3:7-3:7"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/catalog/units/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/catalog/units/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:12",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:5:12-5:12"
+      ]
+    },
+    {
+      "at": "5:20",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:5:20-5:20"
+      ]
+    },
+    {
+      "at": "5:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:5:21-5:21"
+      ]
+    },
+    {
+      "at": "5:26",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:5:26-5:26"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "8:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:8:7-8:7"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/catalog/units/subnet/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/catalog/units/subnet/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:10:13-10:13"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:17",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:13:17-13:17"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:14:21-14:21"
+      ]
+    },
+    {
+      "at": "14:26",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:14:26-14:26"
+      ]
+    },
+    {
+      "at": "14:30",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:14:30-14:30"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:51",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:16:51-16:51"
+      ]
+    },
+    {
+      "at": "16:63",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:16:63-16:63"
+      ]
+    },
+    {
+      "at": "16:71",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:16:71-16:71"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "18:9",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:18:9-18:9"
+      ]
+    },
+    {
+      "at": "18:15",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:18:15-18:15"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "23:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:23:7-23:7"
+      ]
+    },
+    {
+      "at": "23:16",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:23:16-23:16"
+      ]
+    },
+    {
+      "at": "23:27",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:23:27-23:27"
+      ]
+    },
+    {
+      "at": "23:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:23:31-23:31"
+      ]
+    },
+    {
+      "at": "23:39",
+      "definition": [
+        "stacks/stack-deps-autoinclude-parser-limit/live/terragrunt.stack.hcl:23:39-23:39"
+      ]
+    }
+  ],
+  "formats": false
+}

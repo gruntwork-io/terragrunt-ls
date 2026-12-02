@@ -1,0 +1,118 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:29",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:2:29-2:29"
+      ]
+    },
+    {
+      "at": "2:40",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:2:40-2:40"
+      ]
+    },
+    {
+      "at": "2:46",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:2:46-2:46"
+      ]
+    },
+    {
+      "at": "2:54",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:2:54-2:54"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:6:18-6:18"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:12",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:10:12-10:12"
+      ]
+    },
+    {
+      "at": "10:17",
+      "hover": "The absolute path of the directory in which Terragrunt runs OpenTofu/Terraform for the unit.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/download/)",
+      "definition": [
+        "path-variable/module/dependency/in-place/terragrunt.hcl:10:17-10:17"
+      ],
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

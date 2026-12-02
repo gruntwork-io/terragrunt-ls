@@ -1,0 +1,114 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "4:7",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:4:7-4:7"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "11:9",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:11:9-11:9"
+      ]
+    },
+    {
+      "at": "11:30",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:11:30-11:30"
+      ]
+    },
+    {
+      "at": "12:9",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:12:9-12:9"
+      ]
+    },
+    {
+      "at": "12:29",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:12:29-12:29"
+      ]
+    },
+    {
+      "at": "14:9",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:14:9-14:9"
+      ]
+    },
+    {
+      "at": "15:11",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:15:11-15:11"
+      ]
+    },
+    {
+      "at": "15:24",
+      "definition": [
+        "stacks/stack-deps-arbitrary-ignore/live/terragrunt.stack.hcl:15:24-15:24"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)",
+      "definition": [
+        "path-variable/module/download.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "1:19",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
+      "definition": [
+        "path-variable/module/download.hcl:1:19-1:19"
+      ]
+    },
+    {
+      "at": "1:47",
+      "definition": [
+        "path-variable/module/download.hcl:1:47-1:47"
+      ]
+    }
+  ],
+  "formats": false
+}

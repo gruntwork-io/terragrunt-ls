@@ -1,0 +1,173 @@
+{
+  "diagnostics": [
+    "14:15-14:38 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/modules/module-m/tier.hcl\"."
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "modules/module-m/root.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "modules/module-m/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "modules/module-m/root.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "modules/module-m/root.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "modules/module-m/root.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:15",
+      "definition": [
+        "modules/module-m/root.hcl:5:15-5:15"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "modules/module-m/root.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:14",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "modules/module-m/root.hcl:6:14-6:14"
+      ]
+    },
+    {
+      "at": "6:41",
+      "definition": [
+        "modules/module-m/root.hcl:6:41-6:41"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "modules/module-m/root.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "modules/module-m/root.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "modules/module-m/root.hcl:10:13-10:13"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "modules/module-m/root.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:3-13:11",
+        "edits": [
+          "modules/module-m/root.hcl:13:3-13:11 renamed"
+        ]
+      },
+      "at": "13:3",
+      "definition": [
+        "modules/module-m/root.hcl:13:3-13:3"
+      ],
+      "references": [
+        "modules/module-m/root.hcl:13:3-13:11"
+      ]
+    },
+    {
+      "at": "13:14",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "modules/module-m/root.hcl:13:14-13:14"
+      ]
+    },
+    {
+      "at": "13:40",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
+      "definition": [
+        "modules/module-m/root.hcl:13:40-13:40"
+      ]
+    },
+    {
+      "at": "13:68",
+      "definition": [
+        "modules/module-m/root.hcl:13:68-13:68"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:3-14:12",
+        "edits": [
+          "modules/module-m/root.hcl:14:3-14:12 renamed"
+        ]
+      },
+      "at": "14:3",
+      "definition": [
+        "modules/module-m/root.hcl:14:3-14:3"
+      ],
+      "references": [
+        "modules/module-m/root.hcl:14:3-14:12"
+      ]
+    },
+    {
+      "at": "14:15",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "modules/module-m/root.hcl:14:15-14:15"
+      ]
+    },
+    {
+      "at": "14:39",
+      "definition": [
+        "modules/module-m/root.hcl:14:39-14:39"
+      ]
+    }
+  ],
+  "formats": true
+}

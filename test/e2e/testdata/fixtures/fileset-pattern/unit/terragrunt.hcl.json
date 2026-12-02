@@ -1,0 +1,339 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:7:20-7:20"
+      ]
+    },
+    {
+      "at": "7:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:7:29-7:29"
+      ]
+    },
+    {
+      "at": "7:35",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:7:35-7:35"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:8:20-8:20"
+      ]
+    },
+    {
+      "at": "8:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:8:29-8:29"
+      ]
+    },
+    {
+      "at": "8:35",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:8:35-8:35"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:9:20-9:20"
+      ]
+    },
+    {
+      "at": "9:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:9:29-9:29"
+      ]
+    },
+    {
+      "at": "9:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:9:34-9:34"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:10:20-10:20"
+      ]
+    },
+    {
+      "at": "10:28",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:10:28-10:28"
+      ]
+    },
+    {
+      "at": "10:51",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:10:51-10:51"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:11:20-11:20"
+      ]
+    },
+    {
+      "at": "11:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:11:29-11:29"
+      ]
+    },
+    {
+      "at": "11:44",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:11:44-11:44"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:12:20-12:20"
+      ]
+    },
+    {
+      "at": "12:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:12:29-12:29"
+      ]
+    },
+    {
+      "at": "12:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:12:34-12:34"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:13:20-13:20"
+      ]
+    },
+    {
+      "at": "13:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:13:29-13:29"
+      ]
+    },
+    {
+      "at": "13:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:13:34-13:34"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "14:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:14:20-14:20"
+      ]
+    },
+    {
+      "at": "14:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:14:29-14:29"
+      ]
+    },
+    {
+      "at": "14:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:14:34-14:34"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:15:20-15:20"
+      ]
+    },
+    {
+      "at": "15:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:15:29-15:29"
+      ]
+    },
+    {
+      "at": "15:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:15:34-15:34"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:16:20-16:20"
+      ]
+    },
+    {
+      "at": "16:28",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:16:28-16:28"
+      ]
+    },
+    {
+      "at": "16:35",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:16:35-16:35"
+      ]
+    },
+    {
+      "at": "16:42",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:16:42-16:42"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:20",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:17:20-17:20"
+      ]
+    },
+    {
+      "at": "17:29",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:17:29-17:29"
+      ]
+    },
+    {
+      "at": "17:34",
+      "definition": [
+        "fileset-pattern/unit/terragrunt.hcl:17:34-17:34"
+      ]
+    }
+  ],
+  "formats": false
+}

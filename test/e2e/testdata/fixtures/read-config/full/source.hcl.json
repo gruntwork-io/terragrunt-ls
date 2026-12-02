@@ -1,0 +1,647 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "read-config/full/source.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "read-config/full/source.hcl:2:3-2:13 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "read-config/full/source.hcl:2:3-2:3"
+      ],
+      "references": [
+        "read-config/full/source.hcl:2:3-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "read-config/full/source.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "5:11",
+      "definition": [
+        "read-config/full/source.hcl:5:11-5:11"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "read-config/full/source.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:11",
+      "definition": [
+        "read-config/full/source.hcl:6:11-6:11"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "read-config/full/source.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:16",
+      "definition": [
+        "read-config/full/source.hcl:7:16-7:16"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "read-config/full/source.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "read-config/full/source.hcl:15:1-15:1"
+      ]
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "read-config/full/source.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:14",
+      "definition": [
+        "read-config/full/source.hcl:16:14-16:14"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "read-config/full/source.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "read-config/full/source.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:13",
+      "definition": [
+        "read-config/full/source.hcl:18:13-18:13"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "read-config/full/source.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:18",
+      "definition": [
+        "read-config/full/source.hcl:19:18-19:18"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "read-config/full/source.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "read-config/full/source.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:13",
+      "definition": [
+        "read-config/full/source.hcl:22:13-22:13"
+      ]
+    },
+    {
+      "at": "24:3",
+      "definition": [
+        "read-config/full/source.hcl:24:3-24:3"
+      ]
+    },
+    {
+      "at": "25:5",
+      "definition": [
+        "read-config/full/source.hcl:25:5-25:5"
+      ]
+    },
+    {
+      "at": "25:21",
+      "definition": [
+        "read-config/full/source.hcl:25:21-25:21"
+      ]
+    },
+    {
+      "at": "29:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "read-config/full/source.hcl:29:1-29:1"
+      ]
+    },
+    {
+      "at": "29:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "30:3",
+      "definition": [
+        "read-config/full/source.hcl:30:3-30:3"
+      ]
+    },
+    {
+      "at": "30:31",
+      "definition": [
+        "read-config/full/source.hcl:30:31-30:31"
+      ]
+    },
+    {
+      "at": "31:3",
+      "definition": [
+        "read-config/full/source.hcl:31:3-31:3"
+      ]
+    },
+    {
+      "at": "31:32",
+      "definition": [
+        "read-config/full/source.hcl:31:32-31:32"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "read-config/full/source.hcl:32:3-32:3"
+      ]
+    },
+    {
+      "at": "32:32",
+      "definition": [
+        "read-config/full/source.hcl:32:32-32:32"
+      ]
+    },
+    {
+      "at": "33:3",
+      "definition": [
+        "read-config/full/source.hcl:33:3-33:3"
+      ]
+    },
+    {
+      "at": "33:30",
+      "definition": [
+        "read-config/full/source.hcl:33:30-33:30"
+      ]
+    },
+    {
+      "at": "35:3",
+      "definition": [
+        "read-config/full/source.hcl:35:3-35:3"
+      ]
+    },
+    {
+      "at": "35:20",
+      "definition": [
+        "read-config/full/source.hcl:35:20-35:20"
+      ]
+    },
+    {
+      "at": "36:5",
+      "definition": [
+        "read-config/full/source.hcl:36:5-36:5"
+      ]
+    },
+    {
+      "at": "36:18",
+      "definition": [
+        "read-config/full/source.hcl:36:18-36:18"
+      ]
+    },
+    {
+      "at": "36:27",
+      "definition": [
+        "read-config/full/source.hcl:36:27-36:27"
+      ]
+    },
+    {
+      "at": "37:5",
+      "definition": [
+        "read-config/full/source.hcl:37:5-37:5"
+      ]
+    },
+    {
+      "at": "37:28",
+      "definition": [
+        "read-config/full/source.hcl:37:28-37:28"
+      ]
+    },
+    {
+      "at": "38:5",
+      "definition": [
+        "read-config/full/source.hcl:38:5-38:5"
+      ]
+    },
+    {
+      "at": "38:28",
+      "definition": [
+        "read-config/full/source.hcl:38:28-38:28"
+      ]
+    },
+    {
+      "at": "39:5",
+      "definition": [
+        "read-config/full/source.hcl:39:5-39:5"
+      ]
+    },
+    {
+      "at": "40:7",
+      "definition": [
+        "read-config/full/source.hcl:40:7-40:7"
+      ]
+    },
+    {
+      "at": "40:28",
+      "definition": [
+        "read-config/full/source.hcl:40:28-40:28"
+      ]
+    },
+    {
+      "at": "44:3",
+      "definition": [
+        "read-config/full/source.hcl:44:3-44:3"
+      ]
+    },
+    {
+      "at": "44:16",
+      "definition": [
+        "read-config/full/source.hcl:44:16-44:16"
+      ]
+    },
+    {
+      "at": "45:5",
+      "definition": [
+        "read-config/full/source.hcl:45:5-45:5"
+      ]
+    },
+    {
+      "at": "45:18",
+      "definition": [
+        "read-config/full/source.hcl:45:18-45:18"
+      ]
+    },
+    {
+      "at": "45:27",
+      "definition": [
+        "read-config/full/source.hcl:45:27-45:27"
+      ]
+    },
+    {
+      "at": "46:5",
+      "definition": [
+        "read-config/full/source.hcl:46:5-46:5"
+      ]
+    },
+    {
+      "at": "46:17",
+      "definition": [
+        "read-config/full/source.hcl:46:17-46:17"
+      ]
+    },
+    {
+      "at": "46:26",
+      "definition": [
+        "read-config/full/source.hcl:46:26-46:26"
+      ]
+    },
+    {
+      "at": "47:5",
+      "definition": [
+        "read-config/full/source.hcl:47:5-47:5"
+      ]
+    },
+    {
+      "at": "47:20",
+      "definition": [
+        "read-config/full/source.hcl:47:20-47:20"
+      ]
+    },
+    {
+      "at": "50:3",
+      "definition": [
+        "read-config/full/source.hcl:50:3-50:3"
+      ]
+    },
+    {
+      "at": "50:15",
+      "definition": [
+        "read-config/full/source.hcl:50:15-50:15"
+      ]
+    },
+    {
+      "at": "51:5",
+      "definition": [
+        "read-config/full/source.hcl:51:5-51:5"
+      ]
+    },
+    {
+      "at": "51:18",
+      "definition": [
+        "read-config/full/source.hcl:51:18-51:18"
+      ]
+    },
+    {
+      "at": "51:27",
+      "definition": [
+        "read-config/full/source.hcl:51:27-51:27"
+      ]
+    },
+    {
+      "at": "52:5",
+      "definition": [
+        "read-config/full/source.hcl:52:5-52:5"
+      ]
+    },
+    {
+      "at": "52:17",
+      "definition": [
+        "read-config/full/source.hcl:52:17-52:17"
+      ]
+    },
+    {
+      "at": "52:26",
+      "definition": [
+        "read-config/full/source.hcl:52:26-52:26"
+      ]
+    },
+    {
+      "at": "53:5",
+      "definition": [
+        "read-config/full/source.hcl:53:5-53:5"
+      ]
+    },
+    {
+      "at": "53:20",
+      "definition": [
+        "read-config/full/source.hcl:53:20-53:20"
+      ]
+    },
+    {
+      "at": "57:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
+      "definition": [
+        "read-config/full/source.hcl:57:1-57:1"
+      ]
+    },
+    {
+      "at": "57:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "58:3",
+      "definition": [
+        "read-config/full/source.hcl:58:3-58:3"
+      ]
+    },
+    {
+      "at": "58:13",
+      "definition": [
+        "read-config/full/source.hcl:58:13-58:13"
+      ]
+    },
+    {
+      "at": "61:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)",
+      "definition": [
+        "read-config/full/source.hcl:61:1-61:1"
+      ]
+    },
+    {
+      "at": "61:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "at": "61:21",
+      "definition": [
+        "read-config/full/source.hcl:61:21-61:21"
+      ]
+    },
+    {
+      "at": "62:1",
+      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)",
+      "definition": [
+        "read-config/full/source.hcl:62:1-62:1"
+      ]
+    },
+    {
+      "at": "62:2",
+      "completion": [
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "62:33",
+      "definition": [
+        "read-config/full/source.hcl:62:33-62:33"
+      ]
+    },
+    {
+      "at": "63:1",
+      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)",
+      "definition": [
+        "read-config/full/source.hcl:63:1-63:1"
+      ]
+    },
+    {
+      "at": "63:2",
+      "completion": [
+        "terragrunt_version_constraint"
+      ]
+    },
+    {
+      "at": "63:34",
+      "definition": [
+        "read-config/full/source.hcl:63:34-63:34"
+      ]
+    },
+    {
+      "at": "64:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)",
+      "definition": [
+        "read-config/full/source.hcl:64:1-64:1"
+      ]
+    },
+    {
+      "at": "64:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "64:17",
+      "definition": [
+        "read-config/full/source.hcl:64:17-64:17"
+      ]
+    },
+    {
+      "at": "65:1",
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
+      "definition": [
+        "read-config/full/source.hcl:65:1-65:1"
+      ]
+    },
+    {
+      "at": "65:2",
+      "completion": [
+        "prevent_destroy"
+      ]
+    },
+    {
+      "at": "65:19",
+      "definition": [
+        "read-config/full/source.hcl:65:19-65:19"
+      ]
+    },
+    {
+      "at": "66:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)",
+      "definition": [
+        "read-config/full/source.hcl:66:1-66:1"
+      ]
+    },
+    {
+      "at": "66:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "66:13",
+      "definition": [
+        "read-config/full/source.hcl:66:13-66:13"
+      ]
+    },
+    {
+      "at": "68:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
+      "definition": [
+        "read-config/full/source.hcl:68:1-68:1"
+      ]
+    },
+    {
+      "at": "68:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "69:3",
+      "definition": [
+        "read-config/full/source.hcl:69:3-69:3"
+      ]
+    },
+    {
+      "at": "69:8",
+      "definition": [
+        "read-config/full/source.hcl:69:8-69:8"
+      ]
+    },
+    {
+      "at": "70:3",
+      "definition": [
+        "read-config/full/source.hcl:70:3-70:3"
+      ]
+    },
+    {
+      "at": "70:15",
+      "definition": [
+        "read-config/full/source.hcl:70:15-70:15"
+      ]
+    },
+    {
+      "at": "71:3",
+      "definition": [
+        "read-config/full/source.hcl:71:3-71:3"
+      ]
+    },
+    {
+      "at": "71:12",
+      "definition": [
+        "read-config/full/source.hcl:71:12-71:12"
+      ]
+    },
+    {
+      "at": "74:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "read-config/full/source.hcl:74:1-74:1"
+      ]
+    },
+    {
+      "at": "74:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "75:3",
+      "definition": [
+        "read-config/full/source.hcl:75:3-75:3"
+      ]
+    },
+    {
+      "at": "75:10",
+      "definition": [
+        "read-config/full/source.hcl:75:10-75:10"
+      ]
+    }
+  ],
+  "formats": true
+}

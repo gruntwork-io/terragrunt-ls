@@ -1,0 +1,127 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:23",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:8:23-8:23"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:23",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:9:23-9:23"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:23",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:10:23-10:23"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:25",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:11:25-11:25"
+      ]
+    },
+    {
+      "at": "11:52",
+      "definition": [
+        "gcs-parallel-state-init/root.hcl:11:52-11:52"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,56 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/broken-locals/not-existing-file-that-will-fail-locals-evaluating.yaml\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "2:21-2:39 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/broken-locals/not-existing-file-that-will-fail-locals-evaluating.yaml."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "broken-locals/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "broken-locals/terragrunt.hcl:2:3-2:7 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "broken-locals/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "broken-locals/terragrunt.hcl:2:3-2:7"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "broken-locals/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:21",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
+      "definition": [
+        "broken-locals/terragrunt.hcl:2:21-2:21"
+      ]
+    },
+    {
+      "at": "2:40",
+      "definition": [
+        "broken-locals/terragrunt.hcl:2:40-2:40"
+      ]
+    }
+  ],
+  "formats": false
+}

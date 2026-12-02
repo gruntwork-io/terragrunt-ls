@@ -1,0 +1,142 @@
+{
+  "diagnostics": [
+    "8:25-8:29 error [HCL] Unsupported attribute: This object does not have an attribute named \"sub\".",
+    "8:54-8:58 error [HCL] Unsupported attribute: This object does not have an attribute named \"rgs\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:15",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "8:26",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:26-8:26"
+      ]
+    },
+    {
+      "at": "8:30",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:30-8:30"
+      ]
+    },
+    {
+      "at": "8:38",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:38-8:38"
+      ]
+    },
+    {
+      "at": "8:41",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:41-8:41"
+      ]
+    },
+    {
+      "at": "8:44",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:44-8:44"
+      ]
+    },
+    {
+      "at": "8:55",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:55-8:55"
+      ]
+    },
+    {
+      "at": "8:59",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:59-8:59"
+      ]
+    },
+    {
+      "at": "8:67",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:67-8:67"
+      ]
+    },
+    {
+      "at": "8:72",
+      "definition": [
+        "dependency-include-remote-state/_shared/remote_state.hcl:8:72-8:72"
+      ]
+    }
+  ],
+  "formats": false
+}

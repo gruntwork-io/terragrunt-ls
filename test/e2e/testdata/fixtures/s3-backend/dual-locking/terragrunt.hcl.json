@@ -1,0 +1,275 @@
+{
+  "probes": [
+    {
+      "at": "7:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "7:10",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:7:10-7:10"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "13:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:13:1-13:1"
+      ]
+    },
+    {
+      "at": "13:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "13:10",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:13:10-13:10"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:14",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:18:14-18:14"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:18",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:20:18-20:18"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "21:18",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:21:18-21:18"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:39",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:24:39-24:39"
+      ]
+    },
+    {
+      "at": "25:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:25:5-25:5"
+      ]
+    },
+    {
+      "at": "25:39",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:25:39-25:39"
+      ]
+    },
+    {
+      "at": "26:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:26:5-26:5"
+      ]
+    },
+    {
+      "at": "26:39",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:26:39-26:39"
+      ]
+    },
+    {
+      "at": "27:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:27:5-27:5"
+      ]
+    },
+    {
+      "at": "27:38",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:27:38-27:38"
+      ]
+    },
+    {
+      "at": "28:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:28:5-28:5"
+      ]
+    },
+    {
+      "at": "28:39",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:28:39-28:39"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:38",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:29:38-29:38"
+      ]
+    },
+    {
+      "at": "30:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:30:5-30:5"
+      ]
+    },
+    {
+      "at": "30:38",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:30:38-30:38"
+      ]
+    },
+    {
+      "at": "30:46",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:30:46-30:46"
+      ]
+    },
+    {
+      "at": "30:77",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:30:77-30:77"
+      ]
+    },
+    {
+      "at": "31:5",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:31:5-31:5"
+      ]
+    },
+    {
+      "at": "31:38",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:31:38-31:38"
+      ]
+    },
+    {
+      "at": "31:46",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:31:46-31:46"
+      ]
+    },
+    {
+      "at": "31:68",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:31:68-31:68"
+      ]
+    },
+    {
+      "at": "35:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:35:1-35:1"
+      ]
+    },
+    {
+      "at": "35:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "36:3",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:36:3-36:3"
+      ]
+    },
+    {
+      "at": "36:13",
+      "definition": [
+        "s3-backend/dual-locking/terragrunt.hcl:36:13-36:13"
+      ]
+    }
+  ],
+  "formats": false
+}

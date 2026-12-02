@@ -1,0 +1,325 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:23",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:2:23-2:23"
+      ]
+    },
+    {
+      "at": "2:28",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:2:28-2:28"
+      ]
+    },
+    {
+      "at": "2:37",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:2:37-2:37"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:15",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:15-3:15"
+      ]
+    },
+    {
+      "at": "3:24",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:24-3:24"
+      ]
+    },
+    {
+      "at": "3:32",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:32-3:32"
+      ]
+    },
+    {
+      "at": "3:37",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:37-3:37"
+      ]
+    },
+    {
+      "at": "3:47",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:3:47-3:47"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:17",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "6:22",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:6:22-6:22"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:17",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:7:17-7:17"
+      ]
+    },
+    {
+      "at": "7:22",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:7:22-7:22"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "12:22",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:12:22-12:22"
+      ]
+    },
+    {
+      "at": "12:27",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:12:27-12:27"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:22",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:13:22-13:22"
+      ]
+    },
+    {
+      "at": "13:27",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:13:27-13:27"
+      ]
+    },
+    {
+      "at": "13:34",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:13:34-13:34"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:25",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:25-14:25"
+      ]
+    },
+    {
+      "at": "14:28",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:28-14:28"
+      ]
+    },
+    {
+      "at": "14:33",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:33-14:33"
+      ]
+    },
+    {
+      "at": "14:40",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:40-14:40"
+      ]
+    },
+    {
+      "at": "14:54",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:54-14:54"
+      ]
+    },
+    {
+      "at": "14:59",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:59-14:59"
+      ]
+    },
+    {
+      "at": "14:69",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:69-14:69"
+      ]
+    },
+    {
+      "at": "14:78",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:78-14:78"
+      ]
+    },
+    {
+      "at": "14:83",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:83-14:83"
+      ]
+    },
+    {
+      "at": "14:94",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:94-14:94"
+      ]
+    },
+    {
+      "at": "14:99",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:99-14:99"
+      ]
+    },
+    {
+      "at": "14:106",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:14:106-14:106"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "15:25",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:25-15:25"
+      ]
+    },
+    {
+      "at": "15:34",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:34-15:34"
+      ]
+    },
+    {
+      "at": "15:39",
+      "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:39-15:39"
+      ]
+    },
+    {
+      "at": "15:48",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:48-15:48"
+      ]
+    },
+    {
+      "at": "15:51",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:51-15:51"
+      ]
+    },
+    {
+      "at": "15:60",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:60-15:60"
+      ]
+    },
+    {
+      "at": "15:65",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/stack-include/catalog/components.hcl:15:65-15:65"
+      ]
+    }
+  ],
+  "formats": false
+}

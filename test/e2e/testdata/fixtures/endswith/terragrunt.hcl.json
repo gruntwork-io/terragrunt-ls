@@ -1,0 +1,198 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "endswith/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "endswith/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "endswith/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:25",
+      "definition": [
+        "endswith/terragrunt.hcl:2:25-2:25"
+      ]
+    },
+    {
+      "at": "2:40",
+      "definition": [
+        "endswith/terragrunt.hcl:2:40-2:40"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "endswith/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:15",
+      "definition": [
+        "endswith/terragrunt.hcl:3:15-3:15"
+      ]
+    },
+    {
+      "at": "3:25",
+      "definition": [
+        "endswith/terragrunt.hcl:3:25-3:25"
+      ]
+    },
+    {
+      "at": "3:40",
+      "definition": [
+        "endswith/terragrunt.hcl:3:40-3:40"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "endswith/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:15",
+      "definition": [
+        "endswith/terragrunt.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "4:25",
+      "definition": [
+        "endswith/terragrunt.hcl:4:25-4:25"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "endswith/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:15",
+      "definition": [
+        "endswith/terragrunt.hcl:5:15-5:15"
+      ]
+    },
+    {
+      "at": "5:25",
+      "definition": [
+        "endswith/terragrunt.hcl:5:25-5:25"
+      ]
+    },
+    {
+      "at": "5:40",
+      "definition": [
+        "endswith/terragrunt.hcl:5:40-5:40"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "endswith/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:15",
+      "definition": [
+        "endswith/terragrunt.hcl:6:15-6:15"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "endswith/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:15",
+      "definition": [
+        "endswith/terragrunt.hcl:7:15-7:15"
+      ]
+    },
+    {
+      "at": "7:29",
+      "definition": [
+        "endswith/terragrunt.hcl:7:29-7:29"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "endswith/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:15",
+      "definition": [
+        "endswith/terragrunt.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "8:25",
+      "definition": [
+        "endswith/terragrunt.hcl:8:25-8:25"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "endswith/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:15",
+      "definition": [
+        "endswith/terragrunt.hcl:9:15-9:15"
+      ]
+    },
+    {
+      "at": "9:29",
+      "definition": [
+        "endswith/terragrunt.hcl:9:29-9:29"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "endswith/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "endswith/terragrunt.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "10:25",
+      "definition": [
+        "endswith/terragrunt.hcl:10:25-10:25"
+      ]
+    },
+    {
+      "at": "10:30",
+      "definition": [
+        "endswith/terragrunt.hcl:10:30-10:30"
+      ]
+    }
+  ],
+  "formats": false
+}

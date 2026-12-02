@@ -1,0 +1,307 @@
+{
+  "diagnostics": [
+    "12:17-12:40 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/catalog/complex/region.hcl\".",
+    "17:10-17:11 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "catalog/complex/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:15",
+        "edits": [
+          "catalog/complex/root.hcl:3:3-3:15 renamed",
+          "catalog/complex/root.hcl:20:33-20:45 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "catalog/complex/root.hcl:3:3-3:3"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:3:3-3:15",
+        "catalog/complex/root.hcl:20:33-20:45"
+      ]
+    },
+    {
+      "at": "3:18",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "catalog/complex/root.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "3:41",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "catalog/complex/root.hcl:3:41-3:41"
+      ]
+    },
+    {
+      "at": "3:65",
+      "definition": [
+        "catalog/complex/root.hcl:3:65-3:65"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:14",
+        "edits": [
+          "catalog/complex/root.hcl:6:3-6:14 renamed",
+          "catalog/complex/root.hcl:25:22-25:33 renamed"
+        ]
+      },
+      "at": "6:3",
+      "definition": [
+        "catalog/complex/root.hcl:6:3-6:3"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:6:3-6:14",
+        "catalog/complex/root.hcl:25:22-25:33"
+      ]
+    },
+    {
+      "at": "6:17",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "catalog/complex/root.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "6:40",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "catalog/complex/root.hcl:6:40-6:40"
+      ]
+    },
+    {
+      "at": "6:64",
+      "definition": [
+        "catalog/complex/root.hcl:6:64-6:64"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:3-9:15",
+        "edits": [
+          "catalog/complex/root.hcl:9:3-9:15 renamed"
+        ]
+      },
+      "at": "9:3",
+      "definition": [
+        "catalog/complex/root.hcl:9:3-9:3"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:9:3-9:15"
+      ]
+    },
+    {
+      "at": "9:18",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "catalog/complex/root.hcl:9:18-9:18"
+      ]
+    },
+    {
+      "at": "9:41",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "catalog/complex/root.hcl:9:41-9:41"
+      ]
+    },
+    {
+      "at": "9:65",
+      "definition": [
+        "catalog/complex/root.hcl:9:65-9:65"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:3-12:14",
+        "edits": [
+          "catalog/complex/root.hcl:12:3-12:14 renamed"
+        ]
+      },
+      "at": "12:3",
+      "definition": [
+        "catalog/complex/root.hcl:12:3-12:3"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:12:3-12:14"
+      ]
+    },
+    {
+      "at": "12:17",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "catalog/complex/root.hcl:12:17-12:17"
+      ]
+    },
+    {
+      "at": "12:41",
+      "definition": [
+        "catalog/complex/root.hcl:12:41-12:41"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
+      "definition": [
+        "catalog/complex/root.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "catalog/complex/root.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "18:6",
+      "definition": [
+        "catalog/complex/root.hcl:18:6-18:6"
+      ]
+    },
+    {
+      "at": "19:6",
+      "definition": [
+        "catalog/complex/root.hcl:19:6-19:6"
+      ]
+    },
+    {
+      "at": "20:6",
+      "definition": [
+        "catalog/complex/root.hcl:20:6-20:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "20:33-20:45",
+        "edits": [
+          "catalog/complex/root.hcl:3:3-3:15 renamed",
+          "catalog/complex/root.hcl:20:33-20:45 renamed"
+        ]
+      },
+      "at": "20:27",
+      "definition": [
+        "catalog/complex/root.hcl:3:3-3:15"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:3:3-3:15",
+        "catalog/complex/root.hcl:20:33-20:45"
+      ]
+    },
+    {
+      "rename": {
+        "range": "20:33-20:45",
+        "edits": [
+          "catalog/complex/root.hcl:3:3-3:15 renamed",
+          "catalog/complex/root.hcl:20:33-20:45 renamed"
+        ]
+      },
+      "at": "20:33",
+      "definition": [
+        "catalog/complex/root.hcl:3:3-3:15"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:3:3-3:15",
+        "catalog/complex/root.hcl:20:33-20:45"
+      ]
+    },
+    {
+      "at": "20:46",
+      "definition": [
+        "catalog/complex/root.hcl:20:46-20:46"
+      ]
+    },
+    {
+      "at": "20:53",
+      "definition": [
+        "catalog/complex/root.hcl:20:53-20:53"
+      ]
+    },
+    {
+      "at": "20:64",
+      "definition": [
+        "catalog/complex/root.hcl:20:64-20:64"
+      ]
+    },
+    {
+      "at": "24:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "catalog/complex/root.hcl:24:1-24:1"
+      ]
+    },
+    {
+      "at": "24:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "catalog/complex/root.hcl:25:3-25:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "25:22-25:33",
+        "edits": [
+          "catalog/complex/root.hcl:6:3-6:14 renamed",
+          "catalog/complex/root.hcl:25:22-25:33 renamed"
+        ]
+      },
+      "at": "25:16",
+      "definition": [
+        "catalog/complex/root.hcl:6:3-6:14"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:6:3-6:14",
+        "catalog/complex/root.hcl:25:22-25:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "25:22-25:33",
+        "edits": [
+          "catalog/complex/root.hcl:6:3-6:14 renamed",
+          "catalog/complex/root.hcl:25:22-25:33 renamed"
+        ]
+      },
+      "at": "25:22",
+      "definition": [
+        "catalog/complex/root.hcl:6:3-6:14"
+      ],
+      "references": [
+        "catalog/complex/root.hcl:6:3-6:14",
+        "catalog/complex/root.hcl:25:22-25:33"
+      ]
+    },
+    {
+      "at": "25:34",
+      "definition": [
+        "catalog/complex/root.hcl:25:34-25:34"
+      ]
+    },
+    {
+      "at": "25:41",
+      "definition": [
+        "catalog/complex/root.hcl:25:41-25:41"
+      ]
+    }
+  ],
+  "formats": false
+}

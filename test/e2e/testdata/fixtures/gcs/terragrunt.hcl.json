@@ -1,0 +1,114 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "gcs/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "gcs/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "gcs/terragrunt.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "gcs/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "gcs/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "gcs/terragrunt.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "gcs/terragrunt.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:17",
+      "definition": [
+        "gcs/terragrunt.hcl:7:17-7:17"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "gcs/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:17",
+      "definition": [
+        "gcs/terragrunt.hcl:8:17-8:17"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "gcs/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:17",
+      "definition": [
+        "gcs/terragrunt.hcl:9:17-9:17"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "gcs/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "gcs/terragrunt.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "12:16",
+      "definition": [
+        "gcs/terragrunt.hcl:12:16-12:16"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "gcs/terragrunt.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:16",
+      "definition": [
+        "gcs/terragrunt.hcl:13:16-13:16"
+      ]
+    }
+  ],
+  "formats": false
+}

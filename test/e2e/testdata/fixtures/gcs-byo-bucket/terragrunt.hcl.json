@@ -1,0 +1,60 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:15",
+      "definition": [
+        "gcs-byo-bucket/terragrunt.hcl:11:15-11:15"
+      ]
+    }
+  ],
+  "formats": false
+}

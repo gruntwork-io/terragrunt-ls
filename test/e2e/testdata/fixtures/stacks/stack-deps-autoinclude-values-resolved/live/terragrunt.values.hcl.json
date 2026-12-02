@@ -1,0 +1,17 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "stacks/stack-deps-autoinclude-values-resolved/live/terragrunt.values.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:11",
+      "definition": [
+        "stacks/stack-deps-autoinclude-values-resolved/live/terragrunt.values.hcl:1:11-1:11"
+      ]
+    }
+  ],
+  "formats": false
+}

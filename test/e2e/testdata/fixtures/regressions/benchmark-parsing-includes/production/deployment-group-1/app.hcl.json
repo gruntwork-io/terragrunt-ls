@@ -1,0 +1,99 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:14",
+        "edits": [
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14 renamed",
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:3"
+      ],
+      "references": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14",
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43"
+      ]
+    },
+    {
+      "at": "2:17",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:17-2:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:7",
+        "edits": [
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:3-3:7 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:3-3:3"
+      ],
+      "references": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:3-3:7"
+      ]
+    },
+    {
+      "at": "3:17",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:17-3:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:32-3:43",
+        "edits": [
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14 renamed",
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43 renamed"
+        ]
+      },
+      "at": "3:26",
+      "hover": "```hcl\ncurrent_dir = \"<fixtures>/regressions/benchmark-parsing-includes/production/deployment-group-1\"\n```",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14"
+      ],
+      "references": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14",
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:32-3:43",
+        "edits": [
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14 renamed",
+          "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43 renamed"
+        ]
+      },
+      "at": "3:32",
+      "hover": "```hcl\ncurrent_dir = \"<fixtures>/regressions/benchmark-parsing-includes/production/deployment-group-1\"\n```",
+      "definition": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14"
+      ],
+      "references": [
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:2:3-2:14",
+        "regressions/benchmark-parsing-includes/production/deployment-group-1/app.hcl:3:32-3:43"
+      ]
+    }
+  ],
+  "formats": false
+}

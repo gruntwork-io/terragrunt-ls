@@ -1,0 +1,70 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "root-terragrunt-hcl-regression/bar/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "root-terragrunt-hcl-regression/bar/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "root-terragrunt-hcl-regression/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "root-terragrunt-hcl-regression/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:34",
+      "definition": [
+        "root-terragrunt-hcl-regression/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "root-terragrunt-hcl-regression/bar/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "root-terragrunt-hcl-regression/bar/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "root-terragrunt-hcl-regression/bar/terragrunt.hcl:7:13-7:13"
+      ]
+    }
+  ],
+  "formats": false
+}

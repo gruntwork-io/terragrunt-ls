@@ -1,0 +1,103 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "4:8",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:4:8-4:8"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "9:12",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:9:12-9:12"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "10:19",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:10:19-10:19"
+      ]
+    },
+    {
+      "at": "10:35",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:10:35-10:35"
+      ]
+    },
+    {
+      "at": "11:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:11:7-11:7"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/live/terragrunt.stack.hcl:11:17-11:17"
+      ]
+    }
+  ],
+  "formats": false
+}

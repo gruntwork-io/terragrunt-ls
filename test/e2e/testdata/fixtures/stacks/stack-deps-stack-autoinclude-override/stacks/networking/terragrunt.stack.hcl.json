@@ -1,0 +1,157 @@
+{
+  "diagnostics": [
+    "11:15-11:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
+    "11:15-11:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:11:15-11:15"
+      ]
+    },
+    {
+      "at": "11:31",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:11:31-11:31"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:17",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:16:17-16:17"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:21:1-21:1"
+      ]
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "21:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:21:7-21:7"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:22:15-22:15"
+      ]
+    },
+    {
+      "at": "22:31",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:22:31-22:31"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "23:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:23:13-23:13"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:25:3-25:3"
+      ]
+    },
+    {
+      "at": "26:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:26:5-26:5"
+      ]
+    },
+    {
+      "at": "27:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:27:7-27:7"
+      ]
+    },
+    {
+      "at": "27:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-override/stacks/networking/terragrunt.stack.hcl:27:13-27:13"
+      ]
+    }
+  ],
+  "formats": false
+}

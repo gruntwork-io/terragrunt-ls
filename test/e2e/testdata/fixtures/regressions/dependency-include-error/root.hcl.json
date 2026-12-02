@@ -1,0 +1,117 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:3-10:15",
+        "edits": [
+          "regressions/dependency-include-error/root.hcl:10:3-10:15 renamed"
+        ]
+      },
+      "at": "10:3",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:3-10:3"
+      ],
+      "references": [
+        "regressions/dependency-include-error/root.hcl:10:3-10:15"
+      ]
+    },
+    {
+      "at": "10:18",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:18-10:18"
+      ]
+    },
+    {
+      "at": "10:22",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:22-10:22"
+      ]
+    },
+    {
+      "at": "10:45",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:45-10:45"
+      ]
+    },
+    {
+      "at": "10:69",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:69-10:69"
+      ]
+    },
+    {
+      "at": "10:85",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:10:85-10:85"
+      ]
+    },
+    {
+      "at": "13:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:13:1-13:1"
+      ]
+    },
+    {
+      "at": "13:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "14:17",
+      "definition": [
+        "regressions/dependency-include-error/root.hcl:14:17-14:17"
+      ]
+    }
+  ],
+  "formats": false
+}

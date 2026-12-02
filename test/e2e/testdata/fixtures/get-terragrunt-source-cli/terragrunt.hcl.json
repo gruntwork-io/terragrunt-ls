@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "get-terragrunt-source-cli/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "get-terragrunt-source-cli/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:23",
+      "hover": "Returns the value of the `--source` flag, or an empty string when it is not set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_source_cli_flag/)",
+      "definition": [
+        "get-terragrunt-source-cli/terragrunt.hcl:2:23-2:23"
+      ]
+    }
+  ],
+  "formats": false
+}

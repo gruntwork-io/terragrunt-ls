@@ -1,0 +1,105 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "hclvalidate/second/c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "hclvalidate/second/c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:10",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:5:10-5:10"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "dependencies",
+        "dependency",
+        "download_dir"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "10:18",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:10:18-10:18"
+      ]
+    },
+    {
+      "at": "10:20",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:10:20-10:20"
+      ]
+    },
+    {
+      "at": "10:28",
+      "definition": [
+        "hclvalidate/second/d/terragrunt.hcl:10:28-10:28"
+      ]
+    }
+  ],
+  "formats": false
+}

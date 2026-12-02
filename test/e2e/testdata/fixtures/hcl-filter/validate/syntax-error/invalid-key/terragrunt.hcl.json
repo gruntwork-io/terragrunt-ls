@@ -1,0 +1,32 @@
+{
+  "diagnostics": [
+    "2:1-2:4 error [HCL] Argument or block definition required: An argument or block definition is required here. To set an argument, use the equals sign \"=\" to introduce the argument value."
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "definition": [
+        "hcl-filter/validate/syntax-error/invalid-key/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:5",
+      "definition": [
+        "hcl-filter/validate/syntax-error/invalid-key/terragrunt.hcl:2:5-2:5"
+      ]
+    },
+    {
+      "at": "2:9",
+      "definition": [
+        "hcl-filter/validate/syntax-error/invalid-key/terragrunt.hcl:2:9-2:9"
+      ]
+    },
+    {
+      "at": "2:16",
+      "definition": [
+        "hcl-filter/validate/syntax-error/invalid-key/terragrunt.hcl:2:16-2:16"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,40 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/live/common/stack_config.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:12",
+        "edits": [
+          "stacks/get-original-terragrunt-dir/live/common/stack_config.hcl:2:3-2:12 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/live/common/stack_config.hcl:2:3-2:3"
+      ],
+      "references": [
+        "stacks/get-original-terragrunt-dir/live/common/stack_config.hcl:2:3-2:12"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file that Terragrunt is parsing.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_original_terragrunt_dir/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/live/common/stack_config.hcl:2:15-2:15"
+      ]
+    }
+  ],
+  "formats": false
+}

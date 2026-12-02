@@ -1,0 +1,160 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:7",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    },
+    {
+      "at": "3:11",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:11-3:11"
+      ]
+    },
+    {
+      "at": "3:22",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:22-3:22"
+      ]
+    },
+    {
+      "at": "3:29",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:29-3:29"
+      ]
+    },
+    {
+      "at": "3:40",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:40-3:40"
+      ]
+    },
+    {
+      "at": "3:43",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:43-3:43"
+      ]
+    },
+    {
+      "at": "3:50",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:50-3:50"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:16",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:7:16-7:16"
+      ]
+    },
+    {
+      "at": "7:23",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:7:23-7:23"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "8:20",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:8:20-8:20"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:20",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "9:10",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:20",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "9:16",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    }
+  ],
+  "formats": true
+}

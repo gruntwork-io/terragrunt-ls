@@ -1,0 +1,209 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:8",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:2:8-2:8"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:15",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:3:15-3:15"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:12",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:4:12-4:12"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:11:1-11:1"
+      ]
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:11:13-11:13"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "skip-dependencies/first/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:18",
+      "definition": [
+        "skip-dependencies/first/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "14:47",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:14:47-14:47"
+      ]
+    },
+    {
+      "at": "14:55",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:14:55-14:55"
+      ]
+    },
+    {
+      "at": "14:66",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:14:66-14:66"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:46",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:15:46-15:46"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "17:5",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:17:5-17:5"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:21:1-21:1"
+      ]
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "22:11",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:22:11-22:11"
+      ]
+    },
+    {
+      "at": "22:22",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:22:22-22:22"
+      ]
+    },
+    {
+      "at": "22:28",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:22:28-22:28"
+      ]
+    },
+    {
+      "at": "22:36",
+      "definition": [
+        "skip-dependencies/second/terragrunt.hcl:22:36-22:36"
+      ]
+    }
+  ],
+  "formats": true
+}

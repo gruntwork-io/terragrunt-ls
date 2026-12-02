@@ -1,0 +1,126 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:2:21-2:21"
+      ]
+    },
+    {
+      "at": "2:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:2:28-2:28"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:3:21-3:21"
+      ]
+    },
+    {
+      "at": "3:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:3:28-3:28"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:4:21-4:21"
+      ]
+    },
+    {
+      "at": "4:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:4:28-4:28"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:5:21-5:21"
+      ]
+    },
+    {
+      "at": "5:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:5:28-5:28"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:6:21-6:21"
+      ]
+    },
+    {
+      "at": "6:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:6:28-6:28"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:21",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:7:21-7:21"
+      ]
+    },
+    {
+      "at": "7:28",
+      "definition": [
+        "path-variable/stack-read/units/app/terragrunt.hcl:7:28-7:28"
+      ]
+    }
+  ],
+  "formats": false
+}

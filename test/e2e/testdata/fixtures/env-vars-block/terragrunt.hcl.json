@@ -1,0 +1,104 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:20",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:2:20-2:20"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "5:28",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:5:28-5:28"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:20",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:9:20-9:20"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:19",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:10:19-10:19"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:28",
+      "definition": [
+        "env-vars-block/terragrunt.hcl:13:28-13:28"
+      ]
+    }
+  ],
+  "formats": true
+}

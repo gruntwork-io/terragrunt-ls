@@ -1,0 +1,79 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "destroy-warning/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "destroy-warning/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:12",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:5:12-5:12"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "destroy-warning/app-v2/terragrunt.hcl:10:13-10:13"
+      ]
+    }
+  ],
+  "formats": false
+}

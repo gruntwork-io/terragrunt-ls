@@ -1,0 +1,411 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "path-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "path-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:17",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:15:17-15:17"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:22",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:16:22-16:22"
+      ]
+    },
+    {
+      "at": "16:27",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:16:27-16:27"
+      ]
+    },
+    {
+      "at": "16:30",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:16:30-16:30"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "17:22",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:17:22-17:22"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "20:9",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:20:9-20:9"
+      ]
+    },
+    {
+      "at": "20:20",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:20:20-20:20"
+      ]
+    },
+    {
+      "at": "20:25",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:20:25-20:25"
+      ],
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "25:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:25:7-25:7"
+      ]
+    },
+    {
+      "at": "25:21",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:25:21-25:21"
+      ]
+    },
+    {
+      "at": "25:26",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:25:26-25:26"
+      ],
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "26:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:26:7-26:7"
+      ]
+    },
+    {
+      "at": "26:21",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:26:21-26:21"
+      ]
+    },
+    {
+      "at": "26:25",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:26:25-26:25"
+      ]
+    },
+    {
+      "at": "26:30",
+      "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:26:30-26:30"
+      ],
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "26:37",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:26:37-26:37"
+      ]
+    },
+    {
+      "at": "27:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:7-27:7"
+      ]
+    },
+    {
+      "at": "27:24",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:24-27:24"
+      ]
+    },
+    {
+      "at": "27:30",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:30-27:30"
+      ]
+    },
+    {
+      "at": "27:34",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:34-27:34"
+      ]
+    },
+    {
+      "at": "27:37",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:37-27:37"
+      ]
+    },
+    {
+      "at": "27:42",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:27:42-27:42"
+      ],
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "28:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:7-28:7"
+      ]
+    },
+    {
+      "at": "28:22",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:22-28:22"
+      ]
+    },
+    {
+      "at": "28:26",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:26-28:26"
+      ]
+    },
+    {
+      "at": "28:31",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:31-28:31"
+      ]
+    },
+    {
+      "at": "28:35",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:35-28:35"
+      ]
+    },
+    {
+      "at": "28:40",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:40-28:40"
+      ],
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "28:52",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:52-28:52"
+      ]
+    },
+    {
+      "at": "28:57",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:57-28:57"
+      ]
+    },
+    {
+      "at": "28:60",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:60-28:60"
+      ]
+    },
+    {
+      "at": "28:71",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:71-28:71"
+      ]
+    },
+    {
+      "at": "28:74",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:74-28:74"
+      ]
+    },
+    {
+      "at": "28:82",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:28:82-28:82"
+      ]
+    },
+    {
+      "at": "29:7",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:29:7-29:7"
+      ]
+    },
+    {
+      "at": "29:21",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:29:21-29:21"
+      ]
+    },
+    {
+      "at": "29:32",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:29:32-29:32"
+      ]
+    },
+    {
+      "at": "29:35",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:29:35-29:35"
+      ]
+    },
+    {
+      "at": "29:43",
+      "definition": [
+        "path-variable/autoinclude/live/terragrunt.stack.hcl:29:43-29:43"
+      ]
+    }
+  ],
+  "formats": false
+}

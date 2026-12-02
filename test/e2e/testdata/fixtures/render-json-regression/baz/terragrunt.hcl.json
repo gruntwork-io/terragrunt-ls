@@ -1,0 +1,39 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "render-json-regression/baz/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:7",
+        "edits": [
+          "render-json-regression/baz/terragrunt.hcl:3:3-3:7 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "render-json-regression/baz/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "render-json-regression/baz/terragrunt.hcl:3:3-3:7"
+      ]
+    },
+    {
+      "at": "3:11",
+      "definition": [
+        "render-json-regression/baz/terragrunt.hcl:3:11-3:11"
+      ]
+    }
+  ],
+  "formats": false
+}

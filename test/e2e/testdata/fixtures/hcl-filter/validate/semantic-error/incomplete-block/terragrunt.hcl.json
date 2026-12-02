@@ -1,0 +1,46 @@
+{
+  "diagnostics": [
+    "2:6-3:1 error [HCL] Invalid expression: Expected the start of an expression, but found an invalid expression token.",
+    "2:6-3:1 error [HCL] Number out of range: number is outside the supported range of 1e-4096 to 1e4096"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:4",
+        "edits": [
+          "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:4 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:4"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint",
+        "terragrunt_version_constraint"
+      ]
+    }
+  ],
+  "formats": false
+}

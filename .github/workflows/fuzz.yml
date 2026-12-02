@@ -26,29 +26,18 @@ jobs:
       uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       with:
         version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-    - id: go-cache-paths
-      run: |
-        echo "go-build=$(go env GOCACHE)" >> "$GITHUB_OUTPUT"
-        echo "go-mod=$(go env GOMODCACHE)" >> "$GITHUB_OUTPUT"
 
     - id: corpus-week
       run: echo "week=$(date -u +%G-W%V)" >> "$GITHUB_OUTPUT"
 
-    # Restore only, so the fuzz corpus never lands in the build cache that test, lint and build save.
-    - name: Go Build Cache
-      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+    # The job never runs go-cache-save, which would put the fuzz corpus in the test build cache.
+    - name: Restore Go caches
+      uses: $/.github/actions/go-cache-restore
       with:
-        path: ${{ steps.go-cache-paths.outputs.go-build }}
-        key: ${{ runner.os }}-go-build-${{ hashFiles('**/go.sum') }}
-
-    - name: Go Mod Cache
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-      with:
-        path: ${{ steps.go-cache-paths.outputs.go-mod }}
-        key: ${{ runner.os }}-go-mod-${{ hashFiles('**/go.sum') }}
+        gocache-name: test
 
     # Keyed by run id, not by commit: main rarely moves, and a key that already
     # exists is never saved again, so a per-commit key would stop the corpus growing.
@@ -57,7 +46,7 @@ jobs:
     - name: Fuzz Corpus Cache
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
-        path: ${{ steps.go-cache-paths.outputs.go-build }}/fuzz
+        path: ${{ env.GO_CACHE_GOCACHE_PATH }}/fuzz
         key: ${{ runner.os }}-fuzz-corpus-${{ steps.corpus-week.outputs.week }}-${{ github.run_id }}
         restore-keys: |
           ${{ runner.os }}-fuzz-corpus-${{ steps.corpus-week.outputs.week }}-

@@ -1,0 +1,90 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:22",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:4:22-4:22"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:22",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:5:22-5:22"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:23",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:6:23-6:23"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "8:7",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:8:7-8:7"
+      ]
+    },
+    {
+      "at": "8:14",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:8:14-8:14"
+      ]
+    }
+  ],
+  "formats": false
+}

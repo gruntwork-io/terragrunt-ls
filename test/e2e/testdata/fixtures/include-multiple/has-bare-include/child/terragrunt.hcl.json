@@ -1,0 +1,327 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:2:36-2:36"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:6:20-6:20"
+      ]
+    },
+    {
+      "at": "6:44",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:6:44-6:44"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:21",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:7:21-7:21"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "10:10",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:10:10-10:10"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:44",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:15:1-15:1"
+      ]
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "15:13",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:15:13-15:13"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "include-multiple/has-bare-include/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:18",
+      "definition": [
+        "include-multiple/has-bare-include/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:22",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:18:22-18:22"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:22",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:19:22-19:22"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:23",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:20:23-20:23"
+      ]
+    },
+    {
+      "at": "20:31",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:20:31-20:31"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "22:7",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:22:7-22:7"
+      ]
+    },
+    {
+      "at": "22:14",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:22:14-22:14"
+      ]
+    },
+    {
+      "at": "27:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:27:1-27:1"
+      ]
+    },
+    {
+      "at": "27:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "28:20",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:28:20-28:20"
+      ]
+    },
+    {
+      "at": "29:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:29:3-29:3"
+      ]
+    },
+    {
+      "at": "29:20",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:29:20-29:20"
+      ]
+    },
+    {
+      "at": "30:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:30:3-30:3"
+      ]
+    },
+    {
+      "at": "30:21",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:30:21-30:21"
+      ]
+    },
+    {
+      "at": "30:29",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:30:29-30:29"
+      ]
+    },
+    {
+      "at": "31:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:31:3-31:3"
+      ]
+    },
+    {
+      "at": "32:5",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:32:5-32:5"
+      ]
+    },
+    {
+      "at": "32:12",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:32:12-32:12"
+      ]
+    },
+    {
+      "at": "35:3",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:35:3-35:3"
+      ]
+    },
+    {
+      "at": "35:13",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:35:13-35:13"
+      ]
+    },
+    {
+      "at": "35:24",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:35:24-35:24"
+      ]
+    },
+    {
+      "at": "35:28",
+      "definition": [
+        "include-multiple/has-bare-include/child/terragrunt.hcl:35:28-35:28"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,42 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
+      "definition": [
+        "path-variable/autoinclude/units/db/terragrunt.hcl:2:15-2:15"
+      ],
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

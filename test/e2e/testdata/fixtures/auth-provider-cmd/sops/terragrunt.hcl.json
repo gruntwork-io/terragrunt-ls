@@ -1,0 +1,129 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/auth-provider-cmd/sops/secrets.json\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "2:32-2:50 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/auth-provider-cmd/sops/secrets.json."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7 renamed",
+          "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7",
+        "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:21",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:21-2:21"
+      ]
+    },
+    {
+      "at": "2:32",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:32-2:32"
+      ]
+    },
+    {
+      "at": "2:51",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:51-2:51"
+      ]
+    },
+    {
+      "at": "2:67",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:67-2:67"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:21",
+        "edits": [
+          "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7 renamed",
+          "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21 renamed"
+        ]
+      },
+      "at": "6:11",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7",
+        "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:21",
+        "edits": [
+          "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7 renamed",
+          "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21 renamed"
+        ]
+      },
+      "at": "6:17",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "auth-provider-cmd/sops/terragrunt.hcl:2:3-2:7",
+        "auth-provider-cmd/sops/terragrunt.hcl:6:17-6:21"
+      ]
+    },
+    {
+      "at": "6:22",
+      "definition": [
+        "auth-provider-cmd/sops/terragrunt.hcl:6:22-6:22"
+      ]
+    }
+  ],
+  "formats": false
+}

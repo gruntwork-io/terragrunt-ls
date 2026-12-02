@@ -1,0 +1,238 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/x/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:18",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/x/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:18",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:12:18-12:18"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:18",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:13:18-13:18"
+      ]
+    },
+    {
+      "at": "22:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:22:1-22:1"
+      ]
+    },
+    {
+      "at": "22:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "23:14",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:23:14-23:14"
+      ]
+    },
+    {
+      "at": "24:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:24:3-24:3"
+      ]
+    },
+    {
+      "at": "24:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "25:5",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:25:5-25:5"
+      ]
+    },
+    {
+      "at": "25:18",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:25:18-25:18"
+      ]
+    },
+    {
+      "at": "26:5",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:26:5-26:5"
+      ]
+    },
+    {
+      "at": "26:18",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:26:18-26:18"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:15",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:15-29:15"
+      ]
+    },
+    {
+      "at": "29:19",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:19-29:19"
+      ]
+    },
+    {
+      "at": "29:30",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:30-29:30"
+      ]
+    },
+    {
+      "at": "29:32",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:32-29:32"
+      ]
+    },
+    {
+      "at": "29:40",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:40-29:40"
+      ]
+    },
+    {
+      "at": "29:52",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:52-29:52"
+      ]
+    },
+    {
+      "at": "29:61",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:61-29:61"
+      ]
+    },
+    {
+      "at": "29:64",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:64-29:64"
+      ]
+    },
+    {
+      "at": "29:75",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:75-29:75"
+      ]
+    },
+    {
+      "at": "29:77",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:77-29:77"
+      ]
+    },
+    {
+      "at": "29:85",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:85-29:85"
+      ]
+    },
+    {
+      "at": "29:92",
+      "definition": [
+        "stacks/stack-deps-dep-mock-merge/catalog/y/terragrunt.hcl:29:92-29:92"
+      ]
+    }
+  ],
+  "formats": false
+}

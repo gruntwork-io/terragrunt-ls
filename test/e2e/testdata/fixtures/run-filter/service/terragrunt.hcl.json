@@ -1,0 +1,282 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "run-filter/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "run-filter/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:15",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "run-filter/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:18",
+      "definition": [
+        "run-filter/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:14",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:15:14-15:14"
+      ]
+    },
+    {
+      "at": "19:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:19:1-19:1"
+      ]
+    },
+    {
+      "at": "19:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "19:13",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:19:13-19:13"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "run-filter/cache/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:18",
+      "definition": [
+        "run-filter/cache/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:17",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:22:17-22:17"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:26:1-26:1"
+      ]
+    },
+    {
+      "at": "26:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "at": "27:14",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:27:14-27:14"
+      ]
+    },
+    {
+      "at": "27:25",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:27:25-27:25"
+      ]
+    },
+    {
+      "at": "27:29",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:27:29-27:29"
+      ]
+    },
+    {
+      "at": "27:37",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:27:37-27:37"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "28:14",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:28:14-28:14"
+      ]
+    },
+    {
+      "at": "28:25",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:28:25-28:25"
+      ]
+    },
+    {
+      "at": "28:28",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:28:28-28:28"
+      ]
+    },
+    {
+      "at": "28:36",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:28:36-28:36"
+      ]
+    },
+    {
+      "at": "29:3",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:29:3-29:3"
+      ]
+    },
+    {
+      "at": "29:14",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:29:14-29:14"
+      ]
+    },
+    {
+      "at": "29:25",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:29:25-29:25"
+      ]
+    },
+    {
+      "at": "29:31",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:29:31-29:31"
+      ]
+    },
+    {
+      "at": "29:39",
+      "definition": [
+        "run-filter/service/terragrunt.hcl:29:39-29:39"
+      ]
+    }
+  ],
+  "formats": false
+}

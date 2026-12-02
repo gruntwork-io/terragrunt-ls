@@ -1,0 +1,29 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.values.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:12",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.values.hcl:1:12-1:12"
+      ]
+    },
+    {
+      "at": "2:1",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.values.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.values.hcl:2:13-2:13"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,126 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:36",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:5:36-5:36"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:36",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:6:36-6:36"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:36",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:7:36-7:36"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:36",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:8:36-8:36"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:36",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:9:36-9:36"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "12:16",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:12:16-12:16"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:16",
+      "definition": [
+        "gcs-impersonate/terragrunt.hcl:13:16-13:16"
+      ]
+    }
+  ],
+  "formats": false
+}

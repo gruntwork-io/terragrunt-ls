@@ -1,0 +1,166 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26"
+      ]
+    },
+    {
+      "at": "2:14",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "2:38",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:38-2:38"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:11",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:20-3:26",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26 renamed"
+        ]
+      },
+      "at": "3:14",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:20-3:26",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26 renamed"
+        ]
+      },
+      "at": "3:20",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:2:3-2:9",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:20-3:26"
+      ]
+    },
+    {
+      "at": "3:27",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:27-3:27"
+      ]
+    },
+    {
+      "at": "3:34",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:34-3:34"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:20-7:28",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28 renamed"
+        ]
+      },
+      "at": "7:14",
+      "hover": "```hcl\napp_name = \"myapp\"\n```",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:20-7:28",
+        "edits": [
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11 renamed",
+          "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28 renamed"
+        ]
+      },
+      "at": "7:20",
+      "hover": "```hcl\napp_name = \"myapp\"\n```",
+      "definition": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11"
+      ],
+      "references": [
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:3:3-3:11",
+        "regressions/dependency-original-terragrunt-dir/unit-b/terragrunt.hcl:7:20-7:28"
+      ]
+    }
+  ],
+  "formats": false
+}

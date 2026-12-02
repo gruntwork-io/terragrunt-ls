@@ -1,0 +1,46 @@
+{
+  "diagnostics": [
+    "4:9-5:1 error [HCL] Invalid expression: Expected the start of an expression, but found an invalid expression token.",
+    "4:9-5:1 error [HCL] Number out of range: number is outside the supported range of 1e-4096 to 1e4096"
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "hcl-filter/validate/stacks/syntax-error/stack2/terragrunt.stack.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "2:7",
+      "definition": [
+        "hcl-filter/validate/stacks/syntax-error/stack2/terragrunt.stack.hcl:2:7-2:7"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hcl-filter/validate/stacks/syntax-error/stack2/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "hcl-filter/validate/stacks/syntax-error/stack2/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hcl-filter/validate/stacks/syntax-error/stack2/terragrunt.stack.hcl:4:3-4:3"
+      ]
+    }
+  ],
+  "formats": true
+}

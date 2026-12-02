@@ -1,0 +1,55 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo HCL file evaluation\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:5-3:6",
+        "edits": [
+          "render-json-metadata/dependency/dependency/terragrunt.hcl:3:5-3:6 renamed"
+        ]
+      },
+      "at": "3:5",
+      "definition": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:5-3:5"
+      ],
+      "references": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:5-3:6"
+      ]
+    },
+    {
+      "at": "3:9",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:9-3:9"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "3:26",
+      "definition": [
+        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:26-3:26"
+      ]
+    }
+  ],
+  "formats": true
+}

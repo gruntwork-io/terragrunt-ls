@@ -1,0 +1,197 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:12:21-12:21"
+      ]
+    },
+    {
+      "at": "12:26",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:12:26-12:26"
+      ]
+    },
+    {
+      "at": "12:30",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:12:30-12:30"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:51",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:14:51-14:51"
+      ]
+    },
+    {
+      "at": "14:63",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:14:63-14:63"
+      ]
+    },
+    {
+      "at": "14:71",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:14:71-14:71"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "16:9",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:16:9-16:9"
+      ]
+    },
+    {
+      "at": "16:15",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:16:15-16:15"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "21:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:21:7-21:7"
+      ]
+    },
+    {
+      "at": "21:16",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:21:16-21:16"
+      ]
+    },
+    {
+      "at": "21:27",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:21:27-21:27"
+      ]
+    },
+    {
+      "at": "21:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:21:31-21:31"
+      ]
+    },
+    {
+      "at": "21:39",
+      "definition": [
+        "stacks/stack-deps-autoinclude-via-include-success/live/shared.hcl:21:39-21:39"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -102,6 +102,12 @@
 					"default": [],
 					"markdownDescription": "Patterns, such as `jq **`, for commands that `run_cmd()` is allowed to run while the language server parses a configuration. Each value is passed to the server as `--allow-cmd`. Requires `exec` in `#terragrunt-ls.allow#`. Workspace settings cannot set this."
 				},
+				"terragrunt-ls.fetchDocs": {
+					"scope": "machine",
+					"type": "boolean",
+					"default": true,
+					"markdownDescription": "Fetch the latest Terragrunt docs from docs.terragrunt.com for hover and completion. When off, the language server shows the docs compiled into it and any it cached before, as with `--no-docs-fetch`."
+				},
 				"terragrunt-ls.trace.server": {
 					"scope": "window",
 					"type": "string",

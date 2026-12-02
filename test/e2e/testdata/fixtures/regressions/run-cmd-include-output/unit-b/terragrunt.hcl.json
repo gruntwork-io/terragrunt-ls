@@ -1,0 +1,58 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"<fixtures>/regressions/run-cmd-include-output/scripts/emit_output.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd '<fixtures>/regressions/run-cmd-include-output/scripts/emit_output.sh **'."
+  ],
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "regressions/run-cmd-include-output/unit-b/terragrunt.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "4:10",
+      "definition": [
+        "regressions/run-cmd-include-output/unit-b/terragrunt.hcl:4:10-4:10"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:36",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:12",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,329 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "s3-backend/common.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "s3-backend/common.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "s3-backend/common.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/common.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "5:10",
+      "definition": [
+        "s3-backend/common.hcl:5:10-5:10"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "s3-backend/common.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "s3-backend/common.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/common.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "9:10",
+      "definition": [
+        "s3-backend/common.hcl:9:10-9:10"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "s3-backend/common.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "13:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/common.hcl:13:1-13:1"
+      ]
+    },
+    {
+      "at": "13:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "13:10",
+      "definition": [
+        "s3-backend/common.hcl:13:10-13:10"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "s3-backend/common.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "s3-backend/common.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "s3-backend/common.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:14",
+      "definition": [
+        "s3-backend/common.hcl:18:14-18:14"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "s3-backend/common.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "s3-backend/common.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:18",
+      "definition": [
+        "s3-backend/common.hcl:20:18-20:18"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "s3-backend/common.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "21:18",
+      "definition": [
+        "s3-backend/common.hcl:21:18-21:18"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "s3-backend/common.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "s3-backend/common.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:25",
+      "definition": [
+        "s3-backend/common.hcl:24:25-24:25"
+      ]
+    },
+    {
+      "at": "24:33",
+      "definition": [
+        "s3-backend/common.hcl:24:33-24:33"
+      ]
+    },
+    {
+      "at": "24:44",
+      "definition": [
+        "s3-backend/common.hcl:24:44-24:44"
+      ]
+    },
+    {
+      "at": "24:52",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "s3-backend/common.hcl:24:52-24:52"
+      ]
+    },
+    {
+      "at": "24:79",
+      "definition": [
+        "s3-backend/common.hcl:24:79-24:79"
+      ]
+    },
+    {
+      "at": "25:5",
+      "definition": [
+        "s3-backend/common.hcl:25:5-25:5"
+      ]
+    },
+    {
+      "at": "25:23",
+      "definition": [
+        "s3-backend/common.hcl:25:23-25:23"
+      ]
+    },
+    {
+      "at": "26:5",
+      "definition": [
+        "s3-backend/common.hcl:26:5-26:5"
+      ]
+    },
+    {
+      "at": "26:23",
+      "definition": [
+        "s3-backend/common.hcl:26:23-26:23"
+      ]
+    },
+    {
+      "at": "27:5",
+      "definition": [
+        "s3-backend/common.hcl:27:5-27:5"
+      ]
+    },
+    {
+      "at": "27:23",
+      "definition": [
+        "s3-backend/common.hcl:27:23-27:23"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "s3-backend/common.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:38",
+      "definition": [
+        "s3-backend/common.hcl:29:38-29:38"
+      ]
+    },
+    {
+      "at": "29:46",
+      "definition": [
+        "s3-backend/common.hcl:29:46-29:46"
+      ]
+    },
+    {
+      "at": "29:65",
+      "definition": [
+        "s3-backend/common.hcl:29:65-29:65"
+      ]
+    },
+    {
+      "at": "30:5",
+      "definition": [
+        "s3-backend/common.hcl:30:5-30:5"
+      ]
+    },
+    {
+      "at": "30:38",
+      "definition": [
+        "s3-backend/common.hcl:30:38-30:38"
+      ]
+    },
+    {
+      "at": "30:46",
+      "definition": [
+        "s3-backend/common.hcl:30:46-30:46"
+      ]
+    },
+    {
+      "at": "30:77",
+      "definition": [
+        "s3-backend/common.hcl:30:77-30:77"
+      ]
+    },
+    {
+      "at": "31:5",
+      "definition": [
+        "s3-backend/common.hcl:31:5-31:5"
+      ]
+    },
+    {
+      "at": "31:38",
+      "definition": [
+        "s3-backend/common.hcl:31:38-31:38"
+      ]
+    },
+    {
+      "at": "31:46",
+      "definition": [
+        "s3-backend/common.hcl:31:46-31:46"
+      ]
+    },
+    {
+      "at": "31:68",
+      "definition": [
+        "s3-backend/common.hcl:31:68-31:68"
+      ]
+    }
+  ],
+  "formats": false
+}

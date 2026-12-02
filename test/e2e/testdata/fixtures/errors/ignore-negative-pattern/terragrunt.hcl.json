@@ -1,0 +1,48 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:11",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:2:11-2:11"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "4:8",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:4:8-4:8"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:16",
+      "definition": [
+        "errors/ignore-negative-pattern/terragrunt.hcl:6:16-6:16"
+      ]
+    }
+  ],
+  "formats": false
+}

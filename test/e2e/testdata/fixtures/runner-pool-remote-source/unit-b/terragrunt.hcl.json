@@ -1,0 +1,124 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "runner-pool-remote-source/unit-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "runner-pool-remote-source/unit-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:10",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:13:10-13:10"
+      ]
+    },
+    {
+      "at": "13:21",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:13:21-13:21"
+      ]
+    },
+    {
+      "at": "13:28",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:13:28-13:28"
+      ]
+    },
+    {
+      "at": "13:36",
+      "definition": [
+        "runner-pool-remote-source/unit-b/terragrunt.hcl:13:36-13:36"
+      ]
+    }
+  ],
+  "formats": false
+}

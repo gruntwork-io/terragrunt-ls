@@ -1,0 +1,109 @@
+{
+  "diagnostics": [
+    "3:14-3:28 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
+    "3:14-3:28 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "2:8",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:2:8-2:8"
+      ]
+    },
+    {
+      "at": "3:2",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:3:2-3:2"
+      ]
+    },
+    {
+      "at": "3:14",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "3:30",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:3:30-3:30"
+      ]
+    },
+    {
+      "at": "4:2",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:4:2-4:2"
+      ]
+    },
+    {
+      "at": "4:10",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:4:10-4:10"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "8:8",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:8:8-8:8"
+      ]
+    },
+    {
+      "at": "9:2",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:9:2-9:2"
+      ]
+    },
+    {
+      "at": "9:14",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:9:14-9:14"
+      ]
+    },
+    {
+      "at": "9:30",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:9:30-9:30"
+      ]
+    },
+    {
+      "at": "10:2",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:10:2-10:2"
+      ]
+    },
+    {
+      "at": "10:10",
+      "definition": [
+        "stacks/nested/live-v2/terragrunt.stack.hcl:10:10-10:10"
+      ]
+    }
+  ],
+  "formats": true
+}

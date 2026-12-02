@@ -1,0 +1,177 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "1:8",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:1:8-1:8"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:11:1-11:1"
+      ]
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "11:7",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:11:7-11:7"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/strict/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/strict/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:13:13-13:13"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/malformed/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/units/malformed/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:13",
+      "definition": [
+        "stacks/stack-deps-stack-mock-rustfs/live/terragrunt.stack.hcl:18:13-18:13"
+      ]
+    }
+  ],
+  "formats": false
+}

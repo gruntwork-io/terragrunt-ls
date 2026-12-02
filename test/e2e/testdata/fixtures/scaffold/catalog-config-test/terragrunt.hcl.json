@@ -1,0 +1,48 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:3:12-3:12"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:14",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:4:14-4:14"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:14",
+      "definition": [
+        "scaffold/catalog-config-test/terragrunt.hcl:5:14-5:14"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,521 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:11:1-11:1"
+      ]
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "11:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:11:7-11:7"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:13:13-13:13"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:18:13-18:13"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:21:1-21:1"
+      ]
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "21:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:21:7-21:7"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "23:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:23:13-23:13"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:26:1-26:1"
+      ]
+    },
+    {
+      "at": "26:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "26:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:26:7-26:7"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "27:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "28:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:28:13-28:13"
+      ]
+    },
+    {
+      "at": "31:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:31:1-31:1"
+      ]
+    },
+    {
+      "at": "31:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "31:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:31:7-31:7"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "32:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "33:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:33:3-33:3"
+      ]
+    },
+    {
+      "at": "33:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:33:13-33:13"
+      ]
+    },
+    {
+      "at": "36:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:36:1-36:1"
+      ]
+    },
+    {
+      "at": "36:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "36:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:36:7-36:7"
+      ]
+    },
+    {
+      "at": "37:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "37:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "38:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:38:3-38:3"
+      ]
+    },
+    {
+      "at": "38:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:38:13-38:13"
+      ]
+    },
+    {
+      "at": "41:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:41:1-41:1"
+      ]
+    },
+    {
+      "at": "41:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "41:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:41:7-41:7"
+      ]
+    },
+    {
+      "at": "42:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "42:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "43:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:43:3-43:3"
+      ]
+    },
+    {
+      "at": "43:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:43:13-43:13"
+      ]
+    },
+    {
+      "at": "46:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:46:1-46:1"
+      ]
+    },
+    {
+      "at": "46:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "46:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:46:7-46:7"
+      ]
+    },
+    {
+      "at": "47:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "47:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "48:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:48:3-48:3"
+      ]
+    },
+    {
+      "at": "48:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:48:13-48:13"
+      ]
+    },
+    {
+      "at": "51:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:51:1-51:1"
+      ]
+    },
+    {
+      "at": "51:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "51:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:51:7-51:7"
+      ]
+    },
+    {
+      "at": "52:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "52:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "53:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:53:3-53:3"
+      ]
+    },
+    {
+      "at": "53:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:53:13-53:13"
+      ]
+    },
+    {
+      "at": "56:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:56:1-56:1"
+      ]
+    },
+    {
+      "at": "56:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "56:7",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:56:7-56:7"
+      ]
+    },
+    {
+      "at": "57:3",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "57:13",
+      "definition": [
+        "stacks/outputs-parallel/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "58:3",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:58:3-58:3"
+      ]
+    },
+    {
+      "at": "58:13",
+      "definition": [
+        "stacks/outputs-parallel/live/terragrunt.stack.hcl:58:13-58:13"
+      ]
+    }
+  ],
+  "formats": false
+}

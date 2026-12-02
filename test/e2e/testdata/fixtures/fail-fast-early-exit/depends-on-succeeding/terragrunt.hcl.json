@@ -1,0 +1,142 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "fail-fast-early-exit/succeeding-unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "fail-fast-early-exit/succeeding-unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:13",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:4:13-4:13"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:16",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:9:16-9:16"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:18",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:10:18-10:18"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "12:8",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:12:8-12:8"
+      ]
+    },
+    {
+      "at": "12:16",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:12:16-12:16"
+      ]
+    },
+    {
+      "at": "13:8",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:13:8-13:8"
+      ]
+    },
+    {
+      "at": "13:17",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:13:17-13:17"
+      ]
+    },
+    {
+      "at": "13:18",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:13:18-13:18"
+      ]
+    },
+    {
+      "at": "13:41",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:13:41-13:41"
+      ]
+    },
+    {
+      "at": "13:62",
+      "definition": [
+        "fail-fast-early-exit/depends-on-succeeding/terragrunt.hcl:13:62-13:62"
+      ]
+    }
+  ],
+  "formats": true
+}

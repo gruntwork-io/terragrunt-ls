@@ -1,0 +1,175 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/catalog/x/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/catalog/x/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/catalog/y/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/catalog/y/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:12:21-12:21"
+      ]
+    },
+    {
+      "at": "12:26",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:12:26-12:26"
+      ]
+    },
+    {
+      "at": "12:28",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:12:28-12:28"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:51",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:14:51-14:51"
+      ]
+    },
+    {
+      "at": "14:59",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:14:59-14:59"
+      ]
+    },
+    {
+      "at": "14:67",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:14:67-14:67"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "16:9",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:16:9-16:9"
+      ]
+    },
+    {
+      "at": "16:14",
+      "definition": [
+        "stacks/stack-deps-dup-dependency/live/terragrunt.stack.hcl:16:14-16:14"
+      ]
+    }
+  ],
+  "formats": false
+}

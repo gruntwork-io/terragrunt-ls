@@ -1,0 +1,156 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:38",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:8:38-8:38"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:39",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:9:39-9:39"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:39",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:10:39-10:39"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:39",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:11:39-11:39"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:39",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:12:39-12:39"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:38",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:13:38-13:38"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:39",
+      "definition": [
+        "s3-encryption/basic-encryption/terragrunt.hcl:14:39-14:39"
+      ]
+    }
+  ],
+  "formats": false
+}

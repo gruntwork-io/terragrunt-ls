@@ -1,0 +1,43 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
+      "definition": [
+        "catalog/local-template/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "catalog/local-template/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:24",
+      "definition": [
+        "catalog/local-template/root.hcl:2:24-2:24"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "catalog/local-template/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:25",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
+      "definition": [
+        "catalog/local-template/root.hcl:3:25-3:25"
+      ]
+    },
+    {
+      "at": "3:53",
+      "definition": [
+        "catalog/local-template/root.hcl:3:53-3:53"
+      ]
+    }
+  ],
+  "formats": false
+}

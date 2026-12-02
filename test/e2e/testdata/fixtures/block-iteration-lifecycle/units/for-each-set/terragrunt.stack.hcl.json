@@ -1,0 +1,114 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "3:24",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:3:24-3:24"
+      ]
+    },
+    {
+      "at": "3:31",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:3:31-3:31"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "block-iteration-lifecycle/units/modules/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "block-iteration-lifecycle/units/modules/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "7:22",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:7:22-7:22"
+      ]
+    },
+    {
+      "at": "7:27",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:7:27-7:27"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:12",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:10:12-10:12"
+      ]
+    },
+    {
+      "at": "10:17",
+      "definition": [
+        "block-iteration-lifecycle/units/for-each-set/terragrunt.stack.hcl:10:17-10:17"
+      ]
+    }
+  ],
+  "formats": false
+}

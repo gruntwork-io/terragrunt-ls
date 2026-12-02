@@ -1,0 +1,15 @@
+{
+  "diagnostics": [
+    "1:9-1:9 error [HCL] Missing required argument: The argument \"urls\" is required, but no definition was found."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
+      "definition": [
+        "catalog/config3.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": false
+}

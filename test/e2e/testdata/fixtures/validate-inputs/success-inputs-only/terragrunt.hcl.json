@@ -1,0 +1,36 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "validate-inputs/success-inputs-only/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "validate-inputs/success-inputs-only/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:12",
+      "definition": [
+        "validate-inputs/success-inputs-only/terragrunt.hcl:2:12-2:12"
+      ]
+    }
+  ],
+  "formats": false
+}

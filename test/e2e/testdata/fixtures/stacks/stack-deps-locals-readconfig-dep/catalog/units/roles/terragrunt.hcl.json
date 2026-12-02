@@ -1,0 +1,234 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:16",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38"
+      ]
+    },
+    {
+      "at": "2:19",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:19-2:19"
+      ]
+    },
+    {
+      "at": "2:42",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:42-2:42"
+      ]
+    },
+    {
+      "at": "2:66",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:66-2:66"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:9",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:25-3:38",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38 renamed"
+        ]
+      },
+      "at": "3:19",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:25-3:38",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38 renamed"
+        ]
+      },
+      "at": "3:25",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:2:3-2:16",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:25-3:38"
+      ]
+    },
+    {
+      "at": "3:39",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:39-3:39"
+      ]
+    },
+    {
+      "at": "3:46",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:46-3:46"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:12",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:11:12-11:12"
+      ]
+    },
+    {
+      "at": "11:19",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:11:19-11:19"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:12",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:12:12-12:12"
+      ]
+    },
+    {
+      "at": "12:19",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:12:19-12:19"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:18-13:24",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24 renamed"
+        ]
+      },
+      "at": "13:12",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:18-13:24",
+        "edits": [
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9 renamed",
+          "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24 renamed"
+        ]
+      },
+      "at": "13:18",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:3:3-3:9",
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:13:18-13:24"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,110 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:2:18-2:18"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "5:16",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:5:16-5:16"
+      ]
+    },
+    {
+      "at": "5:27",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:5:27-5:27"
+      ]
+    },
+    {
+      "at": "5:33",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:5:33-5:33"
+      ]
+    },
+    {
+      "at": "5:41",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:5:41-5:41"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:12",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:8:12-8:12"
+      ]
+    },
+    {
+      "at": "8:17",
+      "hover": "The absolute path of the directory in which Terragrunt runs OpenTofu/Terraform for the unit.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/download/)",
+      "definition": [
+        "path-variable/module/dependency/download-dir/terragrunt.hcl:8:17-8:17"
+      ],
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

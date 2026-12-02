@@ -1,0 +1,153 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:2:34-2:34"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:21",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:3:21-3:21"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "6:11",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:6:11-6:11"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:16",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:7:16-7:16"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:16",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:8:16-8:16"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "18:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:18:1-18:1"
+      ]
+    },
+    {
+      "at": "18:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "18:11",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:18:11-18:11"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:11",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:19:11-19:11"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:16",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:20:16-20:16"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:15",
+      "definition": [
+        "codegen/generate-block/nested/child_overwrite/terragrunt.hcl:21:15-21:15"
+      ]
+    }
+  ],
+  "formats": true
+}

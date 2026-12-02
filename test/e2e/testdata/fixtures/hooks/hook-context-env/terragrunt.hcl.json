@@ -1,0 +1,231 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:2:36-2:36"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:16",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:4:16-4:16"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:20",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:6:20-6:20"
+      ]
+    },
+    {
+      "at": "6:41",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:6:41-6:41"
+      ]
+    },
+    {
+      "at": "6:55",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:6:55-6:55"
+      ]
+    },
+    {
+      "at": "6:76",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:6:76-6:76"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:15",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:9:15-9:15"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:22",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:10:22-10:22"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:24",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:11:24-11:24"
+      ]
+    },
+    {
+      "at": "11:45",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:11:45-11:45"
+      ]
+    },
+    {
+      "at": "11:59",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:11:59-11:59"
+      ]
+    },
+    {
+      "at": "11:80",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:11:80-11:80"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:20",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:12:20-12:20"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:15",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:15:15-15:15"
+      ]
+    },
+    {
+      "at": "16:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:16:5-16:5"
+      ]
+    },
+    {
+      "at": "16:19",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:16:19-16:19"
+      ]
+    },
+    {
+      "at": "17:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:17:5-17:5"
+      ]
+    },
+    {
+      "at": "17:19",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:17:19-17:19"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:21",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:18:21-18:21"
+      ]
+    },
+    {
+      "at": "18:42",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:18:42-18:42"
+      ]
+    },
+    {
+      "at": "18:56",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:18:56-18:56"
+      ]
+    },
+    {
+      "at": "18:77",
+      "definition": [
+        "hooks/hook-context-env/terragrunt.hcl:18:77-18:77"
+      ]
+    }
+  ],
+  "formats": false
+}

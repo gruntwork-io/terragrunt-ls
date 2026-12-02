@@ -1,0 +1,29 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "values-block/dependency/app/terragrunt.values.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:17",
+      "definition": [
+        "values-block/dependency/app/terragrunt.values.hcl:1:17-1:17"
+      ]
+    },
+    {
+      "at": "2:1",
+      "definition": [
+        "values-block/dependency/app/terragrunt.values.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:17",
+      "definition": [
+        "values-block/dependency/app/terragrunt.values.hcl:2:17-2:17"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,120 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "catalog/config1.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:11",
+        "edits": [
+          "catalog/config1.hcl:2:3-2:11 renamed",
+          "catalog/config1.hcl:11:14-11:22 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "catalog/config1.hcl:2:3-2:3"
+      ],
+      "references": [
+        "catalog/config1.hcl:2:3-2:11",
+        "catalog/config1.hcl:11:14-11:22"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "catalog/config1.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
+      "definition": [
+        "catalog/config1.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "catalog/config1.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "7:6",
+      "definition": [
+        "catalog/config1.hcl:7:6-7:6"
+      ]
+    },
+    {
+      "at": "8:6",
+      "definition": [
+        "catalog/config1.hcl:8:6-8:6"
+      ]
+    },
+    {
+      "at": "9:6",
+      "definition": [
+        "catalog/config1.hcl:9:6-9:6"
+      ]
+    },
+    {
+      "at": "10:6",
+      "definition": [
+        "catalog/config1.hcl:10:6-10:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:14-11:22",
+        "edits": [
+          "catalog/config1.hcl:2:3-2:11 renamed",
+          "catalog/config1.hcl:11:14-11:22 renamed"
+        ]
+      },
+      "at": "11:8",
+      "hover": "```hcl\nbaseRepo = \"github.com/gruntwork-io\"\n```",
+      "definition": [
+        "catalog/config1.hcl:2:3-2:11"
+      ],
+      "references": [
+        "catalog/config1.hcl:2:3-2:11",
+        "catalog/config1.hcl:11:14-11:22"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:14-11:22",
+        "edits": [
+          "catalog/config1.hcl:2:3-2:11 renamed",
+          "catalog/config1.hcl:11:14-11:22 renamed"
+        ]
+      },
+      "at": "11:14",
+      "hover": "```hcl\nbaseRepo = \"github.com/gruntwork-io\"\n```",
+      "definition": [
+        "catalog/config1.hcl:2:3-2:11"
+      ],
+      "references": [
+        "catalog/config1.hcl:2:3-2:11",
+        "catalog/config1.hcl:11:14-11:22"
+      ]
+    },
+    {
+      "at": "11:23",
+      "definition": [
+        "catalog/config1.hcl:11:23-11:23"
+      ]
+    }
+  ],
+  "formats": false
+}

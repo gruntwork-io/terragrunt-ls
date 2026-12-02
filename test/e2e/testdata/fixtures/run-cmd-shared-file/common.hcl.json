@@ -1,0 +1,173 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"<fixtures>/run-cmd-shared-file/print-account.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd '<fixtures>/run-cmd-shared-file/print-account.sh **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"printf %s| x y\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'printf **'."
+  ],
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:3-5:10",
+        "edits": [
+          "run-cmd-shared-file/common.hcl:5:3-5:10 renamed"
+        ]
+      },
+      "at": "5:3",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:5:3-5:3"
+      ],
+      "references": [
+        "run-cmd-shared-file/common.hcl:5:3-5:10"
+      ]
+    },
+    {
+      "at": "5:13",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "5:22",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:5:22-5:22"
+      ]
+    },
+    {
+      "at": "5:46",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:5:46-5:46"
+      ]
+    },
+    {
+      "at": "5:67",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:5:67-5:67"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:9",
+        "edits": [
+          "run-cmd-shared-file/common.hcl:6:3-6:9 renamed"
+        ]
+      },
+      "at": "6:3",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:3-6:3"
+      ],
+      "references": [
+        "run-cmd-shared-file/common.hcl:6:3-6:9"
+      ]
+    },
+    {
+      "at": "6:13",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "6:22",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:22-6:22"
+      ]
+    },
+    {
+      "at": "6:44",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:44-6:44"
+      ]
+    },
+    {
+      "at": "6:54",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:54-6:54"
+      ]
+    },
+    {
+      "at": "6:55",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:55-6:55"
+      ]
+    },
+    {
+      "at": "6:61",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:6:61-6:61"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:3-7:8",
+        "edits": [
+          "run-cmd-shared-file/common.hcl:7:3-7:8 renamed"
+        ]
+      },
+      "at": "7:3",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:3-7:3"
+      ],
+      "references": [
+        "run-cmd-shared-file/common.hcl:7:3-7:8"
+      ]
+    },
+    {
+      "at": "7:13",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "7:22",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:22-7:22"
+      ]
+    },
+    {
+      "at": "7:44",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:44-7:44"
+      ]
+    },
+    {
+      "at": "7:54",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:54-7:54"
+      ]
+    },
+    {
+      "at": "7:55",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:55-7:55"
+      ]
+    },
+    {
+      "at": "7:61",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:61-7:61"
+      ]
+    },
+    {
+      "at": "7:66",
+      "definition": [
+        "run-cmd-shared-file/common.hcl:7:66-7:66"
+      ]
+    }
+  ],
+  "formats": false
+}

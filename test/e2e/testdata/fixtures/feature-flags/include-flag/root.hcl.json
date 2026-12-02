@@ -1,0 +1,92 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "6:10",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:6:10-6:10"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "10:10",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:10:10-10:10"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:11:13-11:13"
+      ]
+    }
+  ],
+  "formats": false
+}

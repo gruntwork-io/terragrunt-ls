@@ -1,0 +1,74 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:16",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:2:16-2:16"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "3:27",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:3:27-3:27"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "4:24",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:4:24-4:24"
+      ]
+    },
+    {
+      "at": "4:30",
+      "definition": [
+        "hooks/path-preservation/terragrunt.hcl:4:30-4:30"
+      ]
+    }
+  ],
+  "formats": false
+}

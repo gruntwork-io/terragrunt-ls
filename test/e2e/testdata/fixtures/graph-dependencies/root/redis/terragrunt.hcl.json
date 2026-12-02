@@ -1,0 +1,62 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:2:34-2:34"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "graph-dependencies/root/redis/terragrunt.hcl:6:13-6:13"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,177 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "2:7",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:2:7-2:7"
+      ]
+    },
+    {
+      "at": "3:2",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:4:2-4:2"
+      ]
+    },
+    {
+      "at": "4:12",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:4:12-4:12"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "7:7",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:7:7-7:7"
+      ]
+    },
+    {
+      "at": "8:2",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:12",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:9:2-9:2"
+      ]
+    },
+    {
+      "at": "9:12",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:9:12-9:12"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "12:7",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:12:7-12:7"
+      ]
+    },
+    {
+      "at": "13:2",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:12",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:14:2-14:2"
+      ]
+    },
+    {
+      "at": "14:12",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:14:12-14:12"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "18:2",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:12",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "19:2",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:19:2-19:2"
+      ]
+    },
+    {
+      "at": "19:12",
+      "definition": [
+        "stacks/outputs/live/terragrunt.stack.hcl:19:12-19:12"
+      ]
+    }
+  ],
+  "formats": true
+}

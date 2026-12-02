@@ -1,0 +1,122 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "path-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "path-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "path-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "path-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "path-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:21",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:7:21-7:21"
+      ]
+    },
+    {
+      "at": "7:26",
+      "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:7:26-7:26"
+      ],
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:21",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:8:21-8:21"
+      ]
+    },
+    {
+      "at": "8:29",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:8:29-8:29"
+      ]
+    },
+    {
+      "at": "8:34",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:8:34-8:34"
+      ]
+    },
+    {
+      "at": "8:41",
+      "definition": [
+        "path-variable/expose/app/terragrunt.hcl:8:41-8:41"
+      ]
+    }
+  ],
+  "formats": false
+}

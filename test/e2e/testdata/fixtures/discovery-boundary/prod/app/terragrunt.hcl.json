@@ -1,0 +1,203 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "discovery-boundary/prod/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "discovery-boundary/prod/db/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:14",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:8:14-8:14"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "discovery-boundary/shared/dns/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:18",
+      "definition": [
+        "discovery-boundary/shared/dns/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:15",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:15:15-15:15"
+      ]
+    },
+    {
+      "at": "19:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:19:1-19:1"
+      ]
+    },
+    {
+      "at": "19:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:12",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:20:12-20:12"
+      ]
+    },
+    {
+      "at": "20:23",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:20:23-20:23"
+      ]
+    },
+    {
+      "at": "20:26",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:20:26-20:26"
+      ]
+    },
+    {
+      "at": "20:34",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:20:34-20:34"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:12",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:21:12-21:12"
+      ]
+    },
+    {
+      "at": "21:23",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:21:23-21:23"
+      ]
+    },
+    {
+      "at": "21:27",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:21:27-21:27"
+      ]
+    },
+    {
+      "at": "21:35",
+      "definition": [
+        "discovery-boundary/prod/app/terragrunt.hcl:21:35-21:35"
+      ]
+    }
+  ],
+  "formats": false
+}

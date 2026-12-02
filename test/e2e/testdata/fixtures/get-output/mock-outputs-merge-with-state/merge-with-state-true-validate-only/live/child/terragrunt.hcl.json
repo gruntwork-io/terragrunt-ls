@@ -1,0 +1,222 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:2:34-2:34"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/parent/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/parent/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:47",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:8:47-8:47"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:35",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:9:35-9:35"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:21",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:11:21-11:21"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:12:21-12:21"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:17",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:17:17-17:17"
+      ]
+    },
+    {
+      "at": "17:28",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:17:28-17:28"
+      ]
+    },
+    {
+      "at": "17:30",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:17:30-17:30"
+      ]
+    },
+    {
+      "at": "17:38",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:17:38-17:38"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:17",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:18:17-18:17"
+      ]
+    },
+    {
+      "at": "18:28",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:18:28-18:28"
+      ]
+    },
+    {
+      "at": "18:30",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:18:30-18:30"
+      ]
+    },
+    {
+      "at": "18:38",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:18:38-18:38"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:21:1-21:1"
+      ]
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:13",
+      "definition": [
+        "get-output/mock-outputs-merge-with-state/merge-with-state-true-validate-only/live/child/terragrunt.hcl:22:13-22:13"
+      ]
+    }
+  ],
+  "formats": true
+}

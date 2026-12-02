@@ -1,0 +1,63 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-errors/file.yaml\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "2:28-2:46 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-errors/file.yaml."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "sops-errors/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:14",
+        "edits": [
+          "sops-errors/terragrunt.hcl:2:3-2:14 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "sops-errors/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "sops-errors/terragrunt.hcl:2:3-2:14"
+      ]
+    },
+    {
+      "at": "2:17",
+      "definition": [
+        "sops-errors/terragrunt.hcl:2:17-2:17"
+      ]
+    },
+    {
+      "at": "2:28",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
+      "definition": [
+        "sops-errors/terragrunt.hcl:2:28-2:28"
+      ]
+    },
+    {
+      "at": "2:49",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "sops-errors/terragrunt.hcl:2:49-2:49"
+      ]
+    },
+    {
+      "at": "2:70",
+      "definition": [
+        "sops-errors/terragrunt.hcl:2:70-2:70"
+      ]
+    }
+  ],
+  "formats": false
+}

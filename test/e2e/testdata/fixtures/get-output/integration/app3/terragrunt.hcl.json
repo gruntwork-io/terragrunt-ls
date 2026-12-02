@@ -1,0 +1,259 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:12",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:2:3-2:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:7:23-7:32 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:2:3-2:12",
+        "get-output/integration/app3/terragrunt.hcl:7:23-7:32"
+      ]
+    },
+    {
+      "at": "2:16",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:2:16-2:16"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:12",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:3:3-3:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:11:23-11:32 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:3:3-3:12",
+        "get-output/integration/app3/terragrunt.hcl:11:23-11:32"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:32",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:2:3-2:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:7:23-7:32 renamed"
+        ]
+      },
+      "at": "7:17",
+      "hover": "```hcl\napp1_path = \"../app1\"\n```",
+      "definition": [
+        "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:2:3-2:12",
+        "get-output/integration/app3/terragrunt.hcl:7:23-7:32"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:32",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:2:3-2:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:7:23-7:32 renamed"
+        ]
+      },
+      "at": "7:23",
+      "hover": "```hcl\napp1_path = \"../app1\"\n```",
+      "definition": [
+        "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:2:3-2:12",
+        "get-output/integration/app3/terragrunt.hcl:7:23-7:32"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:10:13-10:13"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "get-output/integration/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:23-11:32",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:3:3-3:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:11:23-11:32 renamed"
+        ]
+      },
+      "at": "11:17",
+      "hover": "```hcl\napp2_path = \"../app2\"\n```",
+      "definition": [
+        "get-output/integration/app2/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:3:3-3:12",
+        "get-output/integration/app3/terragrunt.hcl:11:23-11:32"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:23-11:32",
+        "edits": [
+          "get-output/integration/app3/terragrunt.hcl:3:3-3:12 renamed",
+          "get-output/integration/app3/terragrunt.hcl:11:23-11:32 renamed"
+        ]
+      },
+      "at": "11:23",
+      "hover": "```hcl\napp2_path = \"../app2\"\n```",
+      "definition": [
+        "get-output/integration/app2/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "get-output/integration/app3/terragrunt.hcl:3:3-3:12",
+        "get-output/integration/app3/terragrunt.hcl:11:23-11:32"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "15:18",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:15:18-15:18"
+      ]
+    },
+    {
+      "at": "15:23",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:15:23-15:23"
+      ]
+    },
+    {
+      "at": "15:31",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:15:31-15:31"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:18",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:16:18-16:18"
+      ]
+    },
+    {
+      "at": "16:23",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:16:23-16:23"
+      ]
+    },
+    {
+      "at": "16:31",
+      "definition": [
+        "get-output/integration/app3/terragrunt.hcl:16:31-16:31"
+      ]
+    }
+  ],
+  "formats": false
+}

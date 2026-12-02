@@ -1,0 +1,97 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "get-output/mock-outputs/source/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "get-output/mock-outputs/source/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:19",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:4:19-4:19"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:16",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:9:16-9:16"
+      ]
+    },
+    {
+      "at": "9:27",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:9:27-9:27"
+      ]
+    },
+    {
+      "at": "9:34",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:9:34-9:34"
+      ]
+    },
+    {
+      "at": "9:42",
+      "definition": [
+        "get-output/mock-outputs/dependent1/terragrunt.hcl:9:42-9:42"
+      ]
+    }
+  ],
+  "formats": false
+}

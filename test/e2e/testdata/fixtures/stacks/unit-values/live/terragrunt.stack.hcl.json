@@ -1,0 +1,188 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:2",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:2:2-2:2"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "6:2",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:12",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:7:2-7:2"
+      ]
+    },
+    {
+      "at": "7:12",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:7:12-7:12"
+      ]
+    },
+    {
+      "at": "9:2",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:9:2-9:2"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:16",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:10:16-10:16"
+      ]
+    },
+    {
+      "at": "10:22",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:10:22-10:22"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:15:1-15:1"
+      ]
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "16:2",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:12",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:17:2-17:2"
+      ]
+    },
+    {
+      "at": "17:12",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:17:12-17:12"
+      ]
+    },
+    {
+      "at": "19:2",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:19:2-19:2"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:16",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:20:16-20:16"
+      ]
+    },
+    {
+      "at": "20:22",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:20:22-20:22"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:17",
+      "definition": [
+        "stacks/unit-values/live/terragrunt.stack.hcl:21:17-21:17"
+      ]
+    }
+  ],
+  "formats": true
+}

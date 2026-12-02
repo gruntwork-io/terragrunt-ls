@@ -1,0 +1,105 @@
+{
+  "diagnostics": [
+    "7:22-7:26 error [HCL] Unsupported attribute: This object does not have an attribute named \"vpc\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:20",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:2:20-2:20"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:20",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:3:20-3:20"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:21",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:4:21-4:21"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:12",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:7:12-7:12"
+      ]
+    },
+    {
+      "at": "7:23",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:7:23-7:23"
+      ]
+    },
+    {
+      "at": "7:27",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:7:27-7:27"
+      ]
+    },
+    {
+      "at": "7:35",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:7:35-7:35"
+      ]
+    }
+  ],
+  "formats": false
+}

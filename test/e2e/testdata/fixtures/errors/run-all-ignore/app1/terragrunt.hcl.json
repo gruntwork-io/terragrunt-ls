@@ -1,0 +1,84 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:11",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:2:11-2:11"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "4:8",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:4:8-4:8"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:16",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:6:16-6:16"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:11",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:9:11-9:11"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "11:8",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:11:8-11:8"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:16",
+      "definition": [
+        "errors/run-all-ignore/app1/terragrunt.hcl:13:16-13:16"
+      ]
+    }
+  ],
+  "formats": false
+}

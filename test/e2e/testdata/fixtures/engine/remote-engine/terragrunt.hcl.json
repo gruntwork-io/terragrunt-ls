@@ -1,0 +1,55 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "engine"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:12",
+      "definition": [
+        "engine/remote-engine/terragrunt.hcl:6:12-6:12"
+      ]
+    }
+  ],
+  "formats": true
+}

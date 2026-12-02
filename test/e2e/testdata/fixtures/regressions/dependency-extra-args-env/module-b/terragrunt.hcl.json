@@ -1,0 +1,117 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/dependency-extra-args-env/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/dependency-extra-args-env/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "regressions/dependency-extra-args-env/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:14",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:10:14-10:14"
+      ]
+    },
+    {
+      "at": "10:25",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:10:25-10:25"
+      ]
+    },
+    {
+      "at": "10:34",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:10:34-10:34"
+      ]
+    },
+    {
+      "at": "10:42",
+      "definition": [
+        "regressions/dependency-extra-args-env/module-b/terragrunt.hcl:10:42-10:42"
+      ]
+    }
+  ],
+  "formats": false
+}

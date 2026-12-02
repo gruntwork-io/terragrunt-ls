@@ -1,0 +1,128 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "1:11",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:1:11-1:11"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:16",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:2:16-2:16"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "6:21",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:6:21-6:21"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:15:1-15:1"
+      ]
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "15:11",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:15:11-15:11"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:16",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:16:16-16:16"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:16",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:17:16-17:16"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "20:17",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:20:17-20:17"
+      ]
+    },
+    {
+      "at": "20:26",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:20:26-20:26"
+      ]
+    },
+    {
+      "at": "20:54",
+      "definition": [
+        "regressions/auto-init-generated-content/terragrunt.hcl:20:54-20:54"
+      ]
+    }
+  ],
+  "formats": false
+}

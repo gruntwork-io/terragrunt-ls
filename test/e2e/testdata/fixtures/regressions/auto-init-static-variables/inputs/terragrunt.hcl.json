@@ -1,0 +1,74 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:12",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:2:12-2:12"
+      ]
+    },
+    {
+      "at": "2:16",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:2:16-2:16"
+      ]
+    },
+    {
+      "at": "2:25",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:2:25-2:25"
+      ]
+    },
+    {
+      "at": "2:53",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:2:53-2:53"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:11",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:3:11-3:11"
+      ]
+    },
+    {
+      "at": "3:20",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:3:20-3:20"
+      ]
+    },
+    {
+      "at": "3:47",
+      "definition": [
+        "regressions/auto-init-static-variables/inputs/terragrunt.hcl:3:47-3:47"
+      ]
+    }
+  ],
+  "formats": false
+}

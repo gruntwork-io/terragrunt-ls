@@ -1,0 +1,43 @@
+{
+  "diagnostics": [
+    "2:18-2:37 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "auth-provider-cmd/oidc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:5-2:15",
+        "edits": [
+          "auth-provider-cmd/oidc/terragrunt.hcl:2:5-2:15 renamed"
+        ]
+      },
+      "at": "2:5",
+      "definition": [
+        "auth-provider-cmd/oidc/terragrunt.hcl:2:5-2:5"
+      ],
+      "references": [
+        "auth-provider-cmd/oidc/terragrunt.hcl:2:5-2:15"
+      ]
+    },
+    {
+      "at": "2:18",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)",
+      "definition": [
+        "auth-provider-cmd/oidc/terragrunt.hcl:2:18-2:18"
+      ]
+    }
+  ],
+  "formats": true
+}

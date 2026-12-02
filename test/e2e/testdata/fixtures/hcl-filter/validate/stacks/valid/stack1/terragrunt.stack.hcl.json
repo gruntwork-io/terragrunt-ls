@@ -1,0 +1,91 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:11",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:3:11-3:11"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:11",
+      "definition": [
+        "hcl-filter/validate/stacks/valid/stack1/terragrunt.stack.hcl:8:11-8:11"
+      ]
+    }
+  ],
+  "formats": true
+}

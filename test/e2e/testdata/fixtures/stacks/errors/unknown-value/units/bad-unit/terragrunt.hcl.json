@@ -1,0 +1,124 @@
+{
+  "diagnostics": [
+    "2:14-2:31 error [HCL] Can't evaluate expression: The local \"missing_var\" could not be evaluated. It is either undefined, part of a reference cycle, or depends on a value that locals cannot reference.",
+    "6:12-6:26 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:11",
+        "edits": [
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11 renamed",
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11",
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:20-2:31",
+        "edits": [
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:20-2:31 renamed"
+        ]
+      },
+      "at": "2:14",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:14-2:14"
+      ],
+      "references": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:20-2:31"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:20-2:31",
+        "edits": [
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:20-2:31 renamed"
+        ]
+      },
+      "at": "2:20",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:20-2:20"
+      ],
+      "references": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:20-2:31"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:18-6:26",
+        "edits": [
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11 renamed",
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26 renamed"
+        ]
+      },
+      "at": "6:12",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11"
+      ],
+      "references": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11",
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:18-6:26",
+        "edits": [
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11 renamed",
+          "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26 renamed"
+        ]
+      },
+      "at": "6:18",
+      "definition": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11"
+      ],
+      "references": [
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:2:3-2:11",
+        "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:6:18-6:26"
+      ]
+    }
+  ],
+  "formats": true
+}

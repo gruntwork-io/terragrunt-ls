@@ -1,0 +1,500 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "4:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:4:27-4:27"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:17",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:5:17-5:17"
+      ]
+    },
+    {
+      "at": "5:24",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:5:24-5:24"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:20",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:6:20-6:20"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:16",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:9:16-9:16"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:18",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:10:18-10:18"
+      ]
+    },
+    {
+      "at": "10:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:10:27-10:27"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "11:24",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:11:24-11:24"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:20",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:12:20-12:20"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:16",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:15:16-15:16"
+      ]
+    },
+    {
+      "at": "16:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:16:5-16:5"
+      ]
+    },
+    {
+      "at": "16:18",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:16:18-16:18"
+      ]
+    },
+    {
+      "at": "16:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:16:27-16:27"
+      ]
+    },
+    {
+      "at": "17:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:17:5-17:5"
+      ]
+    },
+    {
+      "at": "17:17",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:17:17-17:17"
+      ]
+    },
+    {
+      "at": "17:24",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:17:24-17:24"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:20",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:18:20-18:20"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:15",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:21:15-21:15"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:18",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:22:18-22:18"
+      ]
+    },
+    {
+      "at": "22:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:22:27-22:27"
+      ]
+    },
+    {
+      "at": "23:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:23:5-23:5"
+      ]
+    },
+    {
+      "at": "23:17",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:23:17-23:17"
+      ]
+    },
+    {
+      "at": "23:24",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:23:24-23:24"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:20",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:24:20-24:20"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "at": "27:15",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:27:15-27:15"
+      ]
+    },
+    {
+      "at": "28:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:28:5-28:5"
+      ]
+    },
+    {
+      "at": "28:18",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:28:18-28:18"
+      ]
+    },
+    {
+      "at": "28:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:28:27-28:27"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:17",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:29:17-29:17"
+      ]
+    },
+    {
+      "at": "29:24",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:29:24-29:24"
+      ]
+    },
+    {
+      "at": "30:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:30:5-30:5"
+      ]
+    },
+    {
+      "at": "30:20",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:30:20-30:20"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:32:3-32:3"
+      ]
+    },
+    {
+      "at": "32:15",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:32:15-32:15"
+      ]
+    },
+    {
+      "at": "33:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:33:5-33:5"
+      ]
+    },
+    {
+      "at": "33:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:33:19-33:19"
+      ]
+    },
+    {
+      "at": "33:28",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:33:28-33:28"
+      ]
+    },
+    {
+      "at": "34:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:34:5-34:5"
+      ]
+    },
+    {
+      "at": "34:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:34:19-34:19"
+      ]
+    },
+    {
+      "at": "34:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:34:27-34:27"
+      ]
+    },
+    {
+      "at": "35:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:35:5-35:5"
+      ]
+    },
+    {
+      "at": "35:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:35:19-35:19"
+      ]
+    },
+    {
+      "at": "38:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:38:3-38:3"
+      ]
+    },
+    {
+      "at": "38:15",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:38:15-38:15"
+      ]
+    },
+    {
+      "at": "39:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:39:5-39:5"
+      ]
+    },
+    {
+      "at": "39:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:39:19-39:19"
+      ]
+    },
+    {
+      "at": "39:28",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:39:28-39:28"
+      ]
+    },
+    {
+      "at": "40:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:40:5-40:5"
+      ]
+    },
+    {
+      "at": "40:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:40:19-40:19"
+      ]
+    },
+    {
+      "at": "40:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:40:27-40:27"
+      ]
+    },
+    {
+      "at": "41:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:41:5-41:5"
+      ]
+    },
+    {
+      "at": "41:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:41:19-41:19"
+      ]
+    },
+    {
+      "at": "45:3",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:45:3-45:3"
+      ]
+    },
+    {
+      "at": "45:15",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:45:15-45:15"
+      ]
+    },
+    {
+      "at": "46:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:46:5-46:5"
+      ]
+    },
+    {
+      "at": "46:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:46:19-46:19"
+      ]
+    },
+    {
+      "at": "46:28",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:46:28-46:28"
+      ]
+    },
+    {
+      "at": "47:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:47:5-47:5"
+      ]
+    },
+    {
+      "at": "47:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:47:19-47:19"
+      ]
+    },
+    {
+      "at": "47:27",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:47:27-47:27"
+      ]
+    },
+    {
+      "at": "48:5",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:48:5-48:5"
+      ]
+    },
+    {
+      "at": "48:19",
+      "definition": [
+        "hooks/skip-on-error/terragrunt.hcl:48:19-48:19"
+      ]
+    }
+  ],
+  "formats": true
+}

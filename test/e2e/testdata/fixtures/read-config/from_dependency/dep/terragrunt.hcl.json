@@ -1,0 +1,113 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7 renamed",
+          "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7",
+        "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:34-2:34"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:15-6:19",
+        "edits": [
+          "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7 renamed",
+          "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19 renamed"
+        ]
+      },
+      "at": "6:9",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7",
+        "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:15-6:19",
+        "edits": [
+          "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7 renamed",
+          "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19 renamed"
+        ]
+      },
+      "at": "6:15",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7",
+        "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19"
+      ]
+    },
+    {
+      "at": "6:20",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:6:20-6:20"
+      ]
+    },
+    {
+      "at": "6:27",
+      "definition": [
+        "read-config/from_dependency/dep/terragrunt.hcl:6:27-6:27"
+      ]
+    }
+  ],
+  "formats": false
+}

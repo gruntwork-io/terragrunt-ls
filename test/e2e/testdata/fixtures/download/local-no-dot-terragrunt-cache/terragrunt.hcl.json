@@ -1,0 +1,57 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:29",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:2:29-2:29"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "download/local-no-dot-terragrunt-cache/terragrunt.hcl:6:17-6:17"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,91 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:15",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "8:42",
+      "definition": [
+        "auth-provider-cmd/run-all-call-count/root.hcl:8:42-8:42"
+      ]
+    }
+  ],
+  "formats": false
+}

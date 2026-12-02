@@ -1,0 +1,156 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:6:18-6:18"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:15",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:9:15-9:15"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:12",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:11:12-11:12"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:15",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:12:15-12:15"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:23",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:13:23-13:23"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:38",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:14:38-14:38"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:39",
+      "definition": [
+        "s3-encryption/sse-aes/terragrunt.hcl:15:39-15:39"
+      ]
+    }
+  ],
+  "formats": true
+}

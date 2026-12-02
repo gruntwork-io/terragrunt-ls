@@ -1,0 +1,126 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:33",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:2:33-2:33"
+      ]
+    },
+    {
+      "at": "2:44",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:2:44-2:44"
+      ]
+    },
+    {
+      "at": "2:50",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:2:50-2:50"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:33",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:3:33-3:33"
+      ]
+    },
+    {
+      "at": "3:39",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:3:39-3:39"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:33",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:4:33-4:33"
+      ]
+    },
+    {
+      "at": "4:39",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:4:39-4:39"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:33",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:5:33-5:33"
+      ]
+    },
+    {
+      "at": "5:44",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:5:44-5:44"
+      ]
+    },
+    {
+      "at": "5:50",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:5:50-5:50"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:33",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:6:33-6:33"
+      ]
+    },
+    {
+      "at": "6:44",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:6:44-6:44"
+      ]
+    },
+    {
+      "at": "6:50",
+      "definition": [
+        "inputs-interpolation/terragrunt.hcl:6:50-6:50"
+      ]
+    }
+  ],
+  "formats": false
+}

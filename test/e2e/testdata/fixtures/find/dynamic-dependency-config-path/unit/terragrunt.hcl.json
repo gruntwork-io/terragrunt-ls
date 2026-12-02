@@ -1,0 +1,103 @@
+{
+  "diagnostics": [
+    "2:17-2:40 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/find/dynamic-dependency-config-path/unit/does-not-exist.hcl\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:17",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:17-2:17"
+      ]
+    },
+    {
+      "at": "2:41",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:41-2:41"
+      ]
+    },
+    {
+      "at": "2:62",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:62-2:62"
+      ]
+    },
+    {
+      "at": "2:69",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:69-2:69"
+      ]
+    },
+    {
+      "at": "2:84",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:84-2:84"
+      ]
+    },
+    {
+      "at": "2:90",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:90-2:90"
+      ]
+    },
+    {
+      "at": "2:99",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:2:99-2:99"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "find/dynamic-dependency-config-path/unit/terragrunt.hcl:6:13-6:13"
+      ]
+    }
+  ],
+  "formats": false
+}

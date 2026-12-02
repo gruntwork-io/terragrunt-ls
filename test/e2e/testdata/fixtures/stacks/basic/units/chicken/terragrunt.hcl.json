@@ -1,0 +1,32 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "stacks/basic/units/chicken/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/basic/units/chicken/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/basic/units/chicken/terragrunt.hcl:3:13-3:13"
+      ]
+    }
+  ],
+  "formats": false
+}

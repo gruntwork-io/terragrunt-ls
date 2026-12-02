@@ -1,0 +1,111 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:12:1-12:1"
+      ]
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:13",
+      "definition": [
+        "codegen/remote-state/overwrite/terragrunt.hcl:13:13-13:13"
+      ]
+    }
+  ],
+  "formats": false
+}

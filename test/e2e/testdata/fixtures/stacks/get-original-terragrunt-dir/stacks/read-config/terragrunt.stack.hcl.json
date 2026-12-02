@@ -1,0 +1,276 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:2:12-2:12"
+      ]
+    },
+    {
+      "at": "2:35",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:2:35-2:35"
+      ]
+    },
+    {
+      "at": "2:59",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:2:59-2:59"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:6:12-6:12"
+      ]
+    },
+    {
+      "at": "6:36",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:6:36-6:36"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:11",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:7:11-7:11"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:12",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:12-9:12"
+      ]
+    },
+    {
+      "at": "9:20",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:20-9:20"
+      ]
+    },
+    {
+      "at": "9:32",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:32-9:32"
+      ]
+    },
+    {
+      "at": "9:38",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:38-9:38"
+      ]
+    },
+    {
+      "at": "9:45",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:45-9:45"
+      ]
+    },
+    {
+      "at": "9:52",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:52-9:52"
+      ]
+    },
+    {
+      "at": "9:65",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:65-9:65"
+      ]
+    },
+    {
+      "at": "9:69",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:9:69-9:69"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:29",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:11:29-11:29"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:15:12-15:12"
+      ]
+    },
+    {
+      "at": "15:36",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:15:36-15:36"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:11",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:16:11-16:11"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:12",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:12-18:12"
+      ]
+    },
+    {
+      "at": "18:20",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:20-18:20"
+      ]
+    },
+    {
+      "at": "18:32",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:32-18:32"
+      ]
+    },
+    {
+      "at": "18:38",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:38-18:38"
+      ]
+    },
+    {
+      "at": "18:45",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:45-18:45"
+      ]
+    },
+    {
+      "at": "18:52",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:52-18:52"
+      ]
+    },
+    {
+      "at": "18:65",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:65-18:65"
+      ]
+    },
+    {
+      "at": "18:69",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:18:69-18:69"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:29",
+      "definition": [
+        "stacks/get-original-terragrunt-dir/stacks/read-config/terragrunt.stack.hcl:20:29-20:29"
+      ]
+    }
+  ],
+  "formats": true
+}

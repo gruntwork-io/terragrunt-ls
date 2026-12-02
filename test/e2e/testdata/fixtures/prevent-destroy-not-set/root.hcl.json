@@ -1,0 +1,24 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
+      "definition": [
+        "prevent-destroy-not-set/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "prevent_destroy"
+      ]
+    },
+    {
+      "at": "1:19",
+      "definition": [
+        "prevent-destroy-not-set/root.hcl:1:19-1:19"
+      ]
+    }
+  ],
+  "formats": false
+}

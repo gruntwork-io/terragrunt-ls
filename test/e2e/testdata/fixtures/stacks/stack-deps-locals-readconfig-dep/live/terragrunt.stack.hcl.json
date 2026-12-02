@@ -1,0 +1,314 @@
+{
+  "probes": [
+    {
+      "at": "5:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "9:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:9:7-9:7"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:11:13-11:13"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:15",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:14:15-14:15"
+      ]
+    },
+    {
+      "at": "14:22",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:14:22-14:22"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:15",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:15:15-15:15"
+      ]
+    },
+    {
+      "at": "15:21",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:15:21-15:21"
+      ]
+    },
+    {
+      "at": "19:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:19:1-19:1"
+      ]
+    },
+    {
+      "at": "19:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/catalog/units/roles/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:21:13-21:13"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:24:13-24:13"
+      ]
+    },
+    {
+      "at": "24:20",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:24:20-24:20"
+      ]
+    },
+    {
+      "at": "25:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:25:5-25:5"
+      ]
+    },
+    {
+      "at": "25:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:25:13-25:13"
+      ]
+    },
+    {
+      "at": "25:19",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:25:19-25:19"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:17",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:29:17-29:17"
+      ]
+    },
+    {
+      "at": "30:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:30:7-30:7"
+      ]
+    },
+    {
+      "at": "30:21",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:30:21-30:21"
+      ]
+    },
+    {
+      "at": "30:26",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:30:26-30:26"
+      ]
+    },
+    {
+      "at": "30:34",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:30:34-30:34"
+      ]
+    },
+    {
+      "at": "32:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:32:7-32:7"
+      ]
+    },
+    {
+      "at": "32:51",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:32:51-32:51"
+      ]
+    },
+    {
+      "at": "32:63",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:32:63-32:63"
+      ]
+    },
+    {
+      "at": "33:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:33:7-33:7"
+      ]
+    },
+    {
+      "at": "34:9",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:34:9-34:9"
+      ]
+    },
+    {
+      "at": "34:16",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:34:16-34:16"
+      ]
+    },
+    {
+      "at": "38:5",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:38:5-38:5"
+      ]
+    },
+    {
+      "at": "39:7",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:39:7-39:7"
+      ]
+    },
+    {
+      "at": "39:13",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:39:13-39:13"
+      ]
+    },
+    {
+      "at": "39:24",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:39:24-39:24"
+      ]
+    },
+    {
+      "at": "39:32",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:39:32-39:32"
+      ]
+    },
+    {
+      "at": "39:40",
+      "definition": [
+        "stacks/stack-deps-locals-readconfig-dep/live/terragrunt.stack.hcl:39:40-39:40"
+      ]
+    }
+  ],
+  "formats": false
+}

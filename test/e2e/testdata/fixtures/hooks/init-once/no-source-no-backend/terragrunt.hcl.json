@@ -1,0 +1,104 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:15",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "6:24",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:6:24-6:24"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:15",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:11:15-11:15"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:18",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:12:18-12:18"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:17",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:13:17-13:17"
+      ]
+    },
+    {
+      "at": "13:24",
+      "definition": [
+        "hooks/init-once/no-source-no-backend/terragrunt.hcl:13:24-13:24"
+      ]
+    }
+  ],
+  "formats": true
+}

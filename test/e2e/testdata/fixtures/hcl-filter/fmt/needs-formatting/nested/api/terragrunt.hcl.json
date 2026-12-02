@@ -1,0 +1,48 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "hcl-filter/fmt/needs-formatting/nested/api/terragrunt.hcl:6:3-6:3"
+      ]
+    }
+  ],
+  "formats": true
+}

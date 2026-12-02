@@ -1,0 +1,42 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
+      "definition": [
+        "exclude/basic/unit1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "exclude/basic/unit1/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "exclude/basic/unit1/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "exclude/basic/unit1/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:15",
+      "definition": [
+        "exclude/basic/unit1/terragrunt.hcl:3:15-3:15"
+      ]
+    }
+  ],
+  "formats": false
+}

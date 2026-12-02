@@ -1,0 +1,42 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/errors/stack-empty-path/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "1:8",
+      "definition": [
+        "stacks/errors/stack-empty-path/terragrunt.stack.hcl:1:8-1:8"
+      ]
+    },
+    {
+      "at": "2:2",
+      "definition": [
+        "stacks/errors/stack-empty-path/terragrunt.stack.hcl:2:2-2:2"
+      ]
+    },
+    {
+      "at": "2:12",
+      "definition": [
+        "stacks/errors/stack-empty-path/terragrunt.stack.hcl:2:12-2:12"
+      ]
+    },
+    {
+      "at": "3:2",
+      "definition": [
+        "stacks/errors/stack-empty-path/terragrunt.stack.hcl:3:2-3:2"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,181 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "variables-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:18",
+      "definition": [
+        "variables-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:17",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:5:17-5:17"
+      ]
+    },
+    {
+      "at": "5:23",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:5:23-5:23"
+      ]
+    },
+    {
+      "at": "5:30",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:5:30-5:30"
+      ]
+    },
+    {
+      "at": "5:38",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:5:38-5:38"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:14",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:11:14-11:14"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:18",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:18-14:18"
+      ]
+    },
+    {
+      "at": "14:29",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:29-14:29"
+      ]
+    },
+    {
+      "at": "14:33",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:33-14:33"
+      ]
+    },
+    {
+      "at": "14:41",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:41-14:41"
+      ]
+    },
+    {
+      "at": "14:49",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:14:49-14:49"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:18",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:15:18-15:18"
+      ]
+    },
+    {
+      "at": "15:29",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:15:29-15:29"
+      ]
+    },
+    {
+      "at": "15:33",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:15:33-15:33"
+      ]
+    },
+    {
+      "at": "15:41",
+      "definition": [
+        "variables-block/dependency/app/terragrunt.hcl:15:41-15:41"
+      ]
+    }
+  ],
+  "formats": false
+}

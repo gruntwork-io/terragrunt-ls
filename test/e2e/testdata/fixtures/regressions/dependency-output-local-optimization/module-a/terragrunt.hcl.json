@@ -1,0 +1,125 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:2:36-2:36"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:14",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:6:14-6:14"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:18",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:9:18-9:18"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:18",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:10:18-10:18"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:14:15-14:15"
+      ]
+    },
+    {
+      "at": "14:36",
+      "definition": [
+        "regressions/dependency-output-local-optimization/module-a/terragrunt.hcl:14:36-14:36"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,90 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:4:1-4:1"
+      ]
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "4:7",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:4:7-4:7"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:17",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:9:17-9:17"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "10:22",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:10:22-10:22"
+      ]
+    },
+    {
+      "at": "11:7",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:11:7-11:7"
+      ]
+    },
+    {
+      "at": "11:21",
+      "definition": [
+        "stacks/stack-deps-disabled-autoinclude-dep/live/terragrunt.stack.hcl:11:21-11:21"
+      ]
+    }
+  ],
+  "formats": false
+}

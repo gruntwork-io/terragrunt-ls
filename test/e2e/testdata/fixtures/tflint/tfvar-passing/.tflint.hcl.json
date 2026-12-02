@@ -1,0 +1,167 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:9",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:1:9-1:9"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:14",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:4:14-4:14"
+      ]
+    },
+    {
+      "at": "7:1",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:9",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:7:9-7:9"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:14",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:9:14-9:14"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:14",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:10:14-10:14"
+      ]
+    },
+    {
+      "at": "13:1",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:13:1-13:1"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "14:12",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:14:12-14:12"
+      ]
+    },
+    {
+      "at": "17:1",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:13",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:18:13-18:13"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:12",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:19:12-19:12"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:13",
+      "definition": [
+        "tflint/tfvar-passing/.tflint.hcl:20:13-20:13"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,420 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:20",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:4:20-4:20"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "7:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:7:7-7:7"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "8:36",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:8:36-8:36"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:9:13-9:13"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:15",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:11:15-11:15"
+      ]
+    },
+    {
+      "at": "11:22",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:11:22-11:22"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:15",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:12:15-12:15"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:12:21-12:21"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:17:15-17:15"
+      ]
+    },
+    {
+      "at": "17:36",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:17:36-17:36"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:18:13-18:13"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:25",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:20:25-20:25"
+      ]
+    },
+    {
+      "at": "20:32",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:20:32-20:32"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "21:25",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:21:25-21:25"
+      ]
+    },
+    {
+      "at": "21:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:21:31-21:31"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:25:1-25:1"
+      ]
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "25:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:25:7-25:7"
+      ]
+    },
+    {
+      "at": "26:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:26:3-26:3"
+      ]
+    },
+    {
+      "at": "26:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:26:15-26:15"
+      ]
+    },
+    {
+      "at": "26:36",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:26:36-26:36"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "at": "27:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:27:13-27:13"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "29:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:29:5-29:5"
+      ]
+    },
+    {
+      "at": "29:14",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:29:14-29:14"
+      ]
+    },
+    {
+      "at": "29:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:29:21-29:21"
+      ]
+    },
+    {
+      "at": "30:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:30:5-30:5"
+      ]
+    },
+    {
+      "at": "30:14",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:30:14-30:14"
+      ]
+    },
+    {
+      "at": "30:20",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:30:20-30:20"
+      ]
+    },
+    {
+      "at": "33:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:33:3-33:3"
+      ]
+    },
+    {
+      "at": "34:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:34:5-34:5"
+      ]
+    },
+    {
+      "at": "34:17",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:34:17-34:17"
+      ]
+    },
+    {
+      "at": "35:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:35:7-35:7"
+      ]
+    },
+    {
+      "at": "35:21",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:35:21-35:21"
+      ]
+    },
+    {
+      "at": "35:26",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:35:26-35:26"
+      ]
+    },
+    {
+      "at": "35:34",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:35:34-35:34"
+      ]
+    },
+    {
+      "at": "37:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:37:7-37:7"
+      ]
+    },
+    {
+      "at": "37:51",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:37:51-37:51"
+      ]
+    },
+    {
+      "at": "37:63",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:37:63-37:63"
+      ]
+    },
+    {
+      "at": "38:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:38:7-38:7"
+      ]
+    },
+    {
+      "at": "39:9",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:39:9-39:9"
+      ]
+    },
+    {
+      "at": "39:16",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:39:16-39:16"
+      ]
+    },
+    {
+      "at": "43:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:43:5-43:5"
+      ]
+    },
+    {
+      "at": "44:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:44:7-44:7"
+      ]
+    },
+    {
+      "at": "44:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:44:13-44:13"
+      ]
+    },
+    {
+      "at": "44:24",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:44:24-44:24"
+      ]
+    },
+    {
+      "at": "44:32",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:44:32-44:32"
+      ]
+    },
+    {
+      "at": "44:40",
+      "definition": [
+        "stacks/stack-deps-autoinclude-complex-siblings/live/terragrunt.stack.hcl:44:40-44:40"
+      ]
+    }
+  ],
+  "formats": false
+}

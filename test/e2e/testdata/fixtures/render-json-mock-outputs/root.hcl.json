@@ -1,0 +1,139 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:33",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:4:33-4:33"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:34",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:5:34-5:34"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:36",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:6:36-6:36"
+      ]
+    },
+    {
+      "at": "6:63",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:6:63-6:63"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:34",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:7:34-7:34"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:34",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:8:34-8:34"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:18",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:11:18-11:18"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:18",
+      "definition": [
+        "render-json-mock-outputs/root.hcl:12:18-12:18"
+      ]
+    }
+  ],
+  "formats": false
+}

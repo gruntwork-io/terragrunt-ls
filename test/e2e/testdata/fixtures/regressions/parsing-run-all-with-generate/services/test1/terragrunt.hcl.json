@@ -1,0 +1,180 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:7:15-7:15"
+      ]
+    },
+    {
+      "at": "7:36",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:7:36-7:36"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:5-11:9",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9 renamed",
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22 renamed"
+        ]
+      },
+      "at": "11:5",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:5"
+      ],
+      "references": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9",
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:13-11:13"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:18-15:22",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9 renamed",
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22 renamed"
+        ]
+      },
+      "at": "15:12",
+      "hover": "```hcl\nname = \"service1\"\n```",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9"
+      ],
+      "references": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9",
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:18-15:22",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9 renamed",
+          "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22 renamed"
+        ]
+      },
+      "at": "15:18",
+      "hover": "```hcl\nname = \"service1\"\n```",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9"
+      ],
+      "references": [
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:11:5-11:9",
+        "regressions/parsing-run-all-with-generate/services/test1/terragrunt.hcl:15:18-15:22"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,68 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "4:27",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:4:27-4:27"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:20",
+      "definition": [
+        "hooks/bad-arg-action/empty-string-command/terragrunt.hcl:6:20-6:20"
+      ]
+    }
+  ],
+  "formats": true
+}

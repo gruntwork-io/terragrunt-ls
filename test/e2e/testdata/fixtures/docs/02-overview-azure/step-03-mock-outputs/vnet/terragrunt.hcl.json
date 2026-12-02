@@ -1,0 +1,306 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:34",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:10:13-10:13"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:18",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:13:3-13:3"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:20",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:14:20-14:20"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:47",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:17:47-17:47"
+      ]
+    },
+    {
+      "at": "20:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:20:1-20:1"
+      ]
+    },
+    {
+      "at": "20:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "21:16",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:21:16-21:16"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:16",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:22:16-22:16"
+      ]
+    },
+    {
+      "at": "23:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:23:3-23:3"
+      ]
+    },
+    {
+      "at": "23:15",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:23:15-23:15"
+      ]
+    },
+    {
+      "at": "23:26",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:23:26-23:26"
+      ]
+    },
+    {
+      "at": "23:29",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:23:29-23:29"
+      ]
+    },
+    {
+      "at": "23:37",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:23:37-23:37"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:25:3-25:3"
+      ]
+    },
+    {
+      "at": "25:21",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:25:21-25:21"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "at": "28:5",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:28:5-28:5"
+      ]
+    },
+    {
+      "at": "29:7",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:29:7-29:7"
+      ]
+    },
+    {
+      "at": "29:27",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:29:27-29:27"
+      ]
+    },
+    {
+      "at": "30:7",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:30:7-30:7"
+      ]
+    },
+    {
+      "at": "30:28",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:30:28-30:28"
+      ]
+    },
+    {
+      "at": "32:5",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:32:5-32:5"
+      ]
+    },
+    {
+      "at": "33:7",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:33:7-33:7"
+      ]
+    },
+    {
+      "at": "33:27",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:33:27-33:27"
+      ]
+    },
+    {
+      "at": "34:7",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:34:7-34:7"
+      ]
+    },
+    {
+      "at": "34:28",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:34:28-34:28"
+      ]
+    },
+    {
+      "at": "38:3",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:38:3-38:3"
+      ]
+    },
+    {
+      "at": "39:5",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:39:5-39:5"
+      ]
+    },
+    {
+      "at": "39:20",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:39:20-39:20"
+      ]
+    },
+    {
+      "at": "40:5",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:40:5-40:5"
+      ]
+    },
+    {
+      "at": "40:20",
+      "definition": [
+        "docs/02-overview-azure/step-03-mock-outputs/vnet/terragrunt.hcl:40:20-40:20"
+      ]
+    }
+  ],
+  "formats": false
+}

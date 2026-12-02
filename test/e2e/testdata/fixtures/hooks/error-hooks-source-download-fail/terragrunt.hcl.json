@@ -1,0 +1,86 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:15",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:6:15-6:15"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:19",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:7:19-7:19"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:19",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:8:19-8:19"
+      ]
+    },
+    {
+      "at": "8:27",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:8:27-8:27"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:19",
+      "definition": [
+        "hooks/error-hooks-source-download-fail/terragrunt.hcl:9:19-9:19"
+      ]
+    }
+  ],
+  "formats": false
+}

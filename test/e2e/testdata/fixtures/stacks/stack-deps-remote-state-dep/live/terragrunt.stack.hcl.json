@@ -1,0 +1,200 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/catalog/units/unit-w-outputs/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/catalog/units/unit-w-outputs/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "10:7",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:10:7-10:7"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/catalog/units/unit-w-inputs/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/catalog/units/unit-w-inputs/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:17",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:15:17-15:17"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:21",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:16:21-16:21"
+      ]
+    },
+    {
+      "at": "16:26",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:16:26-16:26"
+      ]
+    },
+    {
+      "at": "16:41",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:16:41-16:41"
+      ]
+    },
+    {
+      "at": "18:7",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:18:7-18:7"
+      ]
+    },
+    {
+      "at": "18:51",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:18:51-18:51"
+      ]
+    },
+    {
+      "at": "18:63",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:18:63-18:63"
+      ]
+    },
+    {
+      "at": "18:71",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:18:71-18:71"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "20:9",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:20:9-20:9"
+      ]
+    },
+    {
+      "at": "20:16",
+      "definition": [
+        "stacks/stack-deps-remote-state-dep/live/terragrunt.stack.hcl:20:16-20:16"
+      ]
+    }
+  ],
+  "formats": false
+}

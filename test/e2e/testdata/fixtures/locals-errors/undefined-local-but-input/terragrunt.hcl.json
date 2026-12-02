@@ -1,0 +1,66 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:8",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:2:8-2:8"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:13-3:14",
+        "edits": [
+          "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14 renamed"
+        ]
+      },
+      "at": "3:7",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:7-3:7"
+      ],
+      "references": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:13-3:14",
+        "edits": [
+          "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14 renamed"
+        ]
+      },
+      "at": "3:13",
+      "definition": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:13"
+      ],
+      "references": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14"
+      ]
+    }
+  ],
+  "formats": false
+}

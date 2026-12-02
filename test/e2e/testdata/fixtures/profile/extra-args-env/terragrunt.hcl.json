@@ -1,0 +1,68 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:20",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:2:20-2:20"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "3:26",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:3:26-3:26"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "6:27",
+      "definition": [
+        "profile/extra-args-env/terragrunt.hcl:6:27-6:27"
+      ]
+    }
+  ],
+  "formats": false
+}

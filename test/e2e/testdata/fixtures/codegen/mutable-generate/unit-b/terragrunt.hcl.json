@@ -1,0 +1,54 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "1:11",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:1:11-1:11"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:16",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:2:16-2:16"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "codegen/mutable-generate/unit-b/terragrunt.hcl:4:3-4:3"
+      ]
+    }
+  ],
+  "formats": false
+}

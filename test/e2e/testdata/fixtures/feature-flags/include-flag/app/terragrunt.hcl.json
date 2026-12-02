@@ -1,0 +1,128 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:39",
+      "definition": [
+        "feature-flags/include-flag/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:25",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:6:25-6:25"
+      ]
+    },
+    {
+      "at": "6:33",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:6:33-6:33"
+      ]
+    },
+    {
+      "at": "6:53",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:6:53-6:53"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:22",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:7:22-7:22"
+      ]
+    },
+    {
+      "at": "7:30",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:7:30-7:30"
+      ]
+    },
+    {
+      "at": "7:47",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:7:47-7:47"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:23",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:8:23-8:23"
+      ]
+    },
+    {
+      "at": "8:31",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:8:31-8:31"
+      ]
+    },
+    {
+      "at": "8:49",
+      "definition": [
+        "feature-flags/include-flag/app/terragrunt.hcl:8:49-8:49"
+      ]
+    }
+  ],
+  "formats": true
+}

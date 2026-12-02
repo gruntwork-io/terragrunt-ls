@@ -1,0 +1,295 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:24",
+        "edits": [
+          "locals/local-in-include/root.hcl:2:3-2:24 renamed",
+          "locals/local-in-include/root.hcl:9:33-9:54 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:2:3-2:3"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:2:3-2:24",
+        "locals/local-in-include/root.hcl:9:33-9:54"
+      ]
+    },
+    {
+      "at": "2:27",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:2:27-2:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:17",
+        "edits": [
+          "locals/local-in-include/root.hcl:3:3-3:17 renamed",
+          "locals/local-in-include/root.hcl:10:26-10:40 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:3:3-3:3"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:3:3-3:17",
+        "locals/local-in-include/root.hcl:10:26-10:40"
+      ]
+    },
+    {
+      "at": "3:20",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:3:20-3:20"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:3-4:20",
+        "edits": [
+          "locals/local-in-include/root.hcl:4:3-4:20 renamed",
+          "locals/local-in-include/root.hcl:11:29-11:46 renamed"
+        ]
+      },
+      "at": "4:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:4:3-4:3"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:4:3-4:20",
+        "locals/local-in-include/root.hcl:11:29-11:46"
+      ]
+    },
+    {
+      "at": "4:23",
+      "hover": "Returns the OpenTofu/Terraform command Terragrunt is running, e.g. `plan`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_command/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:4:23-4:23"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:3-5:21",
+        "edits": [
+          "locals/local-in-include/root.hcl:5:3-5:21 renamed",
+          "locals/local-in-include/root.hcl:12:30-12:48 renamed"
+        ]
+      },
+      "at": "5:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:5:3-5:3"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:5:3-5:21",
+        "locals/local-in-include/root.hcl:12:30-12:48"
+      ]
+    },
+    {
+      "at": "5:24",
+      "hover": "Returns the OpenTofu/Terraform command Terragrunt is running and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_cli_args/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:5:24-5:24"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "locals/local-in-include/root.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:33-9:54",
+        "edits": [
+          "locals/local-in-include/root.hcl:2:3-2:24 renamed",
+          "locals/local-in-include/root.hcl:9:33-9:54 renamed"
+        ]
+      },
+      "at": "9:27",
+      "hover": "```hcl\nparent_terragrunt_dir = \"<fixtures>/locals/local-in-include\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:2:3-2:24"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:2:3-2:24",
+        "locals/local-in-include/root.hcl:9:33-9:54"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:33-9:54",
+        "edits": [
+          "locals/local-in-include/root.hcl:2:3-2:24 renamed",
+          "locals/local-in-include/root.hcl:9:33-9:54 renamed"
+        ]
+      },
+      "at": "9:33",
+      "hover": "```hcl\nparent_terragrunt_dir = \"<fixtures>/locals/local-in-include\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:2:3-2:24"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:2:3-2:24",
+        "locals/local-in-include/root.hcl:9:33-9:54"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:26-10:40",
+        "edits": [
+          "locals/local-in-include/root.hcl:3:3-3:17 renamed",
+          "locals/local-in-include/root.hcl:10:26-10:40 renamed"
+        ]
+      },
+      "at": "10:20",
+      "hover": "```hcl\nterragrunt_dir = \"<fixtures>/locals/local-in-include\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:3:3-3:17"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:3:3-3:17",
+        "locals/local-in-include/root.hcl:10:26-10:40"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:26-10:40",
+        "edits": [
+          "locals/local-in-include/root.hcl:3:3-3:17 renamed",
+          "locals/local-in-include/root.hcl:10:26-10:40 renamed"
+        ]
+      },
+      "at": "10:26",
+      "hover": "```hcl\nterragrunt_dir = \"<fixtures>/locals/local-in-include\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:3:3-3:17"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:3:3-3:17",
+        "locals/local-in-include/root.hcl:10:26-10:40"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:29-11:46",
+        "edits": [
+          "locals/local-in-include/root.hcl:4:3-4:20 renamed",
+          "locals/local-in-include/root.hcl:11:29-11:46 renamed"
+        ]
+      },
+      "at": "11:23",
+      "hover": "```hcl\nterraform_command = \"\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:4:3-4:20"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:4:3-4:20",
+        "locals/local-in-include/root.hcl:11:29-11:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:29-11:46",
+        "edits": [
+          "locals/local-in-include/root.hcl:4:3-4:20 renamed",
+          "locals/local-in-include/root.hcl:11:29-11:46 renamed"
+        ]
+      },
+      "at": "11:29",
+      "hover": "```hcl\nterraform_command = \"\"\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:4:3-4:20"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:4:3-4:20",
+        "locals/local-in-include/root.hcl:11:29-11:46"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "locals/local-in-include/root.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:30-12:48",
+        "edits": [
+          "locals/local-in-include/root.hcl:5:3-5:21 renamed",
+          "locals/local-in-include/root.hcl:12:30-12:48 renamed"
+        ]
+      },
+      "at": "12:24",
+      "hover": "```hcl\nterraform_cli_args = []\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:5:3-5:21"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:5:3-5:21",
+        "locals/local-in-include/root.hcl:12:30-12:48"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:30-12:48",
+        "edits": [
+          "locals/local-in-include/root.hcl:5:3-5:21 renamed",
+          "locals/local-in-include/root.hcl:12:30-12:48 renamed"
+        ]
+      },
+      "at": "12:30",
+      "hover": "```hcl\nterraform_cli_args = []\n```",
+      "definition": [
+        "locals/local-in-include/root.hcl:5:3-5:21"
+      ],
+      "references": [
+        "locals/local-in-include/root.hcl:5:3-5:21",
+        "locals/local-in-include/root.hcl:12:30-12:48"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,88 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:12",
+        "edits": [
+          "path-variable/nested-read/inner.hcl:2:3-2:12 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:2:3-2:3"
+      ],
+      "references": [
+        "path-variable/nested-read/inner.hcl:2:3-2:12"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:20",
+      "hover": "The absolute path of the file that `read_terragrunt_config` reads, e.g. `/path/to/env.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/read/)",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:2:20-2:20"
+      ],
+      "completion": [
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:12",
+        "edits": [
+          "path-variable/nested-read/inner.hcl:3:3-3:12 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:3:3-3:3"
+      ],
+      "references": [
+        "path-variable/nested-read/inner.hcl:3:3-3:12"
+      ]
+    },
+    {
+      "at": "3:15",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:3:15-3:15"
+      ]
+    },
+    {
+      "at": "3:20",
+      "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
+      "definition": [
+        "path-variable/nested-read/inner.hcl:3:20-3:20"
+      ],
+      "completion": [
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,317 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:2:36-2:36"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "5:10",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:5:10-5:10"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:34",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "9:10",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:9:10-9:10"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs_final.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_inputs_final.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:34",
+      "definition": [
+        "include-multiple/terragrunt_inputs_final.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:13:1-13:1"
+      ]
+    },
+    {
+      "at": "13:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "13:10",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:13:10-13:10"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:34",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:17:1-17:1"
+      ]
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "17:13",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:17:13-17:13"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "include-multiple/shallow-merge/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:18",
+      "definition": [
+        "include-multiple/shallow-merge/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:22",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:20:22-20:22"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "21:22",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:21:22-21:22"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:22",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:22:22-22:22"
+      ]
+    },
+    {
+      "at": "23:5",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:23:5-23:5"
+      ]
+    },
+    {
+      "at": "23:23",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:23:23-23:23"
+      ]
+    },
+    {
+      "at": "23:32",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:23:32-23:32"
+      ]
+    },
+    {
+      "at": "23:40",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:23:40-23:40"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "25:7",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:25:7-25:7"
+      ]
+    },
+    {
+      "at": "25:14",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:25:14-25:14"
+      ]
+    },
+    {
+      "at": "26:7",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:26:7-26:7"
+      ]
+    },
+    {
+      "at": "26:14",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:26:14-26:14"
+      ]
+    },
+    {
+      "at": "31:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:31:1-31:1"
+      ]
+    },
+    {
+      "at": "31:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:32:3-32:3"
+      ]
+    },
+    {
+      "at": "32:13",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:32:13-32:13"
+      ]
+    },
+    {
+      "at": "32:24",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:32:24-32:24"
+      ]
+    },
+    {
+      "at": "32:28",
+      "definition": [
+        "include-multiple/shallow-merge/child/terragrunt.hcl:32:28-32:28"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,80 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "parallel-run/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "parallel-run/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:23",
+      "definition": [
+        "parallel-run/root.hcl:2:23-2:23"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "parallel-run/root.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "parallel-run/root.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "parallel-run/root.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "parallel-run/root.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "4:27",
+      "definition": [
+        "parallel-run/root.hcl:4:27-4:27"
+      ]
+    },
+    {
+      "at": "4:35",
+      "definition": [
+        "parallel-run/root.hcl:4:35-4:35"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "parallel-run/root.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "parallel-run/root.hcl:5:18-5:18"
+      ]
+    }
+  ],
+  "formats": false
+}

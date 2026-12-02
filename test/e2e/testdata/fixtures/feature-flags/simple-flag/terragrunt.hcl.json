@@ -1,0 +1,306 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:14",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:3:14-3:14"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "6:10",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:6:10-6:10"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "10:10",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:10:10-10:10"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:11:13-11:13"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:13",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:15:13-15:13"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:17:3-17:3"
+      ]
+    },
+    {
+      "at": "17:16",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:17:16-17:16"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:18",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:18:18-18:18"
+      ]
+    },
+    {
+      "at": "18:27",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:18:27-18:27"
+      ]
+    },
+    {
+      "at": "18:35",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:18:35-18:35"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:16",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:16-19:16"
+      ]
+    },
+    {
+      "at": "19:24",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:24-19:24"
+      ]
+    },
+    {
+      "at": "19:42",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:42-19:42"
+      ]
+    },
+    {
+      "at": "19:52",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:52-19:52"
+      ]
+    },
+    {
+      "at": "19:58",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:58-19:58"
+      ]
+    },
+    {
+      "at": "19:64",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:64-19:64"
+      ]
+    },
+    {
+      "at": "19:114",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:114-19:114"
+      ]
+    },
+    {
+      "at": "19:120",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:120-19:120"
+      ]
+    },
+    {
+      "at": "19:126",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:126-19:126"
+      ]
+    },
+    {
+      "at": "19:134",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:19:134-19:134"
+      ]
+    },
+    {
+      "at": "23:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:23:1-23:1"
+      ]
+    },
+    {
+      "at": "23:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "24:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:24:3-24:3"
+      ]
+    },
+    {
+      "at": "24:25",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:24:25-24:25"
+      ]
+    },
+    {
+      "at": "24:33",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:24:33-24:33"
+      ]
+    },
+    {
+      "at": "24:53",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:24:53-24:53"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:25:3-25:3"
+      ]
+    },
+    {
+      "at": "25:22",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:25:22-25:22"
+      ]
+    },
+    {
+      "at": "25:30",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:25:30-25:30"
+      ]
+    },
+    {
+      "at": "25:47",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:25:47-25:47"
+      ]
+    },
+    {
+      "at": "26:3",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:26:3-26:3"
+      ]
+    },
+    {
+      "at": "26:23",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:26:23-26:23"
+      ]
+    },
+    {
+      "at": "26:31",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:26:31-26:31"
+      ]
+    },
+    {
+      "at": "26:49",
+      "definition": [
+        "feature-flags/simple-flag/terragrunt.hcl:26:49-26:49"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,37 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "engine/opentofu-latest-run-all/app4/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "engine/opentofu-latest-run-all/app4/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "engine/opentofu-latest-run-all/app4/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "engine/opentofu-latest-run-all/app4/terragrunt.hcl:2:34-2:34"
+      ]
+    }
+  ],
+  "formats": false
+}

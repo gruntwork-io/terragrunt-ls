@@ -1,0 +1,207 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:18",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:4:18-4:18"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:15",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:8:15-8:15"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:15",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:9:15-9:15"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:15",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "13:7",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:13:7-13:7"
+      ]
+    },
+    {
+      "at": "13:30",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:13:30-13:30"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:31",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:14:31-14:31"
+      ]
+    },
+    {
+      "at": "14:79",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:14:79-14:79"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "15:31",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:15:31-15:31"
+      ]
+    },
+    {
+      "at": "15:42",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:15:42-15:42"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "17:9",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:17:9-17:9"
+      ]
+    },
+    {
+      "at": "17:20",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:17:20-17:20"
+      ]
+    },
+    {
+      "at": "23:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:23:1-23:1"
+      ]
+    },
+    {
+      "at": "23:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "24:3",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:24:3-24:3"
+      ]
+    },
+    {
+      "at": "24:13",
+      "definition": [
+        "codegen/remote-state/s3-assume-role-lists/terragrunt.hcl:24:13-24:13"
+      ]
+    }
+  ],
+  "formats": false
+}

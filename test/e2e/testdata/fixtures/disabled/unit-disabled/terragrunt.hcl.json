@@ -1,0 +1,26 @@
+{
+  "diagnostics": [
+    "1:16-2:1 error [HCL] Invalid block definition: A block definition must have block content delimited by \"{\" and \"}\", starting on the same line as the block header."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "definition": [
+        "disabled/unit-disabled/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:8",
+      "definition": [
+        "disabled/unit-disabled/terragrunt.hcl:1:8-1:8"
+      ]
+    },
+    {
+      "at": "1:12",
+      "definition": [
+        "disabled/unit-disabled/terragrunt.hcl:1:12-1:12"
+      ]
+    }
+  ],
+  "formats": false
+}

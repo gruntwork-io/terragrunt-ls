@@ -1,0 +1,62 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)",
+      "definition": [
+        "output-from-remote-state-azure/producer/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "at": "1:21",
+      "definition": [
+        "output-from-remote-state-azure/producer/terragrunt.hcl:1:21-1:21"
+      ]
+    },
+    {
+      "at": "3:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "output-from-remote-state-azure/producer/terragrunt.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "3:10",
+      "definition": [
+        "output-from-remote-state-azure/producer/terragrunt.hcl:3:10-3:10"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "output-from-remote-state-azure/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "output-from-remote-state-azure/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:34",
+      "definition": [
+        "output-from-remote-state-azure/common.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": false
+}

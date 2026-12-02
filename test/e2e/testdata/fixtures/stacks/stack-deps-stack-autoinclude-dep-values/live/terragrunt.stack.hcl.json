@@ -1,0 +1,254 @@
+{
+  "probes": [
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:5:7-5:7"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/units/producer/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/units/producer/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "10:8",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:10:8-10:8"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:14:3-14:3"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:17",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:15:17-15:17"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:21",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:16:21-16:21"
+      ]
+    },
+    {
+      "at": "16:26",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:16:26-16:26"
+      ]
+    },
+    {
+      "at": "16:35",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:16:35-16:35"
+      ]
+    },
+    {
+      "at": "18:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:18:7-18:7"
+      ]
+    },
+    {
+      "at": "18:51",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:18:51-18:51"
+      ]
+    },
+    {
+      "at": "18:63",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:18:63-18:63"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "20:9",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:20:9-20:9"
+      ]
+    },
+    {
+      "at": "20:16",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:20:16-20:16"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:6",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "24:11",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:24:11-24:11"
+      ]
+    },
+    {
+      "at": "25:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:25:7-25:7"
+      ]
+    },
+    {
+      "at": "25:19",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:25:19-25:19"
+      ]
+    },
+    {
+      "at": "25:35",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:25:35-25:35"
+      ]
+    },
+    {
+      "at": "26:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:26:7-26:7"
+      ]
+    },
+    {
+      "at": "26:17",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:26:17-26:17"
+      ]
+    },
+    {
+      "at": "28:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:28:7-28:7"
+      ]
+    },
+    {
+      "at": "29:9",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:29:9-29:9"
+      ]
+    },
+    {
+      "at": "29:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:29:13-29:13"
+      ]
+    },
+    {
+      "at": "29:24",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:29:24-29:24"
+      ]
+    },
+    {
+      "at": "29:33",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:29:33-29:33"
+      ]
+    },
+    {
+      "at": "29:41",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/live/terragrunt.stack.hcl:29:41-29:41"
+      ]
+    }
+  ],
+  "formats": false
+}

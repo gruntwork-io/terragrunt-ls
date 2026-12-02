@@ -1,0 +1,78 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/units/echo/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:29",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/units/echo/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:28",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:3:28-3:28"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:29",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:4:29-4:29"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:14",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/stacks/fn/terragrunt.stack.hcl:7:14-7:14"
+      ]
+    }
+  ],
+  "formats": false
+}

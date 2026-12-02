@@ -1,0 +1,78 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:7",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:3:7-3:7"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "4:31",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:4:31-4:31"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:27-5:33",
+        "edits": [
+          "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33 renamed"
+        ]
+      },
+      "at": "5:21",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:21-5:21"
+      ],
+      "references": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:27-5:33",
+        "edits": [
+          "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33 renamed"
+        ]
+      },
+      "at": "5:27",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:27"
+      ],
+      "references": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33"
+      ]
+    }
+  ],
+  "formats": false
+}

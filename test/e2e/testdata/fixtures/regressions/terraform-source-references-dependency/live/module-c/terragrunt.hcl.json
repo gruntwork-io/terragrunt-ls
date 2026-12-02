@@ -1,0 +1,106 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:8",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:10:8-10:8"
+      ]
+    },
+    {
+      "at": "10:19",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:10:19-10:19"
+      ]
+    },
+    {
+      "at": "10:28",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:10:28-10:28"
+      ]
+    },
+    {
+      "at": "10:36",
+      "definition": [
+        "regressions/terraform-source-references-dependency/live/module-c/terragrunt.hcl:10:36-10:36"
+      ]
+    }
+  ],
+  "formats": false
+}

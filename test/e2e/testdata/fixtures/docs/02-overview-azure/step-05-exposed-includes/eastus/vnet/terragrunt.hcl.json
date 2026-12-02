@@ -1,0 +1,448 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:10",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:2:10-2:10"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:36",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:12",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:3-8:9",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "8:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:3"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "at": "8:12",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:12-8:12"
+      ]
+    },
+    {
+      "at": "8:20",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:20-8:20"
+      ]
+    },
+    {
+      "at": "8:25",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:25-8:25"
+      ]
+    },
+    {
+      "at": "8:32",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:32-8:32"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:11:1-11:1"
+      ]
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:12:13-12:13"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:15:1-15:1"
+      ]
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "15:13",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:15:13-15:13"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:18",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:20",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:20-19:20"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:103-19:109",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "19:97",
+      "hover": "```hcl\nregion = \"eastus\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:103-19:109",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "19:103",
+      "hover": "```hcl\nregion = \"eastus\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "22:47",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:22:47-22:47"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:25:1-25:1"
+      ]
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "26:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:26:3-26:3"
+      ]
+    },
+    {
+      "at": "26:16",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:26:16-26:16"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "27:21-27:27",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "27:15",
+      "hover": "```hcl\nregion = \"eastus\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "27:21-27:27",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "27:21",
+      "hover": "```hcl\nregion = \"eastus\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:28:3-28:3"
+      ]
+    },
+    {
+      "at": "28:15",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:28:15-28:15"
+      ]
+    },
+    {
+      "at": "28:26",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:28:26-28:26"
+      ]
+    },
+    {
+      "at": "28:29",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:28:29-28:29"
+      ]
+    },
+    {
+      "at": "28:37",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:28:37-28:37"
+      ]
+    },
+    {
+      "at": "30:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:30:3-30:3"
+      ]
+    },
+    {
+      "at": "30:21",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:30:21-30:21"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:32:3-32:3"
+      ]
+    },
+    {
+      "at": "33:5",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:33:5-33:5"
+      ]
+    },
+    {
+      "at": "34:7",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:34:7-34:7"
+      ]
+    },
+    {
+      "at": "34:27",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:34:27-34:27"
+      ]
+    },
+    {
+      "at": "35:7",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:35:7-35:7"
+      ]
+    },
+    {
+      "at": "35:28",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:35:28-35:28"
+      ]
+    },
+    {
+      "at": "37:5",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:37:5-37:5"
+      ]
+    },
+    {
+      "at": "38:7",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:38:7-38:7"
+      ]
+    },
+    {
+      "at": "38:27",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:38:27-38:27"
+      ]
+    },
+    {
+      "at": "39:7",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:39:7-39:7"
+      ]
+    },
+    {
+      "at": "39:28",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:39:28-39:28"
+      ]
+    },
+    {
+      "at": "43:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:43:3-43:3"
+      ]
+    },
+    {
+      "at": "44:5",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:44:5-44:5"
+      ]
+    },
+    {
+      "at": "44:20",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:44:20-44:20"
+      ]
+    },
+    {
+      "at": "45:5",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:45:5-45:5"
+      ]
+    },
+    {
+      "at": "45:20",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/eastus/vnet/terragrunt.hcl:45:20-45:20"
+      ]
+    }
+  ],
+  "formats": false
+}

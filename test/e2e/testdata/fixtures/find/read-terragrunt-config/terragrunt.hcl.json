@@ -1,0 +1,224 @@
+{
+  "diagnostics": [
+    "10:54-10:60 error [HCL] Attempt to get attribute from null value: This value is null, so it does not have any attributes."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:14",
+        "edits": [
+          "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14",
+        "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
+        "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
+      ]
+    },
+    {
+      "at": "2:17",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:17-2:17"
+      ]
+    },
+    {
+      "at": "2:43",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:43-2:43"
+      ]
+    },
+    {
+      "at": "2:64",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:64-2:64"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:17-10:28",
+        "edits": [
+          "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35 renamed"
+        ]
+      },
+      "at": "10:11",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14",
+        "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
+        "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:17-10:28",
+        "edits": [
+          "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35 renamed"
+        ]
+      },
+      "at": "10:17",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14",
+        "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
+        "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
+      ]
+    },
+    {
+      "at": "10:29",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:10:29-10:29"
+      ]
+    },
+    {
+      "at": "10:40",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:10:40-10:40"
+      ]
+    },
+    {
+      "at": "10:47",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:10:47-10:47"
+      ]
+    },
+    {
+      "at": "10:55",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:10:55-10:55"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:24-11:35",
+        "edits": [
+          "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35 renamed"
+        ]
+      },
+      "at": "11:18",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14",
+        "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
+        "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:24-11:35",
+        "edits": [
+          "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28 renamed",
+          "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35 renamed"
+        ]
+      },
+      "at": "11:24",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14",
+        "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
+        "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
+      ]
+    },
+    {
+      "at": "11:36",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:11:36-11:36"
+      ]
+    },
+    {
+      "at": "11:43",
+      "definition": [
+        "find/read-terragrunt-config/terragrunt.hcl:11:43-11:43"
+      ]
+    }
+  ],
+  "formats": true
+}

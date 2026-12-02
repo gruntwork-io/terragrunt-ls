@@ -1,0 +1,120 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9",
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:12-2:12"
+      ]
+    },
+    {
+      "at": "2:38",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:38-2:38"
+      ]
+    },
+    {
+      "at": "2:59",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:59-2:59"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:20-6:26",
+        "edits": [
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26 renamed"
+        ]
+      },
+      "at": "6:14",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9",
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:20-6:26",
+        "edits": [
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9 renamed",
+          "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26 renamed"
+        ]
+      },
+      "at": "6:20",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9",
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26"
+      ]
+    },
+    {
+      "at": "6:27",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:27-6:27"
+      ]
+    },
+    {
+      "at": "6:34",
+      "definition": [
+        "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:34-6:34"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,276 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:3-13:14",
+        "edits": [
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14 renamed",
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38 renamed"
+        ]
+      },
+      "at": "13:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:3"
+      ],
+      "references": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14",
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:16:1-16:1"
+      ]
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "16:13",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:16:13-16:13"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:17",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:27-17:38",
+        "edits": [
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14 renamed",
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38 renamed"
+        ]
+      },
+      "at": "17:21",
+      "hover": "```hcl\nunit_a_path = \"\"\n```",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14",
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:27-17:38",
+        "edits": [
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14 renamed",
+          "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38 renamed"
+        ]
+      },
+      "at": "17:27",
+      "hover": "```hcl\nunit_a_path = \"\"\n```",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
+      ],
+      "references": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14",
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:19:3-19:3"
+      ]
+    },
+    {
+      "at": "19:13",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:19:13-19:13"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:21:3-21:3"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:25:3-25:3"
+      ]
+    },
+    {
+      "at": "25:46",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:25:46-25:46"
+      ]
+    },
+    {
+      "at": "26:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:26:3-26:3"
+      ]
+    },
+    {
+      "at": "26:47",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:26:47-26:47"
+      ]
+    },
+    {
+      "at": "26:55",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:26:55-26:55"
+      ]
+    },
+    {
+      "at": "26:67",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:26:67-26:67"
+      ]
+    },
+    {
+      "at": "29:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:29:1-29:1"
+      ]
+    },
+    {
+      "at": "29:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "30:3",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:3-30:3"
+      ]
+    },
+    {
+      "at": "30:12",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:12-30:12"
+      ]
+    },
+    {
+      "at": "30:16",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:16-30:16"
+      ]
+    },
+    {
+      "at": "30:27",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:27-30:27"
+      ]
+    },
+    {
+      "at": "30:34",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:34-30:34"
+      ]
+    },
+    {
+      "at": "30:42",
+      "definition": [
+        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:30:42-30:42"
+      ]
+    }
+  ],
+  "formats": false
+}

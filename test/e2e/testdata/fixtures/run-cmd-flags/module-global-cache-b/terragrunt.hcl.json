@@ -1,0 +1,178 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"<fixtures>/run-cmd-flags/module-global-cache-b/../scripts/global_counter.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd '<fixtures>/run-cmd-flags/scripts/global_counter.sh **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:14",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74"
+      ]
+    },
+    {
+      "at": "2:20",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:20-2:20"
+      ]
+    },
+    {
+      "at": "2:41",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:41-2:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:9",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30 renamed"
+        ]
+      },
+      "at": "3:3",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:3"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30"
+      ]
+    },
+    {
+      "at": "3:17",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:17-3:17"
+      ]
+    },
+    {
+      "at": "3:26",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:26-3:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:63-3:74",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74 renamed"
+        ]
+      },
+      "at": "3:57",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-global-cache-b/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:63-3:74",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74 renamed"
+        ]
+      },
+      "at": "3:63",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-global-cache-b/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:63-3:74"
+      ]
+    },
+    {
+      "at": "3:75",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:75-3:75"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:24-7:30",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30 renamed"
+        ]
+      },
+      "at": "7:18",
+      "hover": "```hcl\ncached = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:24-7:30",
+        "edits": [
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9 renamed",
+          "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30 renamed"
+        ]
+      },
+      "at": "7:24",
+      "hover": "```hcl\ncached = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:3:3-3:9",
+        "run-cmd-flags/module-global-cache-b/terragrunt.hcl:7:24-7:30"
+      ]
+    }
+  ],
+  "formats": false
+}

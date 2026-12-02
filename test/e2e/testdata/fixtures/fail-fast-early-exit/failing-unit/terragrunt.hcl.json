@@ -1,0 +1,81 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:22",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:3:22-3:22"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:22",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:4:22-4:22"
+      ]
+    },
+    {
+      "at": "4:33",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:4:33-4:33"
+      ]
+    },
+    {
+      "at": "4:54",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:4:54-4:54"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:20",
+      "definition": [
+        "fail-fast-early-exit/failing-unit/terragrunt.hcl:5:20-5:20"
+      ]
+    }
+  ],
+  "formats": false
+}

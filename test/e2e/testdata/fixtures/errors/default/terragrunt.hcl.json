@@ -1,0 +1,157 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "errors/default/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "errors/default/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "errors/default/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "errors/default/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
+      "definition": [
+        "errors/default/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "errors/default/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "9:10",
+      "definition": [
+        "errors/default/terragrunt.hcl:9:10-9:10"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:25",
+      "definition": [
+        "errors/default/terragrunt.hcl:10:25-10:25"
+      ]
+    },
+    {
+      "at": "10:33",
+      "definition": [
+        "errors/default/terragrunt.hcl:10:33-10:33"
+      ]
+    },
+    {
+      "at": "10:46",
+      "definition": [
+        "errors/default/terragrunt.hcl:10:46-10:46"
+      ]
+    },
+    {
+      "at": "11:8",
+      "definition": [
+        "errors/default/terragrunt.hcl:11:8-11:8"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "errors/default/terragrunt.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "18:11",
+      "definition": [
+        "errors/default/terragrunt.hcl:18:11-18:11"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "21:8",
+      "definition": [
+        "errors/default/terragrunt.hcl:21:8-21:8"
+      ]
+    },
+    {
+      "at": "22:8",
+      "definition": [
+        "errors/default/terragrunt.hcl:22:8-22:8"
+      ]
+    },
+    {
+      "at": "24:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:24:5-24:5"
+      ]
+    },
+    {
+      "at": "24:16",
+      "definition": [
+        "errors/default/terragrunt.hcl:24:16-24:16"
+      ]
+    },
+    {
+      "at": "26:5",
+      "definition": [
+        "errors/default/terragrunt.hcl:26:5-26:5"
+      ]
+    },
+    {
+      "at": "27:7",
+      "definition": [
+        "errors/default/terragrunt.hcl:27:7-27:7"
+      ]
+    },
+    {
+      "at": "27:24",
+      "definition": [
+        "errors/default/terragrunt.hcl:27:24-27:24"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,266 @@
+{
+  "diagnostics": [
+    "10:15-10:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
+    "10:15-10:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:15",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:15",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:5:15-5:15"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:9:1-9:1"
+      ]
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "9:7",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:9:7-9:7"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "10:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:10:15-10:15"
+      ]
+    },
+    {
+      "at": "10:31",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:10:31-10:31"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:11:13-11:13"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:15:15-15:15"
+      ]
+    },
+    {
+      "at": "15:31",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:15:31-15:31"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:13",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:16:13-16:13"
+      ]
+    },
+    {
+      "at": "18:3",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:18:3-18:3"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:17",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:19:17-19:17"
+      ]
+    },
+    {
+      "at": "20:7",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:20:7-20:7"
+      ]
+    },
+    {
+      "at": "20:21",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:20:21-20:21"
+      ]
+    },
+    {
+      "at": "20:26",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:20:26-20:26"
+      ]
+    },
+    {
+      "at": "20:34",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:20:34-20:34"
+      ]
+    },
+    {
+      "at": "22:7",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:22:7-22:7"
+      ]
+    },
+    {
+      "at": "22:51",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:22:51-22:51"
+      ]
+    },
+    {
+      "at": "22:63",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:22:63-22:63"
+      ]
+    },
+    {
+      "at": "23:7",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:23:7-23:7"
+      ]
+    },
+    {
+      "at": "25:9",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:25:9-25:9"
+      ]
+    },
+    {
+      "at": "25:18",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:25:18-25:18"
+      ]
+    },
+    {
+      "at": "25:24",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:25:24-25:24"
+      ]
+    },
+    {
+      "at": "25:32",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:25:32-25:32"
+      ]
+    },
+    {
+      "at": "26:9",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:26:9-26:9"
+      ]
+    },
+    {
+      "at": "26:18",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:26:18-26:18"
+      ]
+    },
+    {
+      "at": "26:24",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:26:24-26:24"
+      ]
+    },
+    {
+      "at": "26:32",
+      "definition": [
+        "stacks/stack-deps-mock-local/live/terragrunt.stack.hcl:26:32-26:32"
+      ]
+    }
+  ],
+  "formats": false
+}

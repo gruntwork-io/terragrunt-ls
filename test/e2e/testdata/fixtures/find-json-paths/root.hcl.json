@@ -1,0 +1,39 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "find-json-paths/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "find-json-paths/root.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the path from the unit's directory to an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_from_include/)",
+      "definition": [
+        "find-json-paths/root.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:44",
+      "definition": [
+        "find-json-paths/root.hcl:2:44-2:44"
+      ]
+    }
+  ],
+  "formats": false
+}

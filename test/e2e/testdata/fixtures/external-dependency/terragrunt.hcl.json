@@ -1,0 +1,73 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "external-dependency/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "1:10",
+      "definition": [
+        "external-dependency/terragrunt.hcl:1:10-1:10"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "external-dependency/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "external-dependency/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
+      "definition": [
+        "external-dependency/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "external-dependency/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:12",
+      "definition": [
+        "external-dependency/terragrunt.hcl:6:12-6:12"
+      ]
+    },
+    {
+      "at": "6:20",
+      "definition": [
+        "external-dependency/terragrunt.hcl:6:20-6:20"
+      ]
+    },
+    {
+      "at": "6:24",
+      "definition": [
+        "external-dependency/terragrunt.hcl:6:24-6:24"
+      ]
+    }
+  ],
+  "formats": false
+}

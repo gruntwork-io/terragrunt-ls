@@ -1,0 +1,120 @@
+{
+  "diagnostics": [
+    "2:15-2:30 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:22",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:22-2:22"
+      ]
+    },
+    {
+      "at": "2:31",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:31-2:31"
+      ]
+    },
+    {
+      "at": "2:51",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:51-2:51"
+      ]
+    },
+    {
+      "at": "2:58",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:2:58-2:58"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:12",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:6:12-6:12"
+      ]
+    },
+    {
+      "at": "6:19",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:6:19-6:19"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:12",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:7:12-7:12"
+      ]
+    },
+    {
+      "at": "7:16",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:7:16-7:16"
+      ]
+    },
+    {
+      "at": "7:23",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:7:23-7:23"
+      ]
+    },
+    {
+      "at": "7:32",
+      "definition": [
+        "scaffold/copyable/units/app/terragrunt.hcl:7:32-7:32"
+      ]
+    }
+  ],
+  "formats": false
+}

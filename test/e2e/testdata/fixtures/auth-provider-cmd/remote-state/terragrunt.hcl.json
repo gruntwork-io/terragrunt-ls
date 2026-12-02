@@ -1,0 +1,180 @@
+{
+  "diagnostics": [
+    "2:23-2:42 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted.",
+    "7:14-7:15 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
+    "8:28-8:47 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:17",
+        "edits": [
+          "auth-provider-cmd/remote-state/terragrunt.hcl:2:3-2:17 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:2:3-2:3"
+      ],
+      "references": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:2:3-2:17"
+      ]
+    },
+    {
+      "at": "2:23",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:2:23-2:23"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:14",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:6:14-6:14"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "8:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:8:5-8:5"
+      ]
+    },
+    {
+      "at": "8:18",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:8:18-8:18"
+      ]
+    },
+    {
+      "at": "8:28",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:8:28-8:28"
+      ]
+    },
+    {
+      "at": "8:49",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:8:49-8:49"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:18",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:9:18-9:18"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:16",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:12:16-12:16"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:18",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:13:18-13:18"
+      ]
+    },
+    {
+      "at": "13:45",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:13:45-13:45"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:16",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:14:16-14:16"
+      ]
+    },
+    {
+      "at": "15:5",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:15:5-15:5"
+      ]
+    },
+    {
+      "at": "15:15",
+      "definition": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:15:15-15:15"
+      ]
+    }
+  ],
+  "formats": false
+}

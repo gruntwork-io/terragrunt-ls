@@ -1,0 +1,55 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:2",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:2:2-2:2"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "6:2",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:6:2-6:2"
+      ]
+    },
+    {
+      "at": "6:11",
+      "definition": [
+        "stacks/errors/locals-error/terragrunt.stack.hcl:6:11-6:11"
+      ]
+    }
+  ],
+  "formats": true
+}

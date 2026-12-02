@@ -1,0 +1,67 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "3:10",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:3:10-3:10"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:13",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:4:13-4:13"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:7:1-7:1"
+      ]
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "7:10",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:7:10-7:10"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "exclude/comprehensive/flags.hcl:8:13-8:13"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,67 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:22",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "stacks/terragrunt-dir/live/tennant_1/terragrunt.stack.hcl:5:22-5:22"
+      ]
+    }
+  ],
+  "formats": false
+}

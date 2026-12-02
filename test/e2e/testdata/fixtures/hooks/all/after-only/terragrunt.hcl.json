@@ -1,0 +1,75 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:15",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "5:5",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:5:5-5:5"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "5:27",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:5:27-5:27"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:6:17-6:17"
+      ]
+    },
+    {
+      "at": "6:27",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:6:27-6:27"
+      ]
+    },
+    {
+      "at": "6:48",
+      "definition": [
+        "hooks/all/after-only/terragrunt.hcl:6:48-6:48"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,272 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:16",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:3:16-3:16"
+      ]
+    },
+    {
+      "at": "3:24",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:3:24-3:24"
+      ]
+    },
+    {
+      "at": "3:31",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:3:31-3:31"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:7:13-7:13"
+      ]
+    },
+    {
+      "at": "7:22",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:7:22-7:22"
+      ]
+    },
+    {
+      "at": "7:27",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:7:27-7:27"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:12",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:10:12-10:12"
+      ]
+    },
+    {
+      "at": "10:17",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:10:17-10:17"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "16:5",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:16:5-16:5"
+      ]
+    },
+    {
+      "at": "19:3",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "19:13",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:20:3-20:3"
+      ]
+    },
+    {
+      "at": "20:13",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:20:13-20:13"
+      ]
+    },
+    {
+      "at": "20:21",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:20:21-20:21"
+      ]
+    },
+    {
+      "at": "20:27",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:20:27-20:27"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:22:3-22:3"
+      ]
+    },
+    {
+      "at": "23:5",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:23:5-23:5"
+      ]
+    },
+    {
+      "at": "23:13",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:23:13-23:13"
+      ]
+    },
+    {
+      "at": "23:21",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:23:21-23:21"
+      ]
+    },
+    {
+      "at": "23:27",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:23:27-23:27"
+      ]
+    },
+    {
+      "at": "27:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:27:1-27:1"
+      ]
+    },
+    {
+      "at": "27:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "27:7",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:27:7-27:7"
+      ]
+    },
+    {
+      "at": "28:3",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "28:13",
+      "definition": [
+        "stacks/expansion-outputs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "29:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:29:3-29:3"
+      ]
+    },
+    {
+      "at": "29:13",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:29:13-29:13"
+      ]
+    },
+    {
+      "at": "31:3",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:31:3-31:3"
+      ]
+    },
+    {
+      "at": "32:5",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:32:5-32:5"
+      ]
+    },
+    {
+      "at": "32:13",
+      "definition": [
+        "stacks/expansion-outputs/live/terragrunt.stack.hcl:32:13-32:13"
+      ]
+    }
+  ],
+  "formats": false
+}

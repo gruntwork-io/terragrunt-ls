@@ -1,0 +1,208 @@
+{
+  "probes": [
+    {
+      "at": "6:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "6:10",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:6:10-6:10"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:14",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:11:14-11:14"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:18",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:13:18-13:18"
+      ]
+    },
+    {
+      "at": "14:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:14:5-14:5"
+      ]
+    },
+    {
+      "at": "14:18",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:14:18-14:18"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "17:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:17:5-17:5"
+      ]
+    },
+    {
+      "at": "17:34",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:17:34-17:34"
+      ]
+    },
+    {
+      "at": "18:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:18:5-18:5"
+      ]
+    },
+    {
+      "at": "18:34",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:18:34-18:34"
+      ]
+    },
+    {
+      "at": "19:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:19:5-19:5"
+      ]
+    },
+    {
+      "at": "19:34",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:19:34-19:34"
+      ]
+    },
+    {
+      "at": "20:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:20:5-20:5"
+      ]
+    },
+    {
+      "at": "20:33",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:20:33-20:33"
+      ]
+    },
+    {
+      "at": "21:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:21:5-21:5"
+      ]
+    },
+    {
+      "at": "21:33",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:21:33-21:33"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "22:33",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:22:33-22:33"
+      ]
+    },
+    {
+      "at": "22:41",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:22:41-22:41"
+      ]
+    },
+    {
+      "at": "22:63",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:22:63-22:63"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:26:1-26:1"
+      ]
+    },
+    {
+      "at": "26:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "27:3",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:27:3-27:3"
+      ]
+    },
+    {
+      "at": "27:13",
+      "definition": [
+        "s3-backend/use-lockfile/terragrunt.hcl:27:13-27:13"
+      ]
+    }
+  ],
+  "formats": false
+}

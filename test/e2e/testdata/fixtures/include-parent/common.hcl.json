@@ -1,0 +1,55 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo common_hcl\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "include-parent/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "include-parent/common.hcl:2:3-2:9 renamed"
+        ]
+      },
+      "at": "2:3",
+      "definition": [
+        "include-parent/common.hcl:2:3-2:3"
+      ],
+      "references": [
+        "include-parent/common.hcl:2:3-2:9"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "include-parent/common.hcl:2:12-2:12"
+      ]
+    },
+    {
+      "at": "2:21",
+      "definition": [
+        "include-parent/common.hcl:2:21-2:21"
+      ]
+    },
+    {
+      "at": "2:29",
+      "definition": [
+        "include-parent/common.hcl:2:29-2:29"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,81 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:14",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:2:14-2:14"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:4:15-4:15"
+      ]
+    },
+    {
+      "at": "4:42",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:4:42-4:42"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:8:1-8:1"
+      ]
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "8:19",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:8:19-8:19"
+      ]
+    },
+    {
+      "at": "8:40",
+      "definition": [
+        "get-output/download-dir/in-config/terragrunt.hcl:8:40-8:40"
+      ]
+    }
+  ],
+  "formats": false
+}

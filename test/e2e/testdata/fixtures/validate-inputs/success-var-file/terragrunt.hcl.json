@@ -1,0 +1,64 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:20",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:2:20-2:20"
+      ]
+    },
+    {
+      "at": "3:5",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:3:5-3:5"
+      ]
+    },
+    {
+      "at": "3:26",
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_vars/)",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:3:26-3:26"
+      ]
+    },
+    {
+      "at": "4:5",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:4:5-4:5"
+      ]
+    },
+    {
+      "at": "4:30",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:4:30-4:30"
+      ]
+    },
+    {
+      "at": "4:51",
+      "definition": [
+        "validate-inputs/success-var-file/terragrunt.hcl:4:51-4:51"
+      ]
+    }
+  ],
+  "formats": false
+}

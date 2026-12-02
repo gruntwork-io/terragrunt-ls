@@ -1,0 +1,142 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:5:13-5:13"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:6:18-6:18"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "9:5",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:9:5-9:5"
+      ]
+    },
+    {
+      "at": "9:13",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:9:13-9:13"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:14:1-14:1"
+      ]
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "15:3",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:3-15:3"
+      ]
+    },
+    {
+      "at": "15:13",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:13-15:13"
+      ]
+    },
+    {
+      "at": "15:22",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:22-15:22"
+      ]
+    },
+    {
+      "at": "15:33",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:33-15:33"
+      ]
+    },
+    {
+      "at": "15:37",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:37-15:37"
+      ]
+    },
+    {
+      "at": "15:45",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:15:45-15:45"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:16:3-16:3"
+      ]
+    },
+    {
+      "at": "16:15",
+      "definition": [
+        "exclude/dependency-output/unit/terragrunt.hcl:16:15-16:15"
+      ]
+    }
+  ],
+  "formats": false
+}

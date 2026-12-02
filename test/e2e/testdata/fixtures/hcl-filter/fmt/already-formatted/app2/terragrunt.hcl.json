@@ -1,0 +1,60 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:3:18-3:18"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:18",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:5:18-5:18"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:6:3-6:3"
+      ]
+    },
+    {
+      "at": "6:17",
+      "definition": [
+        "hcl-filter/fmt/already-formatted/app2/terragrunt.hcl:6:17-6:17"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,262 @@
+{
+  "diagnostics": [
+    "2:15-2:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
+    "2:15-2:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "1:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:1:7-1:7"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:2:3-2:3"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:2:15-2:15"
+      ]
+    },
+    {
+      "at": "2:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:2:31-2:31"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:6:7-6:7"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:7:15-7:15"
+      ]
+    },
+    {
+      "at": "7:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:7:31-7:31"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:8:3-8:3"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:8:13-8:13"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:10:3-10:3"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "14:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:7-14:7"
+      ]
+    },
+    {
+      "at": "14:21",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:21-14:21"
+      ]
+    },
+    {
+      "at": "14:47",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:47-14:47"
+      ]
+    },
+    {
+      "at": "14:63",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:63-14:63"
+      ]
+    },
+    {
+      "at": "14:84",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:84-14:84"
+      ]
+    },
+    {
+      "at": "14:91",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:14:91-14:91"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:51",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:16:51-16:51"
+      ]
+    },
+    {
+      "at": "16:63",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:16:63-16:63"
+      ]
+    },
+    {
+      "at": "17:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:17:7-17:7"
+      ]
+    },
+    {
+      "at": "18:9",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:18:9-18:9"
+      ]
+    },
+    {
+      "at": "18:18",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:18:18-18:18"
+      ]
+    },
+    {
+      "at": "22:5",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:22:5-22:5"
+      ]
+    },
+    {
+      "at": "24:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:24:7-24:7"
+      ]
+    },
+    {
+      "at": "24:20",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:24:20-24:20"
+      ]
+    },
+    {
+      "at": "24:31",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:24:31-24:31"
+      ]
+    },
+    {
+      "at": "24:36",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:24:36-24:36"
+      ]
+    },
+    {
+      "at": "24:44",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:24:44-24:44"
+      ]
+    },
+    {
+      "at": "26:7",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:26:7-26:7"
+      ]
+    },
+    {
+      "at": "26:18",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:26:18-26:18"
+      ]
+    },
+    {
+      "at": "26:27",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:26:27-26:27"
+      ]
+    },
+    {
+      "at": "26:35",
+      "definition": [
+        "stacks/stack-deps-autoinclude-funcs/live/terragrunt.stack.hcl:26:35-26:35"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,122 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:2-2:8",
+        "edits": [
+          "units-reading/reading-json/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-json/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "2:2",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:2"
+      ],
+      "references": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-json/terragrunt.hcl:6:17-6:23"
+      ]
+    },
+    {
+      "at": "2:11",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:11-2:11"
+      ]
+    },
+    {
+      "at": "2:22",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:22-2:22"
+      ]
+    },
+    {
+      "at": "2:27",
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:27-2:27"
+      ]
+    },
+    {
+      "at": "2:40",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:40-2:40"
+      ]
+    },
+    {
+      "at": "2:64",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:64-2:64"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:5:1-5:1"
+      ]
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:2",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:6:2-6:2"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:23",
+        "edits": [
+          "units-reading/reading-json/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-json/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "6:11",
+      "hover": "```hcl\nshared = {\n  key = \"value\"\n}\n```",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:8"
+      ],
+      "references": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-json/terragrunt.hcl:6:17-6:23"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:23",
+        "edits": [
+          "units-reading/reading-json/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-json/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "6:17",
+      "hover": "```hcl\nshared = {\n  key = \"value\"\n}\n```",
+      "definition": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:8"
+      ],
+      "references": [
+        "units-reading/reading-json/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-json/terragrunt.hcl:6:17-6:23"
+      ]
+    }
+  ],
+  "formats": true
+}

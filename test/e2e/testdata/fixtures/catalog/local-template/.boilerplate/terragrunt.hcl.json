@@ -1,0 +1,152 @@
+{
+  "diagnostics": [
+    "15:29-15:30 error [HCL] Missing key/value separator: Expected an equals sign (\"=\") to mark the beginning of the attribute value."
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:3:3-3:3"
+      ]
+    },
+    {
+      "at": "3:13",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:3:13-3:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:10",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:6:10-6:10"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:7:3-7:3"
+      ]
+    },
+    {
+      "at": "7:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:7:10-7:10"
+      ]
+    },
+    {
+      "at": "7:34",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:7:34-7:34"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:12:3-12:3"
+      ]
+    },
+    {
+      "at": "12:20",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:12:20-12:20"
+      ]
+    },
+    {
+      "at": "15:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:15:7-15:7"
+      ]
+    },
+    {
+      "at": "15:11",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:15:11-15:11"
+      ]
+    },
+    {
+      "at": "16:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:16:7-16:7"
+      ]
+    },
+    {
+      "at": "16:14",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:16:14-16:14"
+      ]
+    },
+    {
+      "at": "19:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:19:7-19:7"
+      ]
+    },
+    {
+      "at": "19:21",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:19:21-19:21"
+      ]
+    },
+    {
+      "at": "20:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:20:7-20:7"
+      ]
+    },
+    {
+      "at": "21:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:21:7-21:7"
+      ]
+    },
+    {
+      "at": "23:7",
+      "definition": [
+        "catalog/local-template/.boilerplate/terragrunt.hcl:23:7-23:7"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,146 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "1:13",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:1:13-1:13"
+      ]
+    },
+    {
+      "at": "3:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:3:1-3:1"
+      ]
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:4:3-4:3"
+      ]
+    },
+    {
+      "at": "4:14",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:4:14-4:14"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:5:3-5:3"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "6:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:6:5-6:5"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:6:18-6:18"
+      ]
+    },
+    {
+      "at": "7:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:7:5-7:5"
+      ]
+    },
+    {
+      "at": "7:18",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:7:18-7:18"
+      ]
+    },
+    {
+      "at": "9:3",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:9:3-9:3"
+      ]
+    },
+    {
+      "at": "10:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:10:5-10:5"
+      ]
+    },
+    {
+      "at": "10:16",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:10:16-10:16"
+      ]
+    },
+    {
+      "at": "11:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:11:5-11:5"
+      ]
+    },
+    {
+      "at": "11:18",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:11:18-11:18"
+      ]
+    },
+    {
+      "at": "11:45",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:11:45-11:45"
+      ]
+    },
+    {
+      "at": "12:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:12:5-12:5"
+      ]
+    },
+    {
+      "at": "12:16",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:12:16-12:16"
+      ]
+    },
+    {
+      "at": "13:5",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:13:5-13:5"
+      ]
+    },
+    {
+      "at": "13:15",
+      "definition": [
+        "assume-role/iam-role-attr-env-creds/terragrunt.hcl:13:15-13:15"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,110 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:2:1-2:1"
+      ]
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:2:13-2:13"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "version-invocation/dependency/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "version-invocation/dependency/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:6:1-6:1"
+      ]
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:6:13-6:13"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "version-invocation/dependency-with-custom-version/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:18",
+      "definition": [
+        "version-invocation/dependency-with-custom-version/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:10:1-10:1"
+      ]
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:11:3-11:3"
+      ]
+    },
+    {
+      "at": "11:17",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:11:17-11:17"
+      ]
+    },
+    {
+      "at": "11:28",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:11:28-11:28"
+      ]
+    },
+    {
+      "at": "11:39",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:11:39-11:39"
+      ]
+    },
+    {
+      "at": "11:47",
+      "definition": [
+        "version-invocation/app/terragrunt.hcl:11:47-11:47"
+      ]
+    }
+  ],
+  "formats": false
+}
