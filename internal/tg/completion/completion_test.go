@@ -291,6 +291,32 @@ EOF
 			},
 		},
 		{
+			name: "stack file - complete values",
+			store: store.Store{
+				Document: `val`,
+				FileType: store.FileTypeStack,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "values",
+					Kind:             protocol.CompletionItemKindClass,
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `values {
+	value "${1}" {
+		type = ${2:string}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
 			name: "values file - no completions",
 			store: store.Store{
 				Document: `loc`,
@@ -567,6 +593,123 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 			st := &store.Store{AST: indexed, Document: tt.document, FileType: tt.fileType}
 			completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, tt.position)
 			assert.Equal(t, expected, completions)
+		})
+	}
+}
+
+func TestGetCompletionsValues(t *testing.T) {
+	t.Parallel()
+
+	const declarations = "values {\n  value \"name\" {}\n  value \"tags\" {}\n}\n"
+
+	tc := []struct {
+		name     string
+		document string
+		labels   []string
+		fileType store.FileType
+		position protocol.Position
+		start    uint32
+		end      uint32
+	}{
+		{
+			name:     "unit",
+			document: declarations + "inputs = {\n  x = values.\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 5, Character: 13},
+			start:    6,
+			end:      13,
+			labels:   []string{"values.name", "values.tags"},
+		},
+		{
+			name:     "stack before the values block",
+			document: "locals {\n  x = values.n\n}\n" + declarations,
+			fileType: store.FileTypeStack,
+			position: protocol.Position{Line: 1, Character: 14},
+			start:    6,
+			end:      14,
+			labels:   []string{"values.name"},
+		},
+		{
+			name:     "shared file",
+			document: declarations + "inputs = {\n  x = values.t\n}\n",
+			fileType: store.FileTypeShared,
+			position: protocol.Position{Line: 5, Character: 14},
+			start:    6,
+			end:      14,
+			labels:   []string{"values.tags"},
+		},
+		{
+			name:     "value under the cursor",
+			document: declarations + "inputs = {\n  x = values.name\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 5, Character: 14},
+			start:    6,
+			end:      17,
+			labels:   []string{"values.name"},
+		},
+		{
+			name:     "no values block",
+			document: "inputs = {\n  x = values.\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 1, Character: 13},
+		},
+		{
+			name:     "unknown file",
+			document: declarations + "inputs = {\n  x = values.\n}\n",
+			fileType: store.FileTypeUnknown,
+			position: protocol.Position{Line: 5, Character: 13},
+		},
+		{
+			name:     "values file",
+			document: "x = values.\n",
+			fileType: store.FileTypeValues,
+			position: protocol.Position{Line: 0, Character: 11},
+		},
+		{
+			name:     "string literal",
+			document: declarations + "inputs = {\n  x = \"values.\"\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 5, Character: 14},
+		},
+		{
+			name:     "for variable",
+			document: declarations + "inputs = {\n  x = [for values in [{}] : values.]\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 5, Character: 35},
+		},
+		{
+			name:     "attribute of a local",
+			document: declarations + "inputs = {\n  x = local.values.\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 5, Character: 19},
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(tt.document))
+			require.NotNil(t, indexed, err)
+
+			st := &store.Store{AST: indexed, Document: tt.document, FileType: tt.fileType}
+			completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, tt.position)
+
+			var labels []string
+
+			for i := range completions {
+				labels = append(labels, completions[i].Label)
+
+				assert.Equal(t, &protocol.TextEdit{
+					Range: protocol.Range{
+						Start: protocol.Position{Line: tt.position.Line, Character: tt.start},
+						End:   protocol.Position{Line: tt.position.Line, Character: tt.end},
+					},
+					NewText: completions[i].Label,
+				}, completions[i].TextEdit)
+			}
+
+			assert.Equal(t, tt.labels, labels)
 		})
 	}
 }

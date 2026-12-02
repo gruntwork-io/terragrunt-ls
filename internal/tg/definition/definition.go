@@ -6,6 +6,7 @@ import (
 	"terragrunt-ls/internal/ast"
 	"terragrunt-ls/internal/logger"
 	"terragrunt-ls/internal/tg/store"
+	"terragrunt-ls/internal/tg/valuesblock"
 
 	"github.com/hashicorp/hcl/v2"
 	"github.com/hashicorp/hcl/v2/hclsyntax"
@@ -26,6 +27,12 @@ const (
 	// DefinitionContextDependency is the context for a dependency definition.
 	// This means that the user is trying to find the definition of a dependency.
 	DefinitionContextDependency = "dependency"
+
+	// DefinitionContextValue is the context for a value definition.
+	// This means that the user is trying to find the definition of a `values.X`
+	// reference, which resolves to a `value "X"` block in the values block of
+	// the current file.
+	DefinitionContextValue = "value"
 
 	// DefinitionContextNull is the context for a null definition.
 	// This means that the user is trying to go to the definition of nothing useful.
@@ -67,7 +74,7 @@ func GetDefinitionTargetWithContext(l logger.Logger, store *store.Store, positio
 }
 
 // traversalDefinitionTarget extracts a (name, context) pair from a
-// `local.<name>` traversal.
+// `local.<name>` or `values.<name>` traversal.
 func traversalDefinitionTarget(expr *hclsyntax.ScopeTraversalExpr) (string, string, bool) {
 	if len(expr.Traversal) < ast.MinReferenceTraversalLen {
 		return "", "", false
@@ -83,8 +90,11 @@ func traversalDefinitionTarget(expr *hclsyntax.ScopeTraversalExpr) (string, stri
 		return "", "", false
 	}
 
-	if rootStep.Name == "local" {
+	switch rootStep.Name {
+	case "local":
 		return attrStep.Name, DefinitionContextLocal, true
+	case valuesblock.Root:
+		return attrStep.Name, DefinitionContextValue, true
 	}
 
 	return "", "", false

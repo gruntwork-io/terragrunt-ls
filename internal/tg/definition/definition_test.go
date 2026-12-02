@@ -48,6 +48,15 @@ func TestGetDefinitionTargetWithContext(t *testing.T) {
 			expectedTarget:  "vpc",
 			expectedContext: "dependency",
 		},
+		{
+			name: "value definition",
+			document: `inputs = {
+	name = values.name
+}`,
+			position:        protocol.Position{Line: 1, Character: 15},
+			expectedTarget:  "name",
+			expectedContext: "value",
+		},
 	}
 
 	for _, tt := range tc {
