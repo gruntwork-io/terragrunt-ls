@@ -177,7 +177,9 @@ func valuesBlockDiagnostics(indexed *ast.IndexedAST, err error) []protocol.Diagn
 		return nil
 	}
 
-	return []protocol.Diagnostic{terragruntLSDiagnostic(err.Error(), ast.FromHCLRange(string(indexed.HCLFile.Bytes), block.DefRange))}
+	rng := ast.FromHCLRange(string(indexed.HCLFile.Bytes), block.DefRange)
+
+	return []protocol.Diagnostic{terragruntLSDiagnostic(err.Error(), rng)}
 }
 
 // undeclaredValueDiagnostics returns an Error diagnostic for each values.<name> in the configuration text at filename
