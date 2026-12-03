@@ -1,7 +1,6 @@
 package main
 
 import (
-	"bufio"
 	"context"
 	"errors"
 	"flag"
@@ -26,6 +25,10 @@ import (
 // same code under [flag.ExitOnError].
 const exitCodeUsage = 2
 
+// exitCodeReadFailure is the exit code when the server stops reading messages
+// before the client closes stdin.
+const exitCodeReadFailure = 1
+
 func main() {
 	cfg, err := config.Load(os.Args[1:])
 	if errors.Is(err, flag.ErrHelp) {
@@ -37,6 +40,18 @@ func main() {
 		os.Exit(exitCodeUsage)
 	}
 
+	if err := serve(cfg); err != nil {
+		os.Exit(exitCodeReadFailure)
+	}
+}
+
+// serve answers the LSP messages the client writes to stdin until the client
+// closes stdin.
+//
+// Returns the scanner's error when reading stops before that, such as
+// [bufio.ErrTooLong] for a message larger than [rpc.MaxMessageSize]. serve
+// logs the error before returning it.
+func serve(cfg *config.Config) error {
 	l := logger.NewLogger(cfg.LogFile, cfg.LogLevel)
 	defer func() {
 		if err := l.Close(); err != nil {
@@ -46,8 +61,7 @@ func main() {
 
 	l.Info("Initializing terragrunt-ls")
 
-	scanner := bufio.NewScanner(os.Stdin)
-	scanner.Split(rpc.Split)
+	scanner := rpc.NewScanner(os.Stdin, rpc.MaxMessageSize)
 
 	d, err := newDocs(l, cfg)
 	if err != nil {
@@ -79,6 +93,14 @@ func main() {
 
 		handleMessage(ctx, l, v, cfg.Policy, writer, state, method, contents)
 	}
+
+	if err := scanner.Err(); err != nil {
+		l.Error("Stopped reading messages from the client", "error", err)
+
+		return err
+	}
+
+	return nil
 }
 
 func handleMessage(

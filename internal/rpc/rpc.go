@@ -3,16 +3,24 @@
 package rpc
 
 import (
+	"bufio"
 	"bytes"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"strconv"
 
 	"go.lsp.dev/protocol"
 )
 
 const contentLengthPrefix = "Content-Length: "
+
+// MaxMessageSize is the largest LSP message, header and body together, that the server reads.
+//
+// A didOpen or didChange message has the whole text of a document, so this also limits the size of a file the server
+// can open.
+const MaxMessageSize = 64 << 20
 
 // EncodeMessage returns msg as a framed LSP message.
 //
@@ -53,6 +61,17 @@ func DecodeMessage(msg []byte) (string, []byte, error) {
 	}
 
 	return baseMessage.Method, content[:contentLength], nil
+}
+
+// NewScanner returns a scanner that reads one framed LSP message from r per token, with [Split].
+//
+// Scan stops with [bufio.ErrTooLong] at a message larger than maxSize bytes.
+func NewScanner(r io.Reader, maxSize int) *bufio.Scanner {
+	scanner := bufio.NewScanner(r)
+	scanner.Buffer(nil, maxSize)
+	scanner.Split(Split)
+
+	return scanner
 }
 
 // Split is a bufio.SplitFunc that splits on the Content-Length header.

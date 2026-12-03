@@ -1,7 +1,6 @@
 package rpc_test
 
 import (
-	"bufio"
 	"bytes"
 	"encoding/json"
 	"terragrunt-ls/internal/rpc"
@@ -43,7 +42,7 @@ func FuzzSplit(f *testing.F) {
 	})
 }
 
-// FuzzScanMessages tests the stdin read loop in main: Split on a scanner, then DecodeMessage on each token.
+// FuzzScanMessages tests the stdin read loop in main: NewScanner, then DecodeMessage on each token.
 func FuzzScanMessages(f *testing.F) {
 	f.Add([]byte("Content-Length: 15\r\n\r\n{\"method\":\"hi\"}Content-Length: 15\r\n\r\n{\"method\":\"yo\"}"))
 	f.Add([]byte("Content-Length: 2\r\n\r\n{}Content-Length: 1\r\n\r\n["))
@@ -55,8 +54,7 @@ func FuzzScanMessages(f *testing.F) {
 	f.Add([]byte("\r\n\r\n"))
 
 	f.Fuzz(func(t *testing.T, data []byte) {
-		scanner := bufio.NewScanner(bytes.NewReader(data))
-		scanner.Split(rpc.Split)
+		scanner := rpc.NewScanner(bytes.NewReader(data), rpc.MaxMessageSize)
 
 		for scanner.Scan() {
 			token := scanner.Bytes()

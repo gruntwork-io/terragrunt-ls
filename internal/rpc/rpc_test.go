@@ -1,7 +1,10 @@
 package rpc_test
 
 import (
+	"bufio"
+	"fmt"
 	"strconv"
+	"strings"
 	"terragrunt-ls/internal/rpc"
 	"testing"
 
@@ -31,6 +34,73 @@ func TestDecode(t *testing.T) {
 
 	assert.Len(t, content, 15)
 	assert.Equal(t, "hi", method)
+}
+
+// TestNewScanner tests that NewScanner reads messages larger than bufio's default token limit, and stops at a message
+// larger than the size it was given.
+func TestNewScanner(t *testing.T) {
+	t.Parallel()
+
+	frame := func(body string) string {
+		return fmt.Sprintf("Content-Length: %d\r\n\r\n%s", len(body), body)
+	}
+
+	// The header of a 100-byte body is 23 bytes long.
+	const maxSize = 123
+
+	// The header makes this message longer than bufio's default token limit.
+	big := frame(strings.Repeat("a", bufio.MaxScanTokenSize))
+
+	tc := []struct {
+		expectedErr    error
+		name           string
+		messages       []string
+		expectedTokens []string
+		maxSize        int
+	}{
+		{
+			name:           "message over bufio's default token limit",
+			maxSize:        rpc.MaxMessageSize,
+			messages:       []string{big, frame("{}")},
+			expectedTokens: []string{big, frame("{}")},
+		},
+		{
+			name:           "message of the maximum size",
+			maxSize:        maxSize,
+			messages:       []string{frame(strings.Repeat("a", 100))},
+			expectedTokens: []string{frame(strings.Repeat("a", 100))},
+		},
+		{
+			name:           "message one byte over the maximum size",
+			maxSize:        maxSize,
+			messages:       []string{frame("{}"), frame(strings.Repeat("a", 101)), frame("{}")},
+			expectedTokens: []string{frame("{}")},
+			expectedErr:    bufio.ErrTooLong,
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			scanner := rpc.NewScanner(strings.NewReader(strings.Join(tt.messages, "")), tt.maxSize)
+
+			var tokens []string
+			for scanner.Scan() {
+				tokens = append(tokens, scanner.Text())
+			}
+
+			assert.Equal(t, tt.expectedTokens, tokens)
+
+			if tt.expectedErr != nil {
+				require.ErrorIs(t, scanner.Err(), tt.expectedErr)
+
+				return
+			}
+
+			require.NoError(t, scanner.Err())
+		})
+	}
 }
 
 // TestSplit tests that Split returns one whole message at a time and rejects a malformed header.
