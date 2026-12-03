@@ -323,6 +323,121 @@ func TestState_Hover(t *testing.T) {
 	}
 }
 
+func TestState_HoverLocalTraversal(t *testing.T) {
+	t.Parallel()
+
+	const (
+		hyphenated = `locals {
+	a   = "short"
+	a-b = "dashed"
+	c   = local.a-b
+}`
+		subtraction = `locals {
+	n = 1
+	m = 10-local.n
+}`
+		attribute = `locals {
+	common = { region = "us-east-1" }
+	region = local.common.region
+}`
+		template = `locals {
+	common = { region = "us-east-1" }
+	region = "${local.common.region}"
+}`
+		dashed = "```hcl\na-b = \"dashed\"\n```"
+		common = "```hcl\ncommon = {\n  region = \"us-east-1\"\n}\n```"
+	)
+
+	tc := []struct {
+		name     string
+		document string
+		value    string
+		position protocol.Position
+	}{
+		{
+			name:     "hyphenated local",
+			document: hyphenated,
+			position: protocol.Position{Line: 3, Character: 13},
+			value:    dashed,
+		},
+		{
+			name:     "hyphenated local after the hyphen",
+			document: hyphenated,
+			position: protocol.Position{Line: 3, Character: 15},
+			value:    dashed,
+		},
+		{
+			name:     "end of a hyphenated local",
+			document: hyphenated,
+			position: protocol.Position{Line: 3, Character: 16},
+			value:    dashed,
+		},
+		{
+			name:     "local after a subtraction",
+			document: subtraction,
+			position: protocol.Position{Line: 2, Character: 14},
+			value:    "```hcl\nn = 1\n```",
+		},
+		{
+			name:     "root of a local with an attribute",
+			document: attribute,
+			position: protocol.Position{Line: 2, Character: 10},
+			value:    common,
+		},
+		{
+			name:     "local with an attribute",
+			document: attribute,
+			position: protocol.Position{Line: 2, Character: 18},
+			value:    common,
+		},
+		{
+			name:     "attribute of a local",
+			document: attribute,
+			position: protocol.Position{Line: 2, Character: 25},
+			value:    common,
+		},
+		{
+			name:     "local with an attribute in a template",
+			document: template,
+			position: protocol.Position{Line: 2, Character: 20},
+			value:    common,
+		},
+		{
+			name:     "attribute of a local in a template",
+			document: template,
+			position: protocol.Position{Line: 2, Character: 28},
+			value:    common,
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			state := tg.NewState(testutils.NewDocs(t))
+
+			l := testutils.NewTestLogger(t)
+			v := venv.MemVenv()
+
+			diags := state.OpenDocument(
+				t.Context(),
+				l,
+				v,
+				venv.Policy{},
+				"file:///foo/terragrunt.hcl",
+				tt.document,
+			)
+			assert.Empty(t, diags)
+
+			require.Len(t, state.Configs, 1)
+
+			hover := state.Hover(t.Context(), l, 1, "file:///foo/terragrunt.hcl", tt.position)
+			require.NotNil(t, hover.Result)
+			assert.Equal(t, tt.value, hover.Result.Contents.Value)
+		})
+	}
+}
+
 // TestState_Hover_Encoding pins that a hover with nothing to show is sent as a null result.
 func TestState_Hover_Encoding(t *testing.T) {
 	t.Parallel()
