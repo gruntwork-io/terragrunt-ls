@@ -33,8 +33,7 @@ const (
 )
 
 const (
-	// AllowFlagName is the flag that grants a capability: exec, http, sops, or
-	// env.
+	// AllowFlagName is the flag that grants a capability: exec, http, sops, env, or fs-rw.
 	AllowFlagName = "allow"
 	// AllowCmdFlagName is the flag that takes a pattern for a command that
 	// run_cmd() is allowed to run.
@@ -58,7 +57,7 @@ func Load(args []string) (*Config, error) {
 
 	fs := flag.NewFlagSet("terragrunt-ls", flag.ContinueOnError)
 	fs.Var(&allow, AllowFlagName,
-		"Capability to grant while parsing: exec, http, sops, or env. "+
+		"Capability to grant while parsing: exec, http, sops, env, or fs-rw. "+
 			"Repeat the flag or separate values with commas.")
 	fs.Var(&allowCmds, AllowCmdFlagName,
 		"Pattern, such as 'jq **', for a command that run_cmd() is allowed to run. "+

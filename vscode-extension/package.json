@@ -86,12 +86,13 @@
 							"exec",
 							"http",
 							"sops",
-							"env"
+							"env",
+							"fs-rw"
 						]
 					},
 					"uniqueItems": true,
 					"default": [],
-					"markdownDescription": "Capabilities that the language server is allowed to use while it parses a configuration. With none set, the server does not run commands, make network requests, decrypt SOPS files, or read environment variables. Each value is passed to the server as `--allow`. Workspace settings cannot set this."
+					"markdownDescription": "Capabilities that the language server is allowed to use while it parses a configuration. With none set, the server does not run commands, make network requests, decrypt SOPS files, read environment variables, or write to the disk. Each value is passed to the server as `--allow`. Workspace settings cannot set this."
 				},
 				"terragrunt-ls.allowCmds": {
 					"scope": "machine",

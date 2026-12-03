@@ -160,9 +160,9 @@ Zed also reads `lsp` settings from a project's `.zed/settings.json` once you tru
 
 ## Allowing capabilities
 
-`terragrunt-ls` parses your configuration as you edit it. By default, the parse does not run commands, make network requests, decrypt SOPS files, or read environment variables. When `terragrunt-ls` denies a command or a SOPS decryption, it reports an information diagnostic that names the flag you need.
+`terragrunt-ls` parses your configuration as you edit it. By default, the parse does not run commands, make network requests, decrypt SOPS files, read environment variables, or write to the disk. When `terragrunt-ls` denies a command or a SOPS decryption, it reports an information diagnostic that names the flag you need.
 
-The `--allow` flag grants a capability: `exec`, `http`, `sops`, or `env`. To grant several, repeat the flag or separate the values with commas:
+The `--allow` flag grants a capability: `exec`, `http`, `sops`, `env`, or `fs-rw`. To grant several, repeat the flag or separate the values with commas:
 
 ```bash
 terragrunt-ls --allow=exec,env --allow-cmd 'jq **'
@@ -180,7 +180,7 @@ Granting a capability does not confine the filesystem. A function such as `file(
 
 Without it, no process starts. `run_cmd()` returns empty output, and a command that Terragrunt runs on its own, such as `tofu` to read the outputs of a dependency, fails. A dependency that sets `mock_outputs` uses them.
 
-With it, Terragrunt can run its own commands. A command that your configuration names, such as the one `run_cmd()` calls, also needs an `--allow-cmd` pattern that matches it:
+With it, Terragrunt can run its own commands. `tofu` and `terraform` also need [`fs-rw`](#the-fs-rw-capability). A command that your configuration names, such as the one `run_cmd()` calls, also needs an `--allow-cmd` pattern that matches it:
 
 ```bash
 # Let run_cmd() run jq with any arguments
@@ -211,11 +211,20 @@ A process that `exec` lets start is not restricted. It can read files, use the n
 terragrunt-ls --allow=env
 ```
 
+### The `fs-rw` capability
+
+`fs-rw` lets Terragrunt write to the disk while it parses. Without it, Terragrunt writes to memory, and those writes do not reach the disk. A process cannot read them, so a `tofu` or `terraform` that Terragrunt runs on its own fails. A process that `exec` lets start can still write to the disk.
+
+```bash
+# Let Terragrunt run tofu and terraform
+terragrunt-ls --allow=exec,fs-rw
+```
+
 ## Experiments
 
-`terragrunt-ls` turns on every [Terragrunt experiment](https://docs.terragrunt.com/reference/experiments/active/) when it parses your configuration. The editor accepts experimental syntax, such as the [`path`](https://docs.terragrunt.com/reference/hcl/variables/path/) variable, without a flag.
+`terragrunt-ls` turns on every [Terragrunt experiment](https://docs.terragrunt.com/reference/experiments/active/) when it parses your configuration. The editor accepts experimental syntax, such as the [`path`](https://docs.terragrunt.com/reference/hcl/variables/path/) and [`commands`](https://docs.terragrunt.com/reference/hcl/variables/commands/) variables, without a flag.
 
-The Terragrunt CLI accepts that syntax only when you turn on the experiment, e.g. with `--experiment path-variable`. Hover and completion mark the `path` variable and its fields as experimental.
+The Terragrunt CLI accepts that syntax only when you turn on the experiment, e.g. with `--experiment path-variable` or `--experiment commands-variable`. Hover and completion mark the `path` and `commands` variables and their fields as experimental.
 
 ## Docs
 

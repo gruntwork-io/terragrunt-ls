@@ -119,11 +119,22 @@ const valuesSnippet = `values {
 	}
 }`
 
+// commandsFields are the fields of the commands variable, which has the same value in each file type.
+var commandsFields = []string{
+	"commands.accept_input",
+	"commands.accept_locking",
+	"commands.accept_parallelism",
+	"commands.accept_vars",
+}
+
 // variableFields are the variable fields that completion offers in each file type.
 var variableFields = map[store.FileType][]string{
-	store.FileTypeUnit:   {"path.download", "path.unit"},
-	store.FileTypeStack:  {"path.stack"},
-	store.FileTypeShared: {"path.download", "path.include", "path.read", "path.stack", "path.unit"},
+	store.FileTypeUnit:  slices.Concat(commandsFields, []string{"path.download", "path.unit"}),
+	store.FileTypeStack: slices.Concat(commandsFields, []string{"path.stack"}),
+	store.FileTypeShared: slices.Concat(
+		commandsFields,
+		[]string{"path.download", "path.include", "path.read", "path.stack", "path.unit"},
+	),
 }
 
 // localsExcludedFields are the variable fields that Terragrunt rejects in locals.

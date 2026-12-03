@@ -27,13 +27,14 @@ func TestLoadGrantsNothingByDefault(t *testing.T) {
 func TestLoadParsesAllowFlags(t *testing.T) {
 	t.Parallel()
 
-	cfg, err := config.Load([]string{"--allow=exec, env", "--allow", "sops", "--allow-cmd", "jq **"})
+	cfg, err := config.Load([]string{"--allow=exec, env", "--allow", "sops", "--allow=fs-rw", "--allow-cmd", "jq **"})
 	require.NoError(t, err)
 
 	assert.Equal(t, venv.Capabilities{
 		venv.CapabilityExec: {},
 		venv.CapabilityEnv:  {},
 		venv.CapabilitySops: {},
+		venv.CapabilityFSRW: {},
 	}, cfg.Policy.Granted)
 	require.Len(t, cfg.Policy.AllowCmds, 1)
 	assert.True(t, cfg.Policy.AllowCmds[0].Matches("jq", []string{"-r", ".name"}))

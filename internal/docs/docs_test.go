@@ -377,10 +377,38 @@ func TestDocsVariableBlurb(t *testing.T) {
 		name        string
 		description string
 		page        string
+		experiment  string
 	}{
-		{name: "path", description: "Holds the absolute paths of the unit and the stack.", page: "variables/path"},
-		{name: "path.unit", description: "The directory of the unit.", page: "variables/path/unit"},
-		{name: "path.stack", description: "The directory of the stack file.", page: "variables/path/stack"},
+		{
+			name:        "path",
+			description: "Holds the absolute paths of the unit and the stack.",
+			page:        "variables/path",
+			experiment:  "path-variable",
+		},
+		{
+			name:        "path.unit",
+			description: "The directory of the unit.",
+			page:        "variables/path/unit",
+			experiment:  "path-variable",
+		},
+		{
+			name:        "path.stack",
+			description: "The directory of the stack file.",
+			page:        "variables/path/stack",
+			experiment:  "path-variable",
+		},
+		{
+			name:        "commands",
+			description: "Holds the lists of OpenTofu/Terraform commands that accept a flag.",
+			page:        "variables/commands",
+			experiment:  "commands-variable",
+		},
+		{
+			name:        "commands.accept_vars",
+			description: "Accept `-var`.",
+			page:        "variables/commands/accept_vars",
+			experiment:  "commands-variable",
+		},
 	}
 
 	for _, tt := range tc {
@@ -390,7 +418,7 @@ func TestDocsVariableBlurb(t *testing.T) {
 			for _, cfg := range docs.Configs {
 				blurb, ok := d.Blurb(cfg, docs.KindVariable, tt.name)
 				require.True(t, ok, cfg)
-				assert.Equal(t, testutils.DocsExperimentBlurb(tt.description, tt.page, "path-variable"), blurb)
+				assert.Equal(t, testutils.DocsExperimentBlurb(tt.description, tt.page, tt.experiment), blurb)
 			}
 		})
 	}

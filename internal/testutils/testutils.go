@@ -185,12 +185,24 @@ const DocsPathVariable = "# path\n\n" +
 	"- [`path.stack`](/reference/hcl/variables/path/stack/): The directory of the stack file.\n" +
 	"- [`path.unit`](/reference/hcl/variables/path/unit/): The directory of the unit.\n"
 
-// DocsSnapshot returns a snapshot holding [DocsUnitsIndex], [DocsStacksIndex] and [DocsPathVariable].
+// DocsCommandsVariable is the page of the `commands` variable that [NewDocs] starts from.
+const DocsCommandsVariable = "# commands\n\n" +
+	"> Holds the lists of OpenTofu/Terraform commands that accept a flag.\n\n" +
+	"## Usage\n\n" +
+	"Each field of `commands` is a list of OpenTofu/Terraform commands.\n\n" +
+	"## Fields\n\n" +
+	"- [`commands.accept_input`](/reference/hcl/variables/commands/accept_input/): Accept `-input`.\n" +
+	"- [`commands.accept_locking`](/reference/hcl/variables/commands/accept_locking/): Accept `-lock-timeout`.\n" +
+	"- [`commands.accept_parallelism`](/reference/hcl/variables/commands/accept_parallelism/): Accept `-parallelism`.\n" +
+	"- [`commands.accept_vars`](/reference/hcl/variables/commands/accept_vars/): Accept `-var`.\n"
+
+// DocsSnapshot returns a snapshot holding [DocsUnitsIndex], [DocsStacksIndex] and the page of each variable.
 func DocsSnapshot() fstest.MapFS {
 	return fstest.MapFS{
-		"units.md":          {Data: []byte(DocsUnitsIndex)},
-		"stacks.md":         {Data: []byte(DocsStacksIndex)},
-		"variables/path.md": {Data: []byte(DocsPathVariable)},
+		"units.md":              {Data: []byte(DocsUnitsIndex)},
+		"stacks.md":             {Data: []byte(DocsStacksIndex)},
+		"variables/commands.md": {Data: []byte(DocsCommandsVariable)},
+		"variables/path.md":     {Data: []byte(DocsPathVariable)},
 	}
 }
 

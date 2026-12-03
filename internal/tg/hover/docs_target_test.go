@@ -99,6 +99,7 @@ func TestGetDocsTargetVariable(t *testing.T) {
 
 unit "vpc" {
   path = "vpc"
+  values = { vars = commands.accept_vars }
 }
 `
 
@@ -121,6 +122,13 @@ unit "vpc" {
 		{name: "for value", position: protocol.Position{Line: 4, Character: 39}},
 		{name: "variable alone", position: protocol.Position{Line: 5, Character: 14}, target: "path", found: true},
 		{name: "attribute named path", position: protocol.Position{Line: 9, Character: 3}},
+		{name: "commands variable", position: protocol.Position{Line: 10, Character: 22}, target: "commands", found: true},
+		{
+			name:     "commands field",
+			position: protocol.Position{Line: 10, Character: 33},
+			target:   "commands.accept_vars",
+			found:    true,
+		},
 	}
 
 	indexed, err := ast.ParseHCLFile("terragrunt.stack.hcl", []byte(document))
