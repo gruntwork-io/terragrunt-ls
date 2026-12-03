@@ -344,11 +344,24 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 	t.Parallel()
 
 	fields := map[string]string{
-		"path.download": "The directory in which OpenTofu/Terraform runs.",
-		"path.include":  "The included file.",
-		"path.read":     "The file that `read_terragrunt_config` reads.",
-		"path.stack":    "The directory of the stack file.",
-		"path.unit":     "The directory of the unit.",
+		"commands.accept_input":       "Accept `-input`.",
+		"commands.accept_locking":     "Accept `-lock-timeout`.",
+		"commands.accept_parallelism": "Accept `-parallelism`.",
+		"commands.accept_vars":        "Accept `-var`.",
+		"path.download":               "The directory in which OpenTofu/Terraform runs.",
+		"path.include":                "The included file.",
+		"path.read":                   "The file that `read_terragrunt_config` reads.",
+		"path.stack":                  "The directory of the stack file.",
+		"path.unit":                   "The directory of the unit.",
+	}
+
+	experiments := map[string]string{"commands": "commands-variable", "path": "path-variable"}
+
+	commandsFields := []string{
+		"commands.accept_input",
+		"commands.accept_locking",
+		"commands.accept_parallelism",
+		"commands.accept_vars",
 	}
 
 	tc := []struct {
@@ -555,6 +568,63 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 			fileType: store.FileTypeUnit,
 			position: protocol.Position{Line: 2, Character: 5},
 		},
+		{
+			name:     "commands in unit inputs",
+			document: "inputs = {\n  cmds = commands.\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 1, Character: 18},
+			start:    9,
+			end:      18,
+			labels:   commandsFields,
+		},
+		{
+			name:     "commands in unit locals",
+			document: "locals {\n  cmds = commands.\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 1, Character: 18},
+			start:    9,
+			end:      18,
+			labels:   commandsFields,
+		},
+		{
+			name:     "commands in a hook",
+			document: "terraform {\n  before_hook \"h\" {\n    commands = commands.accept_l\n  }\n}\n",
+			fileType: store.FileTypeUnit,
+			position: protocol.Position{Line: 2, Character: 32},
+			start:    15,
+			end:      32,
+			labels:   []string{"commands.accept_locking"},
+		},
+		{
+			name:     "commands in stack locals",
+			document: "locals {\n  cmds = commands.\n}\n",
+			fileType: store.FileTypeStack,
+			position: protocol.Position{Line: 1, Character: 18},
+			start:    9,
+			end:      18,
+			labels:   commandsFields,
+		},
+		{
+			name:     "commands in shared file locals",
+			document: "locals {\n  cmds = commands.\n}\n",
+			fileType: store.FileTypeShared,
+			position: protocol.Position{Line: 1, Character: 18},
+			start:    9,
+			end:      18,
+			labels:   commandsFields,
+		},
+		{
+			name:     "commands in an unknown file",
+			document: "inputs = {\n  cmds = commands.\n}\n",
+			fileType: store.FileTypeUnknown,
+			position: protocol.Position{Line: 1, Character: 18},
+		},
+		{
+			name:     "commands in a values file",
+			document: "cmds = commands.\n",
+			fileType: store.FileTypeValues,
+			position: protocol.Position{Line: 0, Character: 16},
+		},
 	}
 
 	for _, tt := range tc {
@@ -564,6 +634,8 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 			expected := []protocol.CompletionItem{}
 
 			for _, label := range tt.labels {
+				root, _, _ := strings.Cut(label, ".")
+
 				expected = append(expected, protocol.CompletionItem{
 					Label:  label,
 					Kind:   protocol.CompletionItemKindVariable,
@@ -573,7 +645,7 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 						Value: testutils.DocsExperimentBlurb(
 							fields[label],
 							"variables/"+strings.ReplaceAll(label, ".", "/"),
-							"path-variable",
+							experiments[root],
 						),
 					},
 					InsertTextFormat: protocol.InsertTextFormatPlainText,

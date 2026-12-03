@@ -112,6 +112,12 @@ func denialMessage(d venv.Denial) string {
 			d.Cmdline,
 			lsconfig.AllowFlagName, venv.CapabilityExec,
 		)
+	case venv.DeniedIaCWithoutFSRW:
+		return fmt.Sprintf(
+			"terragrunt-ls did not run %q. To run it, start terragrunt-ls with --%s=%s,%s.",
+			d.Cmdline,
+			lsconfig.AllowFlagName, venv.CapabilityExec, venv.CapabilityFSRW,
+		)
 	case venv.DeniedSops:
 		return fmt.Sprintf(
 			"terragrunt-ls did not decrypt %q. To decrypt it, start terragrunt-ls with --%s=%s.",

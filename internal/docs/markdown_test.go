@@ -280,7 +280,21 @@ func TestSnapshotFS(t *testing.T) {
 	d, err := docs.New(&docs.Options{Snapshot: snapshot, BaseURL: base})
 	require.NoError(t, err)
 
-	for _, name := range []string{"path", "path.download", "path.include", "path.read", "path.stack", "path.unit"} {
+	names := []string{
+		"commands",
+		"commands.accept_input",
+		"commands.accept_locking",
+		"commands.accept_parallelism",
+		"commands.accept_vars",
+		"path",
+		"path.download",
+		"path.include",
+		"path.read",
+		"path.stack",
+		"path.unit",
+	}
+
+	for _, name := range names {
 		_, ok := d.Lookup(docs.ConfigUnit, docs.KindVariable, name)
 		assert.True(t, ok, name)
 	}

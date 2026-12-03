@@ -29,6 +29,8 @@ func FuzzGetCompletions(f *testing.F) {
 	f.Add("0", uint32(0), uint32(86), uint8(3))
 	f.Add("path.", uint32(0), uint32(5), uint8(0))
 	f.Add("path.unit", uint32(0), uint32(5), uint8(1))
+	f.Add("commands.", uint32(0), uint32(9), uint8(1))
+	f.Add("commands.accept_vars", uint32(0), uint32(12), uint8(2))
 	f.Add("values {\n  value \"tags\" {}\n}\nx = values.t", uint32(3), uint32(12), uint8(1))
 	f.Add("x = values.\nvalues {\n  value \"tags\" {}\n}\n", uint32(0), uint32(11), uint8(2))
 
@@ -39,7 +41,8 @@ func FuzzGetCompletions(f *testing.F) {
 		items := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, position)
 
 		prefix, _ := text.GetCursorWordPrefix(document, position)
-		if strings.HasPrefix(prefix, "path.") || strings.HasPrefix(prefix, "values.") {
+		if strings.HasPrefix(prefix, "commands.") || strings.HasPrefix(prefix, "path.") ||
+			strings.HasPrefix(prefix, "values.") {
 			for i := range items {
 				label := items[i].Label
 				require.True(t, strings.HasPrefix(label, prefix), "label %q does not start with %q", label, prefix)

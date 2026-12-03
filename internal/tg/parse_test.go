@@ -878,6 +878,148 @@ func TestParseStackBufferPathVariableErrors(t *testing.T) {
 	)
 }
 
+func TestParseTerragruntBufferCommandsVariable(t *testing.T) {
+	t.Parallel()
+
+	const rootReadingCommands = `inputs = {
+  input_commands = commands.accept_input
+}
+`
+
+	tests := []struct {
+		check    func(t *testing.T, cfg *config.TerragruntConfig)
+		name     string
+		filename string
+		content  string
+	}{
+		{
+			name:     "locals",
+			filename: filepath.Join("app", "terragrunt.hcl"),
+			content: `locals {
+  vars_commands = commands.accept_vars
+}
+`,
+			check: func(t *testing.T, cfg *config.TerragruntConfig) {
+				t.Helper()
+
+				assert.ElementsMatch(t, config.TerraformCommandsNeedVars, cfg.Locals["vars_commands"])
+			},
+		},
+		{
+			name:     "extra arguments and hooks",
+			filename: filepath.Join("app", "terragrunt.hcl"),
+			content: `terraform {
+  extra_arguments "common" {
+    commands  = commands.accept_vars
+    arguments = ["-var-file=common.tfvars"]
+  }
+
+  before_hook "notify" {
+    commands = commands.accept_locking
+    execute  = ["echo", "locked"]
+  }
+}
+`,
+			check: func(t *testing.T, cfg *config.TerragruntConfig) {
+				t.Helper()
+
+				require.NotNil(t, cfg.Terraform)
+				require.Len(t, cfg.Terraform.ExtraArgs, 1)
+				require.Len(t, cfg.Terraform.BeforeHooks, 1)
+				assert.Equal(t, config.TerraformCommandsNeedVars, cfg.Terraform.ExtraArgs[0].Commands)
+				assert.Equal(t, config.TerraformCommandsNeedLocking, cfg.Terraform.BeforeHooks[0].Commands)
+			},
+		},
+		{
+			name:     "inputs of a unit and of an included file",
+			filename: filepath.Join("app", "terragrunt.hcl"),
+			content: unitIncludingRoot + `
+inputs = {
+  parallelism_commands = commands.accept_parallelism
+}
+`,
+			check: func(t *testing.T, cfg *config.TerragruntConfig) {
+				t.Helper()
+
+				assert.ElementsMatch(t, config.TerraformCommandsNeedParallelism, cfg.Inputs["parallelism_commands"])
+				assert.ElementsMatch(t, config.TerraformCommandsNeedInput, cfg.Inputs["input_commands"])
+			},
+		},
+		{
+			name:     "shared file",
+			filename: "root.hcl",
+			content:  rootReadingCommands,
+			check: func(t *testing.T, cfg *config.TerragruntConfig) {
+				t.Helper()
+
+				assert.ElementsMatch(t, config.TerraformCommandsNeedInput, cfg.Inputs["input_commands"])
+			},
+		},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			v := venv.MemVenv()
+			rootDir := testutils.WorkDir(t, v)
+
+			_, err := testutils.CreateFile(v, rootDir, "root.hcl", rootReadingCommands)
+			require.NoError(t, err)
+
+			cfg, diags := tg.ParseTerragruntBuffer(
+				t.Context(),
+				testutils.NewTestLogger(t),
+				v,
+				venv.Policy{},
+				filepath.Join(rootDir, tt.filename),
+				tt.content,
+			)
+
+			assert.Empty(t, diags)
+			require.NotNil(t, cfg)
+			tt.check(t, cfg)
+		})
+	}
+}
+
+func TestParseStackBufferCommandsVariable(t *testing.T) {
+	t.Parallel()
+
+	v := venv.MemVenv()
+
+	cfg, diags := tg.ParseStackBuffer(
+		t.Context(),
+		testutils.NewTestLogger(t),
+		v,
+		venv.Policy{},
+		filepath.Join(testutils.WorkDir(t, v), "terragrunt.stack.hcl"),
+		`locals {
+  vars_commands = commands.accept_vars
+}
+
+unit "vpc" {
+  source = "./units/vpc"
+  path   = "vpc"
+  values = {
+    locking_commands = commands.accept_locking
+  }
+}
+`,
+	)
+
+	assert.Empty(t, diags)
+	require.NotNil(t, cfg)
+	assert.ElementsMatch(t, config.TerraformCommandsNeedVars, cfg.Locals["vars_commands"])
+	require.Len(t, cfg.Units, 1)
+	require.NotNil(t, cfg.Units[0].Values)
+	assert.Equal(
+		t,
+		len(config.TerraformCommandsNeedLocking),
+		cfg.Units[0].Values.GetAttr("locking_commands").LengthInt(),
+	)
+}
+
 // TestParseTerragruntBuffer_BareIncludeDiagnosticRanges pins that diagnostics
 // in a unit with a bare include block point into the buffer as written.
 // Terragrunt decodes a copy of the buffer with a label added to the include

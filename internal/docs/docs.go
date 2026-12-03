@@ -62,7 +62,10 @@ type Variable struct {
 }
 
 // Variables lists every [Variable].
-var Variables = []Variable{{Name: "path", Experiment: "path-variable"}}
+var Variables = []Variable{
+	{Name: "commands", Experiment: "commands-variable"},
+	{Name: "path", Experiment: "path-variable"},
+}
 
 // LookupVariable returns the [Variable] with name.
 func LookupVariable(name string) (Variable, bool) {
