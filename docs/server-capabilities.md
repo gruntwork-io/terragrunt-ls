@@ -48,7 +48,7 @@ The server provides completion suggestions.
 
 When a Language Server client requests completions for a token, the server will provide a list of suggestions.
 
-At the moment, the only completions that are supported are the names of attributes and blocks, and the fields of the `path` and `commands` variables. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs.
+At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs.
 
 After `path.`, the server suggests the fields of the `path` variable that the file can read:
 

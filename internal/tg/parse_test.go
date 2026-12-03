@@ -1013,11 +1013,15 @@ unit "vpc" {
 	assert.ElementsMatch(t, config.TerraformCommandsNeedVars, cfg.Locals["vars_commands"])
 	require.Len(t, cfg.Units, 1)
 	require.NotNil(t, cfg.Units[0].Values)
-	assert.Equal(
-		t,
-		len(config.TerraformCommandsNeedLocking),
-		cfg.Units[0].Values.GetAttr("locking_commands").LengthInt(),
-	)
+
+	lockingValues := cfg.Units[0].Values.GetAttr("locking_commands").AsValueSlice()
+
+	lockingCommands := make([]string, 0, len(lockingValues))
+	for _, cmd := range lockingValues {
+		lockingCommands = append(lockingCommands, cmd.AsString())
+	}
+
+	assert.Equal(t, config.TerraformCommandsNeedLocking, lockingCommands)
 }
 
 // TestParseTerragruntBuffer_BareIncludeDiagnosticRanges pins that diagnostics
