@@ -47,6 +47,10 @@ interface FileRecord {
 // functions take up to 24 seconds.
 const publishTimeoutMs = 60_000;
 
+// A restarted server parses every open document again, among them each AWS fixture
+// that the sweep has opened.
+const restartTimeoutMs = 5 * publishTimeoutMs;
+
 const renameTo = 'renamed';
 
 // The client rejects prepareRename with this message where nothing can be renamed. Any other
@@ -80,6 +84,7 @@ export async function run(): Promise<void> {
 
 	try {
 		for (const file of plan.files) {
+			const stops = serverStops;
 			const record = await runFile(
 				client,
 				path.join(plan.root, file.path),
@@ -89,10 +94,8 @@ export async function run(): Promise<void> {
 			);
 			fs.writeSync(out, JSON.stringify(record) + '\n');
 
-			// The client starts the server again after it exits. Waiting keeps the restart
-			// out of the next file's results.
-			if (client.state !== State.Running) {
-				await waitFor(() => client.state === State.Running, publishTimeoutMs);
+			if (serverStops !== stops) {
+				await waitForRestart(client, plan.root);
 			}
 		}
 	} finally {
@@ -162,6 +165,32 @@ async function runFile(
 
 	await vscode.commands.executeCommand('workbench.action.closeActiveEditor');
 	return record;
+}
+
+// Waits for the server that the client started after the last one exited to parse the
+// documents that the client sends it again, so that those parses do not count against the
+// next file. The server handles messages in order, so it answers a hover on a file that is
+// not open only once it has parsed them.
+async function waitForRestart(client: LanguageClient, root: string): Promise<void> {
+	if (!(await waitFor(() => client.state === State.Running, publishTimeoutMs))) {
+		throw new Error('terragrunt-ls did not start again after it exited');
+	}
+
+	const cancel = new vscode.CancellationTokenSource();
+	const timer = setTimeout(() => cancel.cancel(), restartTimeoutMs);
+	try {
+		await client.sendRequest(
+			'textDocument/hover',
+			{
+				textDocument: { uri: vscode.Uri.file(path.join(root, 'not-open.hcl')).toString() },
+				position: { line: 0, character: 0 },
+			},
+			cancel.token,
+		);
+	} finally {
+		clearTimeout(timer);
+		cancel.dispose();
+	}
 }
 
 async function runProbe(
