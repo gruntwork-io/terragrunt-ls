@@ -1,0 +1,33 @@
+{
+  "probes": [
+    {
+      "at": "4:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "rename": {
+        "range": "5:27-5:33",
+        "edits": [
+          "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33 renamed"
+        ]
+      },
+      "at": "5:21",
+      "references": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:27-5:33",
+        "edits": [
+          "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33 renamed"
+        ]
+      },
+      "at": "5:27",
+      "references": [
+        "stacks/stack-deps-stack-autoinclude-local-path/live/terragrunt.autoinclude.stack.hcl:5:27-5:33"
+      ]
+    }
+  ],
+  "formats": false
+}

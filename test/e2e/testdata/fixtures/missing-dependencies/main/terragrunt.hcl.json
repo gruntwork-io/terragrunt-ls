@@ -1,0 +1,15 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependencies"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,27 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "docs/02-overview/step-05-exposed-includes/us-west-2/region.hcl:2:3-2:9 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "docs/02-overview/step-05-exposed-includes/us-west-2/region.hcl:2:3-2:9"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,44 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo parent_hcl_file\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "include-parent/parent.hcl:2:3-2:13 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "include-parent/parent.hcl:2:3-2:13"
+      ]
+    },
+    {
+      "at": "2:16",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    }
+  ],
+  "formats": false
+}

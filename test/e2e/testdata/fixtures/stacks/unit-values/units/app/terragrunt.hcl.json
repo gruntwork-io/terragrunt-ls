@@ -1,0 +1,73 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:7",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:20",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "9:10",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:20",
+        "edits": [
+          "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7 renamed",
+          "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20 renamed"
+        ]
+      },
+      "at": "9:16",
+      "definition": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "stacks/unit-values/units/app/terragrunt.hcl:3:3-3:7",
+        "stacks/unit-values/units/app/terragrunt.hcl:9:16-9:20"
+      ]
+    }
+  ],
+  "formats": true
+}

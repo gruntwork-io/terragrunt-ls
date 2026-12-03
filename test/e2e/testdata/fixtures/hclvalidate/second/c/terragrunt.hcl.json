@@ -1,0 +1,86 @@
+{
+  "diagnostics": [
+    "10:9-10:31 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path. This expression references \"dependency\".",
+    "12:9-12:21 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path. This expression references \"dependency\".",
+    "16:16-16:16 error [HCL] Missing required argument: The argument \"config_path\" is required, but no definition was found."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "hclvalidate/first/b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:11",
+      "definition": [
+        "hclvalidate/first/b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:3-10:6",
+        "edits": [
+          "hclvalidate/second/c/terragrunt.hcl:10:3-10:6 renamed"
+        ]
+      },
+      "at": "10:3",
+      "references": [
+        "hclvalidate/second/c/terragrunt.hcl:10:3-10:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:3-12:6",
+        "edits": [
+          "hclvalidate/second/c/terragrunt.hcl:12:3-12:6 renamed"
+        ]
+      },
+      "at": "12:3",
+      "references": [
+        "hclvalidate/second/c/terragrunt.hcl:12:3-12:6"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "dependency"
+      ]
+    }
+  ],
+  "formats": false
+}

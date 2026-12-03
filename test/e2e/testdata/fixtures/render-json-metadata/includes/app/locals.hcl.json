@@ -1,0 +1,87 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:5",
+        "edits": [
+          "render-json-metadata/includes/app/locals.hcl:2:3-2:5 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "render-json-metadata/includes/app/locals.hcl:2:3-2:5"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:10",
+        "edits": [
+          "render-json-metadata/includes/app/locals.hcl:3:3-3:10 renamed",
+          "render-json-metadata/includes/app/locals.hcl:7:19-7:26 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "render-json-metadata/includes/app/locals.hcl:3:3-3:10",
+        "render-json-metadata/includes/app/locals.hcl:7:19-7:26"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:19-7:26",
+        "edits": [
+          "render-json-metadata/includes/app/locals.hcl:3:3-3:10 renamed",
+          "render-json-metadata/includes/app/locals.hcl:7:19-7:26 renamed"
+        ]
+      },
+      "at": "7:13",
+      "hover": "```hcl\ncontent = \"test\"\n```",
+      "definition": [
+        "render-json-metadata/includes/app/locals.hcl:3:3-3:10"
+      ],
+      "references": [
+        "render-json-metadata/includes/app/locals.hcl:3:3-3:10",
+        "render-json-metadata/includes/app/locals.hcl:7:19-7:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:19-7:26",
+        "edits": [
+          "render-json-metadata/includes/app/locals.hcl:3:3-3:10 renamed",
+          "render-json-metadata/includes/app/locals.hcl:7:19-7:26 renamed"
+        ]
+      },
+      "at": "7:19",
+      "hover": "```hcl\ncontent = \"test\"\n```",
+      "definition": [
+        "render-json-metadata/includes/app/locals.hcl:3:3-3:10"
+      ],
+      "references": [
+        "render-json-metadata/includes/app/locals.hcl:3:3-3:10",
+        "render-json-metadata/includes/app/locals.hcl:7:19-7:26"
+      ]
+    }
+  ],
+  "formats": true
+}

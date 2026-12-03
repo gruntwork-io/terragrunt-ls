@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:23",
+      "hover": "Returns the value of the `--source` flag, or an empty string when it is not set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_source_cli_flag/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    }
+  ],
+  "formats": false
+}

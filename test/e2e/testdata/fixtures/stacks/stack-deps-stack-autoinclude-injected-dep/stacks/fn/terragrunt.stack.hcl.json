@@ -1,0 +1,57 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "13:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "21:10",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "26:8",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

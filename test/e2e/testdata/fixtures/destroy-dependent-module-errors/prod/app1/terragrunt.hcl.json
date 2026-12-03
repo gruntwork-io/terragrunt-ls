@@ -1,0 +1,22 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"run_not_existing_script.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'run_not_existing_script.sh **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    }
+  ],
+  "formats": false
+}

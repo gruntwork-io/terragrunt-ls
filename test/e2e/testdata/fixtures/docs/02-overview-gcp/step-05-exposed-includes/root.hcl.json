@@ -1,0 +1,159 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55"
+      ]
+    },
+    {
+      "at": "2:16",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:9",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28"
+      ]
+    },
+    {
+      "at": "3:16",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "rename": {
+        "range": "3:45-3:55",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55 renamed"
+        ]
+      },
+      "at": "3:39",
+      "definition": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13"
+      ],
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:45-3:55",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55 renamed"
+        ]
+      },
+      "at": "3:45",
+      "definition": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13"
+      ],
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:2:3-2:13",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:45-3:55"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "19:14",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
+    },
+    {
+      "at": "23:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "23:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "rename": {
+        "range": "29:22-29:28",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28 renamed"
+        ]
+      },
+      "at": "29:16",
+      "definition": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9"
+      ],
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28"
+      ]
+    },
+    {
+      "rename": {
+        "range": "29:22-29:28",
+        "edits": [
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9 renamed",
+          "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28 renamed"
+        ]
+      },
+      "at": "29:22",
+      "definition": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9"
+      ],
+      "references": [
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:3:3-3:9",
+        "docs/02-overview-gcp/step-05-exposed-includes/root.hcl:29:22-29:28"
+      ]
+    },
+    {
+      "at": "34:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "34:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": true
+}

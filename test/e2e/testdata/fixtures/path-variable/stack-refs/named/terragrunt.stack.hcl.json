@@ -1,0 +1,76 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "2:20",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "completion": [
+        "path.stack"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "path-variable/stack-refs/stacks/net/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "path-variable/stack-refs/stacks/net/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "path-variable/stack-refs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "path-variable/stack-refs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

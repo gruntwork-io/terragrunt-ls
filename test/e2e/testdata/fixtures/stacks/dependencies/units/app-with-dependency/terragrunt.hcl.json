@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

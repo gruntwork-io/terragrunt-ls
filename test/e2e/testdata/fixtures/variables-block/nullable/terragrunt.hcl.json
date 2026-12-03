@@ -1,0 +1,45 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

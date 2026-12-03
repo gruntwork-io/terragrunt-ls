@@ -240,8 +240,7 @@ func pathDownloadDiagnostics(l logger.Logger, err error, filename, text string) 
 func filterHCLDiags(l logger.Logger, diags hcl.Diagnostics, filename, text string) hcl.Diagnostics {
 	filtered := hcl.Diagnostics{}
 	seen := map[diagKey]struct{}{}
-
-	var sharedPathSubjects []hcl.Range
+	locals := declaredLocals(l, filename, text)
 
 	for _, diag := range diags {
 		if diag.Subject == nil {
@@ -293,7 +292,17 @@ func filterHCLDiags(l logger.Logger, diags hcl.Diagnostics, filename, text strin
 			continue
 		}
 
-		if isUnresolvableAttributeDiag(diag, text) {
+		if isUnknownValueDiag(diag) {
+			l.Debug(
+				"Filtering unknown value diag",
+				"diag", diag,
+				"filename", filename,
+			)
+
+			continue
+		}
+
+		if isUnresolvableAttributeDiag(diag, text, locals) {
 			l.Debug(
 				"Filtering unresolvable attribute diag",
 				"diag", diag,
@@ -310,23 +319,23 @@ func filterHCLDiags(l logger.Logger, diags hcl.Diagnostics, filename, text strin
 				"filename", filename,
 			)
 
-			sharedPathSubjects = append(sharedPathSubjects, *diag.Subject)
-
 			continue
 		}
 
 		filtered = append(filtered, diag)
 	}
 
-	if len(sharedPathSubjects) == 0 {
-		return filtered
+	return filtered
+}
+
+// declaredLocals returns the locals that text, the file at filename, declares.
+func declaredLocals(l logger.Logger, filename, text string) ast.Scope {
+	indexed, err := ast.ParseHCLFile(filename, []byte(text))
+	if err != nil {
+		l.Debug("Error indexing the buffer for its locals", "error", err)
 	}
 
-	subjects := withLocalReferences(l, sharedPathSubjects, filename, text)
-
-	return slices.DeleteFunc(filtered, func(diag *hcl.Diagnostic) bool {
-		return followsSharedPathDiag(diag, subjects)
-	})
+	return indexed.Locals
 }
 
 // diagKey holds the fields that make two diagnostics the same.
@@ -417,55 +426,7 @@ func readsSharedPathField(traversal hcl.Traversal) bool {
 const (
 	// invalidIndexSummary is the summary for an index that an object does not have.
 	invalidIndexSummary = "Invalid index"
-
-	// unsuitableValueSummary is the summary for a value that an attribute cannot hold.
-	unsuitableValueSummary = "Unsuitable value type"
-
-	// unknownValueDetail is the detail for an attribute whose expression gave no value.
-	unknownValueDetail = "Unsuitable value: value must be known"
 )
-
-// withLocalReferences returns subjects with each reference in text to a local whose value holds one of them.
-func withLocalReferences(l logger.Logger, subjects []hcl.Range, filename, text string) []hcl.Range {
-	indexed, err := ast.ParseHCLFile(filename, []byte(text))
-	if err != nil {
-		l.Debug("Error indexing the buffer for the shared path field diags", "error", err)
-	}
-
-	body := indexed.HCLFile.Body.(*hclsyntax.Body)
-	found := map[string]struct{}{}
-
-	for range len(indexed.Locals) {
-		before := len(found)
-
-		for name, local := range indexed.Locals {
-			if _, ok := found[name]; ok || !slices.ContainsFunc(subjects, local.Range().Overlaps) {
-				continue
-			}
-
-			found[name] = struct{}{}
-
-			ast.WalkReferences(body, config.MetadataLocal, name, func(expr *hclsyntax.ScopeTraversalExpr, _ hcl.Range) {
-				subjects = append(subjects, expr.Range())
-			})
-		}
-
-		if len(found) == before {
-			break
-		}
-	}
-
-	return subjects
-}
-
-// followsSharedPathDiag reports whether diag is the unknown value error of an expression that holds one of subjects.
-func followsSharedPathDiag(diag *hcl.Diagnostic, subjects []hcl.Range) bool {
-	if diag.Summary != unsuitableValueSummary || diag.Detail != unknownValueDetail || diag.Context == nil {
-		return false
-	}
-
-	return slices.ContainsFunc(subjects, diag.Context.Overlaps)
-}
 
 const (
 	// ErrorInFunctionCallSummary is the summary for an error in a function call diagnostic.
@@ -484,6 +445,23 @@ func isParentFileNotFoundDiag(diag *hcl.Diagnostic) bool {
 }
 
 const (
+	// unsuitableValueSummary is the summary for a value that an attribute cannot hold.
+	unsuitableValueSummary = "Unsuitable value type"
+
+	// unknownValueDetail is the detail for an attribute whose expression gave no value.
+	unknownValueDetail = "Unsuitable value: value must be known"
+)
+
+// isUnknownValueDiag reports whether diag reports a value that is not known where Terragrunt needs one.
+//
+// A value is unknown because the parse leaves it unknown, such as a dependency's outputs or a value that a stack
+// supplies, or because of another error, which has a diagnostic of its own where it happens. Either way there is
+// nothing to fix where this diagnostic points.
+func isUnknownValueDiag(diag *hcl.Diagnostic) bool {
+	return diag.Summary == unsuitableValueSummary && diag.Detail == unknownValueDetail
+}
+
+const (
 	// UnknownVariableSummary is the summary for an unknown variable diagnostic.
 	UnknownVariableSummary = "Unknown variable"
 
@@ -491,16 +469,12 @@ const (
 	ValuesUnknownVariableDetail = `There is no variable named "values".`
 )
 
-// unresolvableKeywords lists object names whose attributes may not be
-// available during LS parsing because they depend on runtime state:
-//   - "values": populated from terragrunt.values.hcl at runtime.
-//   - "local": locals that reference unresolvable values cascade failures.
-var unresolvableKeywords = []string{"values", "local"}
-
-// isUnresolvableAttributeDiag checks whether the diagnostic is an "Unsupported
-// attribute" or "Unknown variable" error caused by referencing an object that
-// cannot be fully resolved during LS parsing.
-func isUnresolvableAttributeDiag(diag *hcl.Diagnostic, text string) bool {
+// isUnresolvableAttributeDiag reports whether diag is an "Unknown variable" or "Unsupported attribute" error for an
+// object that the parse cannot fill in: values, which terragrunt.values.hcl sets at run time, or a local that locals
+// declares, which is missing because its own value has an error.
+//
+// A local that locals does not declare is a mistake, and its error stays.
+func isUnresolvableAttributeDiag(diag *hcl.Diagnostic, text string, locals ast.Scope) bool {
 	if diag.Summary == UnknownVariableSummary && diag.Detail == ValuesUnknownVariableDetail {
 		return true
 	}
@@ -509,11 +483,16 @@ func isUnresolvableAttributeDiag(diag *hcl.Diagnostic, text string) bool {
 		return false
 	}
 
+	// The subject is the attribute step, such as .name in local.name.
 	before := text[:diag.Subject.Start.Byte]
+	if strings.HasSuffix(before, config.MetadataValues) {
+		return true
+	}
 
-	return slices.ContainsFunc(unresolvableKeywords, func(keyword string) bool {
-		return strings.HasSuffix(before, keyword)
-	})
+	name := strings.TrimPrefix(text[diag.Subject.Start.Byte:diag.Subject.End.Byte], ".")
+	_, declared := locals[name]
+
+	return strings.HasSuffix(before, config.MetadataLocal) && declared
 }
 
 // hclDiagsToLSPDiags converts hclDiags, whose subjects are in text, to LSP diagnostics.

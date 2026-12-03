@@ -1,0 +1,93 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "3:2",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "8:2",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:12",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "13:2",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:12",
+      "definition": [
+        "stacks/outputs/units/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "18:2",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:12",
+      "definition": [
+        "stacks/outputs/units/app2/terragrunt.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": true
+}

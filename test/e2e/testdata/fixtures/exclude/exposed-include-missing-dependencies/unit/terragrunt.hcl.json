@@ -1,0 +1,71 @@
+{
+  "diagnostics": [
+    "8:13-8:20 error [HCL] Variables not allowed: Variables may not be used here."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:44",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:20",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:21",
+      "definition": [
+        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "exclude"
+      ]
+    }
+  ],
+  "formats": false
+}

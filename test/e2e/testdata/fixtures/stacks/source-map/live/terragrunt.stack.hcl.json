@@ -1,0 +1,37 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "5:3",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "13:3",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": true
+}

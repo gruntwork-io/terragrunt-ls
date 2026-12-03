@@ -1,0 +1,7 @@
+{
+  "diagnostics": [
+    "2:1-2:2 error [HCL] Argument or block definition required: An argument or block definition is required here.",
+    "2:1-2:2 error [HCL] Invalid character: This character is not used within the language."
+  ],
+  "formats": true
+}

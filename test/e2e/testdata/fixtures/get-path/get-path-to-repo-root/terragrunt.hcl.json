@@ -1,0 +1,23 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:18",
+      "hover": "Returns the relative path from the unit's directory to the root of the Git repository, e.g. `../..`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_path_to_repo_root/)"
+    },
+    {
+      "at": "3:24",
+      "hover": "Returns the relative path from the unit's directory to the root of the Git repository, e.g. `../..`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_path_to_repo_root/)"
+    }
+  ],
+  "formats": true
+}

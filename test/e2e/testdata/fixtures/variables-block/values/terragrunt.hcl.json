@@ -1,0 +1,22 @@
+{
+  "diagnostics": [
+    "2:10-2:18 error [HCL] Error in function call: Call to function \"get_env\" failed: EnvVarNotFoundError: Required environment variable TG_TEST_VARIABLES_KIND - not found."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

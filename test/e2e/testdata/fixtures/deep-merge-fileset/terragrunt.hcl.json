@@ -1,0 +1,137 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:20",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:2:3-2:20 renamed",
+          "deep-merge-fileset/terragrunt.hcl:4:23-4:40 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:2:3-2:20",
+        "deep-merge-fileset/terragrunt.hcl:4:23-4:40"
+      ]
+    },
+    {
+      "at": "2:36",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:16",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:3:3-3:16 renamed",
+          "deep-merge-fileset/terragrunt.hcl:9:16-9:29 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:3:3-3:16",
+        "deep-merge-fileset/terragrunt.hcl:9:16-9:29"
+      ]
+    },
+    {
+      "at": "3:19",
+      "hover": "Merges maps and objects, including nested ones, into one object.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/deep_merge/)"
+    },
+    {
+      "rename": {
+        "range": "4:23-4:40",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:2:3-2:20 renamed",
+          "deep-merge-fileset/terragrunt.hcl:4:23-4:40 renamed"
+        ]
+      },
+      "at": "4:17",
+      "hover": "```hcl\nconfig_json_files = [\"01-base.json\", \"02-middle.json\", \"03-override.json\"]\n```",
+      "definition": [
+        "deep-merge-fileset/terragrunt.hcl:2:3-2:20"
+      ],
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:2:3-2:20",
+        "deep-merge-fileset/terragrunt.hcl:4:23-4:40"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:23-4:40",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:2:3-2:20 renamed",
+          "deep-merge-fileset/terragrunt.hcl:4:23-4:40 renamed"
+        ]
+      },
+      "at": "4:23",
+      "hover": "```hcl\nconfig_json_files = [\"01-base.json\", \"02-middle.json\", \"03-override.json\"]\n```",
+      "definition": [
+        "deep-merge-fileset/terragrunt.hcl:2:3-2:20"
+      ],
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:2:3-2:20",
+        "deep-merge-fileset/terragrunt.hcl:4:23-4:40"
+      ]
+    },
+    {
+      "at": "5:24",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:29",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:3:3-3:16 renamed",
+          "deep-merge-fileset/terragrunt.hcl:9:16-9:29 renamed"
+        ]
+      },
+      "at": "9:10",
+      "hover": "```hcl\nmerged_config = {\n  app = {\n    name = \"svc-prod\"\n    settings = {\n      retries = 2\n      tags = {\n        owner = \"platform\"\n        team  = \"core\"\n      }\n      timeout = 30\n    }\n  }\n  env = \"prod\"\n  extra = {\n    enabled = true\n  }\n  ports = [80, 443]\n}\n```",
+      "definition": [
+        "deep-merge-fileset/terragrunt.hcl:3:3-3:16"
+      ],
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:3:3-3:16",
+        "deep-merge-fileset/terragrunt.hcl:9:16-9:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:16-9:29",
+        "edits": [
+          "deep-merge-fileset/terragrunt.hcl:3:3-3:16 renamed",
+          "deep-merge-fileset/terragrunt.hcl:9:16-9:29 renamed"
+        ]
+      },
+      "at": "9:16",
+      "hover": "```hcl\nmerged_config = {\n  app = {\n    name = \"svc-prod\"\n    settings = {\n      retries = 2\n      tags = {\n        owner = \"platform\"\n        team  = \"core\"\n      }\n      timeout = 30\n    }\n  }\n  env = \"prod\"\n  extra = {\n    enabled = true\n  }\n  ports = [80, 443]\n}\n```",
+      "definition": [
+        "deep-merge-fileset/terragrunt.hcl:3:3-3:16"
+      ],
+      "references": [
+        "deep-merge-fileset/terragrunt.hcl:3:3-3:16",
+        "deep-merge-fileset/terragrunt.hcl:9:16-9:29"
+      ]
+    }
+  ],
+  "formats": false
+}

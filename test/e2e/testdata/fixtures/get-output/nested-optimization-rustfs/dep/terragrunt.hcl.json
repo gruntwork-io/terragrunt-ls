@@ -1,0 +1,57 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "6:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "get-output/nested-optimization-rustfs/deepdep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:18",
+      "definition": [
+        "get-output/nested-optimization-rustfs/deepdep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

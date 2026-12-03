@@ -1,0 +1,442 @@
+{
+  "diagnostics": [
+    "4:15-4:38 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/get-path/path_relative_from_include/lives/tier.hcl\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:11",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
+        "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
+        "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
+      ]
+    },
+    {
+      "at": "2:14",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:40",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:11",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
+        "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
+        "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
+      ]
+    },
+    {
+      "at": "3:14",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "3:40",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "4:3-4:12",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
+        "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
+        "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "rename": {
+        "range": "6:3-6:20",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:6:3-6:20 renamed"
+        ]
+      },
+      "at": "6:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:6:3-6:20"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:29-6:37",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17 renamed"
+        ]
+      },
+      "at": "6:23",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
+        "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
+        "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:29-6:37",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17 renamed"
+        ]
+      },
+      "at": "6:29",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
+        "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
+        "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:3-7:14",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36 renamed"
+        ]
+      },
+      "at": "7:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14",
+        "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:29-7:37",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17 renamed"
+        ]
+      },
+      "at": "7:23",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
+        "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
+        "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:29-7:37",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17 renamed"
+        ]
+      },
+      "at": "7:29",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
+        "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
+        "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:3-8:7",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50 renamed"
+        ]
+      },
+      "at": "8:3",
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7",
+        "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:29-8:38",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18 renamed"
+        ]
+      },
+      "at": "8:23",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
+        "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
+        "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:29-8:38",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18 renamed"
+        ]
+      },
+      "at": "8:29",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
+        "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
+        "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:25-17:36",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36 renamed"
+        ]
+      },
+      "at": "17:19",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14",
+        "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:25-17:36",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36 renamed"
+        ]
+      },
+      "at": "17:25",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14",
+        "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:46-17:50",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50 renamed"
+        ]
+      },
+      "at": "17:40",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7",
+        "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:46-17:50",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50 renamed"
+        ]
+      },
+      "at": "17:46",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7",
+        "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50"
+      ]
+    },
+    {
+      "at": "23:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "23:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "24:9-24:17",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17 renamed"
+        ]
+      },
+      "at": "24:3",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
+        "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
+        "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "24:9-24:17",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17 renamed"
+        ]
+      },
+      "at": "24:9",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
+        "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
+        "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "25:9-25:17",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17 renamed"
+        ]
+      },
+      "at": "25:3",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
+        "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
+        "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "25:9-25:17",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17 renamed"
+        ]
+      },
+      "at": "25:9",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
+        "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
+        "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
+      ]
+    },
+    {
+      "rename": {
+        "range": "26:9-26:18",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18 renamed"
+        ]
+      },
+      "at": "26:3",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
+        "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
+        "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
+      ]
+    },
+    {
+      "rename": {
+        "range": "26:9-26:18",
+        "edits": [
+          "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38 renamed",
+          "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18 renamed"
+        ]
+      },
+      "at": "26:9",
+      "definition": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12"
+      ],
+      "references": [
+        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
+        "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
+        "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
+      ]
+    }
+  ],
+  "formats": true
+}

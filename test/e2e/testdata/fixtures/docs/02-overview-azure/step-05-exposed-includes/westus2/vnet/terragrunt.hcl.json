@@ -1,0 +1,196 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:36",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:12",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:3-8:9",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "8:3",
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:18",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:103-19:109",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "19:97",
+      "hover": "```hcl\nregion = \"westus2\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:103-19:109",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "19:103",
+      "hover": "```hcl\nregion = \"westus2\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "27:21-27:27",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "27:15",
+      "hover": "```hcl\nregion = \"westus2\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "27:21-27:27",
+        "edits": [
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109 renamed",
+          "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27 renamed"
+        ]
+      },
+      "at": "27:21",
+      "hover": "```hcl\nregion = \"westus2\"\n```",
+      "definition": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9"
+      ],
+      "references": [
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:8:3-8:9",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:19:103-19:109",
+        "docs/02-overview-azure/step-05-exposed-includes/westus2/vnet/terragrunt.hcl:27:21-27:27"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,65 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "skip-dependencies/first/foo.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:11",
+      "definition": [
+        "skip-dependencies/first/foo.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": true
+}

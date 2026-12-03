@@ -1,0 +1,533 @@
+{
+  "diagnostics": [
+    "2:16-2:39 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/live/terragrunt.stack.hcl\".",
+    "3:17-3:40 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/stacks/read-stack/units/app/terragrunt.values.hcl\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "at": "2:16",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:42",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:14",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "at": "3:17",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:31-7:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "7:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:31-7:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "7:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:31-8:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "8:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:31-8:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "8:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:31-9:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "9:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:31-9:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "9:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:31-10:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "10:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:31-10:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "10:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:31-11:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "11:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:31-11:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "11:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:31-12:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "12:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:31-12:41",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41 renamed"
+        ]
+      },
+      "at": "12:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
+        "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:8:31-8:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:9:31-9:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
+        "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:34-13:45",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "13:28",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:34-13:45",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "13:34",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:31-14:42",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "14:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:31-14:42",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "14:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:31-15:42",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "15:25",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:31-15:42",
+        "edits": [
+          "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42 renamed",
+          "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42 renamed"
+        ]
+      },
+      "at": "15:31",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14"
+      ],
+      "references": [
+        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
+        "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
+        "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
+        "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
+      ]
+    }
+  ],
+  "formats": true
+}

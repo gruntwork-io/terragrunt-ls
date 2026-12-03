@@ -1,0 +1,115 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "render-json-metadata/includes/common/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "render-json-metadata/includes/common/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "render-json-metadata/includes/app/inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "render-json-metadata/includes/app/inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "10:3",
+      "definition": [
+        "render-json-metadata/includes/app/locals.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:13",
+      "definition": [
+        "render-json-metadata/includes/app/locals.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "13:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "14:3",
+      "definition": [
+        "render-json-metadata/includes/app/generate.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:13",
+      "definition": [
+        "render-json-metadata/includes/app/generate.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:3-18:6",
+        "edits": [
+          "render-json-metadata/includes/app/terragrunt.hcl:18:3-18:6 renamed"
+        ]
+      },
+      "at": "18:3",
+      "references": [
+        "render-json-metadata/includes/app/terragrunt.hcl:18:3-18:6"
+      ]
+    }
+  ],
+  "formats": true
+}

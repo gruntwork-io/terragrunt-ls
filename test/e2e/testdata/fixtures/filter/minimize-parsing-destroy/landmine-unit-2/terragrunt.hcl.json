@@ -1,0 +1,46 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"bash -c exit 1\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'bash **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "filter/minimize-parsing-destroy/landmine-unit-2/terragrunt.hcl:2:3-2:7 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "filter/minimize-parsing-destroy/landmine-unit-2/terragrunt.hcl:2:3-2:7"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    }
+  ],
+  "formats": false
+}

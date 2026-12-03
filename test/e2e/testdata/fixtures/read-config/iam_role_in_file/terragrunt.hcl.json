@@ -1,0 +1,38 @@
+{
+  "diagnostics": [
+    "7:20-7:39 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: operation error STS: AssumeRole, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "3:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "7:20",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)"
+    }
+  ],
+  "formats": false
+}

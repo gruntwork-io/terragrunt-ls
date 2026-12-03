@@ -1,0 +1,37 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "render-json-metadata/dependencies/app/include.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "render-json-metadata/dependencies/app/include.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": true
+}

@@ -1,0 +1,44 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "feature-flags/run-all/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "feature-flags/run-all/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "feature-flags/run-all/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": true
+}

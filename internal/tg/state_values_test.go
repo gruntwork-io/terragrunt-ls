@@ -143,7 +143,7 @@ func TestState_ValuesBlock_Definition(t *testing.T) {
 			state.OpenDocument(t.Context(), l, v, venv.Policy{}, docURI, tt.document)
 
 			definition := state.Definition(l, v, 1, docURI, tt.position)
-			assert.Equal(t, protocol.Location{URI: docURI, Range: tt.expected}, definition.Result)
+			assert.Equal(t, &protocol.Location{URI: docURI, Range: tt.expected}, definition.Result)
 		})
 	}
 }

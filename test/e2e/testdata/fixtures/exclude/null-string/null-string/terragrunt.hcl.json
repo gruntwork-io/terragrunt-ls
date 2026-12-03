@@ -1,0 +1,30 @@
+{
+  "diagnostics": [
+    "7:13-7:22 error [HCL] Unsuitable value type: Unsuitable value: null value is not allowed"
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "exclude"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,185 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:8",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "at": "2:11",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:22-6:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "6:16",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:22-6:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "6:22",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:22-7:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "7:16",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:22-7:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "7:22",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:22-8:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "8:16",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:22-8:27",
+        "edits": [
+          "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27 renamed",
+          "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27 renamed"
+        ]
+      },
+      "at": "8:22",
+      "definition": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8"
+      ],
+      "references": [
+        "path-variable/nested-read/app/terragrunt.hcl:2:3-2:8",
+        "path-variable/nested-read/app/terragrunt.hcl:6:22-6:27",
+        "path-variable/nested-read/app/terragrunt.hcl:7:22-7:27",
+        "path-variable/nested-read/app/terragrunt.hcl:8:22-8:27"
+      ]
+    },
+    {
+      "at": "9:20",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "9:25",
+      "hover": "The absolute path of the file that `read_terragrunt_config` reads, e.g. `/path/to/env.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/read/)",
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

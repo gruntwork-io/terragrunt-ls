@@ -1,0 +1,175 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:4",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:2:3-2:4 renamed",
+          "locals/canonical/terragrunt.hcl:4:32-4:33 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "locals/canonical/terragrunt.hcl:2:3-2:4",
+        "locals/canonical/terragrunt.hcl:4:32-4:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:16",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:3:3-3:16 renamed",
+          "locals/canonical/terragrunt.hcl:8:16-8:29 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "locals/canonical/terragrunt.hcl:3:3-3:16",
+        "locals/canonical/terragrunt.hcl:8:16-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:3-4:20",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:4:3-4:20 renamed",
+          "locals/canonical/terragrunt.hcl:9:18-9:35 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "locals/canonical/terragrunt.hcl:4:3-4:20",
+        "locals/canonical/terragrunt.hcl:9:18-9:35"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:32-4:33",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:2:3-2:4 renamed",
+          "locals/canonical/terragrunt.hcl:4:32-4:33 renamed"
+        ]
+      },
+      "at": "4:26",
+      "hover": "```hcl\nx = 2\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:2:3-2:4"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:2:3-2:4",
+        "locals/canonical/terragrunt.hcl:4:32-4:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:32-4:33",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:2:3-2:4 renamed",
+          "locals/canonical/terragrunt.hcl:4:32-4:33 renamed"
+        ]
+      },
+      "at": "4:32",
+      "hover": "```hcl\nx = 2\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:2:3-2:4"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:2:3-2:4",
+        "locals/canonical/terragrunt.hcl:4:32-4:33"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:16-8:29",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:3:3-3:16 renamed",
+          "locals/canonical/terragrunt.hcl:8:16-8:29 renamed"
+        ]
+      },
+      "at": "8:10",
+      "hover": "```hcl\nfile_contents = \"Hello world\\n\"\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:3:3-3:16"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:3:3-3:16",
+        "locals/canonical/terragrunt.hcl:8:16-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:16-8:29",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:3:3-3:16 renamed",
+          "locals/canonical/terragrunt.hcl:8:16-8:29 renamed"
+        ]
+      },
+      "at": "8:16",
+      "hover": "```hcl\nfile_contents = \"Hello world\\n\"\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:3:3-3:16"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:3:3-3:16",
+        "locals/canonical/terragrunt.hcl:8:16-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:18-9:35",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:4:3-4:20 renamed",
+          "locals/canonical/terragrunt.hcl:9:18-9:35 renamed"
+        ]
+      },
+      "at": "9:12",
+      "hover": "```hcl\nnumber_expression = 42\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:4:3-4:20"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:4:3-4:20",
+        "locals/canonical/terragrunt.hcl:9:18-9:35"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:18-9:35",
+        "edits": [
+          "locals/canonical/terragrunt.hcl:4:3-4:20 renamed",
+          "locals/canonical/terragrunt.hcl:9:18-9:35 renamed"
+        ]
+      },
+      "at": "9:18",
+      "hover": "```hcl\nnumber_expression = 42\n```",
+      "definition": [
+        "locals/canonical/terragrunt.hcl:4:3-4:20"
+      ],
+      "references": [
+        "locals/canonical/terragrunt.hcl:4:3-4:20",
+        "locals/canonical/terragrunt.hcl:9:18-9:35"
+      ]
+    }
+  ],
+  "formats": true
+}

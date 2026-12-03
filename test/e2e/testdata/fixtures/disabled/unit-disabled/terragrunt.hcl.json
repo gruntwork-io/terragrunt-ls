@@ -1,0 +1,6 @@
+{
+  "diagnostics": [
+    "1:16-2:1 error [HCL] Invalid block definition: A block definition must have block content delimited by \"{\" and \"}\", starting on the same line as the block header."
+  ],
+  "formats": false
+}

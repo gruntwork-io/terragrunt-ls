@@ -1,0 +1,59 @@
+{
+  "diagnostics": [
+    "2:23-2:42 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted.",
+    "8:28-8:47 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:17",
+        "edits": [
+          "auth-provider-cmd/remote-state/terragrunt.hcl:2:3-2:17 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "auth-provider-cmd/remote-state/terragrunt.hcl:2:3-2:17"
+      ]
+    },
+    {
+      "at": "2:23",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "8:28",
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)"
+    },
+    {
+      "at": "13:18",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
+    }
+  ],
+  "formats": false
+}

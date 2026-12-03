@@ -1,0 +1,87 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "8:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "17:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "19:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "26:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "28:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "39:10",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "44:8",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,35 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/destroy-dependent-module-errors/prod/app2/sops.yaml\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "2:26-2:44 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/destroy-dependent-module-errors/prod/app2/sops.yaml."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:5-2:12",
+        "edits": [
+          "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:5-2:12 renamed"
+        ]
+      },
+      "at": "2:5",
+      "references": [
+        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:5-2:12"
+      ]
+    },
+    {
+      "at": "2:26",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    }
+  ],
+  "formats": true
+}

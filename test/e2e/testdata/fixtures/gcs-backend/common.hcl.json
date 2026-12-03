@@ -1,0 +1,45 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "18:46",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
+    }
+  ],
+  "formats": false
+}

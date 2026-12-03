@@ -1,0 +1,6 @@
+{
+  "diagnostics": [
+    "2:1-2:4 error [HCL] Argument or block definition required: An argument or block definition is required here. To set an argument, use the equals sign \"=\" to introduce the argument value."
+  ],
+  "formats": false
+}

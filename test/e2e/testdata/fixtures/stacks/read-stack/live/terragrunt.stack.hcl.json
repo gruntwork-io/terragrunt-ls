@@ -1,0 +1,83 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "8:3",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:13",
+      "definition": [
+        "stacks/read-stack/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "19:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "19:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "20:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "22:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "28:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "28:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "29:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "31:4",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

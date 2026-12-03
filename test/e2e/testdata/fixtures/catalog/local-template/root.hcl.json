@@ -1,0 +1,13 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
+    },
+    {
+      "at": "3:25",
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
+    }
+  ],
+  "formats": false
+}

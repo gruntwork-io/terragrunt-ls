@@ -1,0 +1,110 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "18:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "19:19",
+      "hover": "```hcl\nvalue \"env\" {\n  type    = string\n  default = \"dev\"\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:6:9-6:14"
+      ]
+    },
+    {
+      "at": "19:26",
+      "hover": "```hcl\nvalue \"env\" {\n  type    = string\n  default = \"dev\"\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:6:9-6:14"
+      ],
+      "completion": [
+        "values.env",
+        "values.instance_count",
+        "values.name"
+      ]
+    },
+    {
+      "at": "21:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "22:22",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:2:9-2:15"
+      ]
+    },
+    {
+      "at": "22:29",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:2:9-2:15"
+      ],
+      "completion": [
+        "values.env",
+        "values.instance_count",
+        "values.name"
+      ]
+    },
+    {
+      "at": "23:22",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 2\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:11:9-11:25"
+      ]
+    },
+    {
+      "at": "23:29",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 2\n}\n```",
+      "definition": [
+        "values-block/catalog/stacks/service/terragrunt.stack.hcl:11:9-11:25"
+      ],
+      "completion": [
+        "values.env",
+        "values.instance_count",
+        "values.name"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,236 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"<fixtures>/run-cmd-flags/module-no-cache/../scripts/no_cache_counter.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd '<fixtures>/run-cmd-flags/scripts/no_cache_counter.sh **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:14",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70"
+      ]
+    },
+    {
+      "at": "2:20",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:8",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29"
+      ]
+    },
+    {
+      "at": "3:17",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "rename": {
+        "range": "3:59-3:70",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70 renamed"
+        ]
+      },
+      "at": "3:53",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-no-cache/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:59-3:70",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70 renamed"
+        ]
+      },
+      "at": "3:59",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-no-cache/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:3-4:9",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30"
+      ]
+    },
+    {
+      "at": "4:17",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "rename": {
+        "range": "4:59-4:70",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70 renamed"
+        ]
+      },
+      "at": "4:53",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-no-cache/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:59-4:70",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70 renamed"
+        ]
+      },
+      "at": "4:59",
+      "hover": "```hcl\nscripts_dir = \"<fixtures>/run-cmd-flags/module-no-cache/../scripts\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:2:3-2:14",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:59-3:70",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:59-4:70"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:24-8:29",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29 renamed"
+        ]
+      },
+      "at": "8:18",
+      "hover": "```hcl\nfirst = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:24-8:29",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29 renamed"
+        ]
+      },
+      "at": "8:24",
+      "hover": "```hcl\nfirst = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:3:3-3:8",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:8:24-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:24-9:30",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30 renamed"
+        ]
+      },
+      "at": "9:18",
+      "hover": "```hcl\nsecond = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:24-9:30",
+        "edits": [
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9 renamed",
+          "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30 renamed"
+        ]
+      },
+      "at": "9:24",
+      "hover": "```hcl\nsecond = \"\"\n```",
+      "definition": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9"
+      ],
+      "references": [
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:4:3-4:9",
+        "run-cmd-flags/module-no-cache/terragrunt.hcl:9:24-9:30"
+      ]
+    }
+  ],
+  "formats": false
+}

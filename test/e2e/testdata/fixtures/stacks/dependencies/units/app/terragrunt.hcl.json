@@ -1,0 +1,21 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

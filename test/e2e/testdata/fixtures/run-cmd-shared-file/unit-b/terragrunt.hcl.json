@@ -1,0 +1,181 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"<fixtures>/run-cmd-shared-file/print-account.sh\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd '<fixtures>/run-cmd-shared-file/print-account.sh **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"printf %s| x y\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'printf **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:35",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:19-6:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "6:13",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:19-6:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "6:19",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:19-7:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "7:13",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:19-7:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "7:19",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:19-8:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "8:13",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:19-8:25",
+        "edits": [
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25 renamed",
+          "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25 renamed"
+        ]
+      },
+      "at": "8:19",
+      "definition": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:6:19-6:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
+        "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
+      ]
+    }
+  ],
+  "formats": false
+}

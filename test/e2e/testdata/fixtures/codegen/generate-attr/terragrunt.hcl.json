@@ -1,0 +1,11 @@
+{
+  "probes": [
+    {
+      "at": "1:2",
+      "completion": [
+        "generate"
+      ]
+    }
+  ],
+  "formats": false
+}

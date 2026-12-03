@@ -60,6 +60,34 @@ The `Fuzz` workflow runs the same script every day, on every push to `main`, and
 
 To keep a failing input as a regression test, add it as an `f.Add` seed in that fuzz test. Put the seed and the fix in the same pull request, or `go test ./...` fails until the fix lands.
 
+### End-to-end tests
+
+The end-to-end tests in `test/e2e` open every `.hcl` file under `test/fixtures` of the Terragrunt module that `go.mod` pins, about 2,400 files, in Neovim and in Visual Studio Code with terragrunt-ls attached through this repository's plugin and extension. In each file, the editor hovers, goes to definitions, finds references, renames and completes at every identifier and string, completes after every `.`, and formats the file.
+
+```bash
+mise run test:e2e:neovim
+mise run test:e2e:vscode
+```
+
+The tests check each file in two ways:
+
+- Against its golden in `test/e2e/testdata/fixtures`, which records what the server told the user: diagnostics, and every response at every position that got one. Both editors share the goldens, so they must show the same thing.
+- Against rules that hold for every file: no request fails, diagnostics arrive within 10 seconds except in the files listed in `slowToPublish`, no definition is the empty range at the cursor, every range fits the file it points into, a rename replaces the name it started from and only that name, and formatting gives what `hclwrite.Format` gives.
+
+Bugs the tests find that are not fixed yet are listed in `knownIssues` in `test/e2e/e2e_test.go`. A listed file must still fail with its listed error, so the fix for a bug removes its entries.
+
+When a change to the server, or a newer Terragrunt in `go.mod`, changes what users see, rewrite the goldens and review the diff:
+
+```bash
+mise run test:e2e:neovim -- -args -update
+```
+
+`-update` takes the goldens from one editor, so it fails when both tests run. Run the other editor's test afterwards to check that it agrees. Visual Studio Code runs the release that `vscode-extension/src/test/runSweep.ts` pins. Rewrite the goldens when you change it.
+
+To run only some files, pass path prefixes, e.g. `-args -only include/,stacks/`. To split the files across machines, pass `-args -shard 1/4` through `-args -shard 4/4`. The `E2E` workflow runs Neovim in one job and Visual Studio Code in four shards.
+
+The tests copy the fixtures into a new git repository, because `get_repo_root()` fails outside one. The editors run with a temporary home directory and no AWS settings, and the server runs with `--no-docs-fetch`, so the results don't depend on the machine or the network. Visual Studio Code runs under `xvfb-run` when it's installed. Without it, the test needs a display.
+
 ## Linting
 
 To lint the project, you can run the following command:

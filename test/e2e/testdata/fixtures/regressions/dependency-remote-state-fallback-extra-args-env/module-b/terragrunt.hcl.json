@@ -1,0 +1,77 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "20:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "24:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "24:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "25:3",
+      "definition": [
+        "regressions/dependency-remote-state-fallback-extra-args-env/module-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "25:46",
+      "definition": [
+        "regressions/dependency-remote-state-fallback-extra-args-env/module-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "30:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "30:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "31:8",
+      "hover": "Returns the OpenTofu/Terraform command Terragrunt is running, e.g. `plan`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_command/)"
+    },
+    {
+      "at": "31:46",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
+    }
+  ],
+  "formats": false
+}

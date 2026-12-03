@@ -1,0 +1,9 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    }
+  ],
+  "formats": false
+}

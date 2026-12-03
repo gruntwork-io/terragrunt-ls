@@ -1,0 +1,88 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"ls -p src\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'ls **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:12",
+        "edits": [
+          "units-reading/indirect/terragrunt.hcl:2:3-2:12 renamed",
+          "units-reading/indirect/terragrunt.hcl:3:38-3:47 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "units-reading/indirect/terragrunt.hcl:2:3-2:12",
+        "units-reading/indirect/terragrunt.hcl:3:38-3:47"
+      ]
+    },
+    {
+      "at": "2:34",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:19",
+        "edits": [
+          "units-reading/indirect/terragrunt.hcl:3:3-3:19 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "units-reading/indirect/terragrunt.hcl:3:3-3:19"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:38-3:47",
+        "edits": [
+          "units-reading/indirect/terragrunt.hcl:2:3-2:12 renamed",
+          "units-reading/indirect/terragrunt.hcl:3:38-3:47 renamed"
+        ]
+      },
+      "at": "3:32",
+      "hover": "```hcl\nall_files = [\"\"]\n```",
+      "definition": [
+        "units-reading/indirect/terragrunt.hcl:2:3-2:12"
+      ],
+      "references": [
+        "units-reading/indirect/terragrunt.hcl:2:3-2:12",
+        "units-reading/indirect/terragrunt.hcl:3:38-3:47"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:38-3:47",
+        "edits": [
+          "units-reading/indirect/terragrunt.hcl:2:3-2:12 renamed",
+          "units-reading/indirect/terragrunt.hcl:3:38-3:47 renamed"
+        ]
+      },
+      "at": "3:38",
+      "hover": "```hcl\nall_files = [\"\"]\n```",
+      "definition": [
+        "units-reading/indirect/terragrunt.hcl:2:3-2:12"
+      ],
+      "references": [
+        "units-reading/indirect/terragrunt.hcl:2:3-2:12",
+        "units-reading/indirect/terragrunt.hcl:3:38-3:47"
+      ]
+    },
+    {
+      "at": "3:50",
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
+    }
+  ],
+  "formats": false
+}

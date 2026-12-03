@@ -1,0 +1,15 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    }
+  ],
+  "formats": false
+}

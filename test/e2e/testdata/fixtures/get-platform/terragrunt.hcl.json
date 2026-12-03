@@ -1,0 +1,19 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:14",
+      "hover": "Returns the operating system Terragrunt runs on, e.g. `linux`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_platform/)"
+    }
+  ],
+  "formats": false
+}

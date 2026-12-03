@@ -1,0 +1,43 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:16",
+        "edits": [
+          "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:3-6:16 renamed"
+        ]
+      },
+      "at": "6:3",
+      "references": [
+        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:3-6:16"
+      ]
+    },
+    {
+      "at": "6:19",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    }
+  ],
+  "formats": false
+}

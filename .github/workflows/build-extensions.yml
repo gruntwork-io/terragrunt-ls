@@ -20,28 +20,17 @@ jobs:
       uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       with:
         version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
     - id: cache-paths
-      run: |
-        {
-          echo "go-build=$(go env GOCACHE)"
-          echo "go-mod=$(go env GOMODCACHE)"
-          echo "npm=$(npm config get cache)"
-        } >> "$GITHUB_OUTPUT"
+      run: echo "npm=$(npm config get cache)" >> "$GITHUB_OUTPUT"
 
-    - name: Go Build Cache
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+    - name: Restore Go caches
+      uses: $/.github/actions/go-cache-restore
       with:
-        path: ${{ steps.cache-paths.outputs.go-build }}
-        key: ${{ runner.os }}-go-build-${{ hashFiles('**/go.sum') }}
-
-    - name: Go Mod Cache
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-      with:
-        path: ${{ steps.cache-paths.outputs.go-mod }}
-        key: ${{ runner.os }}-go-mod-${{ hashFiles('**/go.sum') }}
+        gocache-name: build
 
     - name: npm Cache
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -67,6 +56,10 @@ jobs:
       run: npx @vscode/vsce package
       working-directory: vscode-extension
 
+    - name: Save Go caches
+      if: ${{ !cancelled() }}
+      uses: $/.github/actions/go-cache-save
+
   vscode-extension-e2e:
     runs-on: ubuntu-latest
     strategy:
@@ -82,28 +75,17 @@ jobs:
       uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       with:
         version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
     - id: cache-paths
-      run: |
-        {
-          echo "go-build=$(go env GOCACHE)"
-          echo "go-mod=$(go env GOMODCACHE)"
-          echo "npm=$(npm config get cache)"
-        } >> "$GITHUB_OUTPUT"
+      run: echo "npm=$(npm config get cache)" >> "$GITHUB_OUTPUT"
 
-    - name: Go Build Cache
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+    - name: Restore Go caches
+      uses: $/.github/actions/go-cache-restore
       with:
-        path: ${{ steps.cache-paths.outputs.go-build }}
-        key: ${{ runner.os }}-go-build-${{ hashFiles('**/go.sum') }}
-
-    - name: Go Mod Cache
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-      with:
-        path: ${{ steps.cache-paths.outputs.go-mod }}
-        key: ${{ runner.os }}-go-mod-${{ hashFiles('**/go.sum') }}
+        gocache-name: build
 
     - name: npm Cache
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -129,6 +111,10 @@ jobs:
       env:
         VSCODE_VERSION: ${{ matrix.vscode }}
 
+    - name: Save Go caches
+      if: ${{ !cancelled() }}
+      uses: $/.github/actions/go-cache-save
+
   zed-extension:
     runs-on: ubuntu-latest
 
@@ -139,6 +125,7 @@ jobs:
       uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
       with:
         version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

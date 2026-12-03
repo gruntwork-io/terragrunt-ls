@@ -1,0 +1,42 @@
+{
+  "diagnostics": [
+    "3:12-3:14 error [HCL] Unsupported attribute: This object does not have an attribute named \"a\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:13-3:14",
+        "edits": [
+          "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14 renamed"
+        ]
+      },
+      "at": "3:7",
+      "references": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:13-3:14",
+        "edits": [
+          "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14 renamed"
+        ]
+      },
+      "at": "3:13",
+      "references": [
+        "locals-errors/undefined-local-but-input/terragrunt.hcl:3:13-3:14"
+      ]
+    }
+  ],
+  "formats": false
+}

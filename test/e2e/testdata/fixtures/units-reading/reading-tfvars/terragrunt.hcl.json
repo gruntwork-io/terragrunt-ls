@@ -1,0 +1,83 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:2-2:8",
+        "edits": [
+          "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "2:2",
+      "references": [
+        "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23"
+      ]
+    },
+    {
+      "at": "2:11",
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
+    },
+    {
+      "at": "2:28",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:23",
+        "edits": [
+          "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "6:11",
+      "hover": "```hcl\nshared = \"{\\\"shared_tfvars\\\":\\\"value\\\"}\"\n```",
+      "definition": [
+        "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8"
+      ],
+      "references": [
+        "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:17-6:23",
+        "edits": [
+          "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8 renamed",
+          "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23 renamed"
+        ]
+      },
+      "at": "6:17",
+      "hover": "```hcl\nshared = \"{\\\"shared_tfvars\\\":\\\"value\\\"}\"\n```",
+      "definition": [
+        "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8"
+      ],
+      "references": [
+        "units-reading/reading-tfvars/terragrunt.hcl:2:2-2:8",
+        "units-reading/reading-tfvars/terragrunt.hcl:6:17-6:23"
+      ]
+    }
+  ],
+  "formats": true
+}

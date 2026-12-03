@@ -1,0 +1,1203 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:38",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:40-6:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "6:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:40-6:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "6:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:40-7:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "7:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:40-7:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "7:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:40-8:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "8:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:40-8:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "8:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:40-9:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "9:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "9:40-9:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "9:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:40-10:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "10:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:40-10:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "10:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:40-11:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "11:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:40-11:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "11:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:40-12:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "12:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:40-12:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "12:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "terragrunt_version_constraint"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:41-13:47",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "13:35",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:41-13:47",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "13:41",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:40-14:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "14:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:40-14:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "14:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "prevent_destroy"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:40-15:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "15:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:40-15:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "15:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "rename": {
+        "range": "16:40-16:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "16:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "16:40-16:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "16:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:40-17:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "17:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:40-17:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "17:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:40-18:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "18:34",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:40-18:46",
+        "edits": [
+          "read-config/full/terragrunt.hcl:2:3-2:9 renamed",
+          "read-config/full/terragrunt.hcl:6:40-6:46 renamed",
+          "read-config/full/terragrunt.hcl:7:40-7:46 renamed",
+          "read-config/full/terragrunt.hcl:8:40-8:46 renamed",
+          "read-config/full/terragrunt.hcl:9:40-9:46 renamed",
+          "read-config/full/terragrunt.hcl:10:40-10:46 renamed",
+          "read-config/full/terragrunt.hcl:11:40-11:46 renamed",
+          "read-config/full/terragrunt.hcl:12:40-12:46 renamed",
+          "read-config/full/terragrunt.hcl:13:41-13:47 renamed",
+          "read-config/full/terragrunt.hcl:14:40-14:46 renamed",
+          "read-config/full/terragrunt.hcl:15:40-15:46 renamed",
+          "read-config/full/terragrunt.hcl:16:40-16:46 renamed",
+          "read-config/full/terragrunt.hcl:17:40-17:46 renamed",
+          "read-config/full/terragrunt.hcl:18:40-18:46 renamed"
+        ]
+      },
+      "at": "18:40",
+      "definition": [
+        "read-config/full/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "read-config/full/terragrunt.hcl:2:3-2:9",
+        "read-config/full/terragrunt.hcl:6:40-6:46",
+        "read-config/full/terragrunt.hcl:7:40-7:46",
+        "read-config/full/terragrunt.hcl:8:40-8:46",
+        "read-config/full/terragrunt.hcl:9:40-9:46",
+        "read-config/full/terragrunt.hcl:10:40-10:46",
+        "read-config/full/terragrunt.hcl:11:40-11:46",
+        "read-config/full/terragrunt.hcl:12:40-12:46",
+        "read-config/full/terragrunt.hcl:13:41-13:47",
+        "read-config/full/terragrunt.hcl:14:40-14:46",
+        "read-config/full/terragrunt.hcl:15:40-15:46",
+        "read-config/full/terragrunt.hcl:16:40-16:46",
+        "read-config/full/terragrunt.hcl:17:40-17:46",
+        "read-config/full/terragrunt.hcl:18:40-18:46"
+      ]
+    }
+  ],
+  "formats": true
+}

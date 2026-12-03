@@ -1,0 +1,27 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "3:24",
+      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)"
+    },
+    {
+      "at": "15:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "16:30",
+      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)"
+    }
+  ],
+  "formats": true
+}
