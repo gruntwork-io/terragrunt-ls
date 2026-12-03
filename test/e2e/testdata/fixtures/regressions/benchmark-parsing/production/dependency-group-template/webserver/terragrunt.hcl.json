@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
@@ -14,30 +11,12 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:34",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:2:34-2:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "5:2",
@@ -54,9 +33,6 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:3-6:3"
-      ],
       "references": [
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:3-6:19",
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:19-15:35"
@@ -64,29 +40,11 @@
     },
     {
       "at": "6:22",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:22-6:22"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "6:45",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:45-6:45"
-      ]
-    },
-    {
-      "at": "6:69",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:69-6:69"
-      ]
-    },
-    {
-      "at": "6:88",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:6:88-6:88"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -97,9 +55,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:3-7:3"
-      ],
       "references": [
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:3-7:11",
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:57-15:65"
@@ -107,36 +62,15 @@
     },
     {
       "at": "7:22",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:22-7:22"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "7:45",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:45-7:45"
-      ]
-    },
-    {
-      "at": "7:69",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:69-7:69"
-      ]
-    },
-    {
-      "at": "7:80",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:80-7:80"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "10:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "10:2",
@@ -147,41 +81,17 @@
       ]
     },
     {
-      "at": "11:3",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
       "at": "11:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:11:15-11:15"
-      ]
-    },
-    {
-      "at": "11:36",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:11:36-11:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "14:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "14:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:3-15:3"
       ]
     },
     {
@@ -219,18 +129,6 @@
       ]
     },
     {
-      "at": "15:36",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:36-15:36"
-      ]
-    },
-    {
-      "at": "15:48",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:48-15:48"
-      ]
-    },
-    {
       "rename": {
         "range": "15:57-15:65",
         "edits": [
@@ -262,12 +160,6 @@
       "references": [
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:7:3-7:11",
         "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:57-15:65"
-      ]
-    },
-    {
-      "at": "15:66",
-      "definition": [
-        "regressions/benchmark-parsing/production/dependency-group-template/webserver/terragrunt.hcl:15:66-15:66"
       ]
     }
   ],

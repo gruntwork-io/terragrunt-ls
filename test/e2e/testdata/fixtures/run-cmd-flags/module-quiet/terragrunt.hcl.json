@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,9 +22,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "run-cmd-flags/module-quiet/terragrunt.hcl:2:3-2:14",
         "run-cmd-flags/module-quiet/terragrunt.hcl:3:56-3:67"
@@ -35,16 +29,7 @@
     },
     {
       "at": "2:20",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:2:20-2:20"
-      ]
-    },
-    {
-      "at": "2:41",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:2:41-2:41"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -55,9 +40,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "run-cmd-flags/module-quiet/terragrunt.hcl:3:3-3:9",
         "run-cmd-flags/module-quiet/terragrunt.hcl:7:18-7:24"
@@ -65,16 +47,7 @@
     },
     {
       "at": "3:17",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:3:17-3:17"
-      ]
-    },
-    {
-      "at": "3:26",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:3:26-3:26"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     },
     {
       "rename": {
@@ -113,28 +86,13 @@
       ]
     },
     {
-      "at": "3:68",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:3:68-3:68"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "run-cmd-flags/module-quiet/terragrunt.hcl:7:3-7:3"
       ]
     },
     {

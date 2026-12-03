@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "locals/canonical/terragrunt.hcl:2:3-2:4",
         "locals/canonical/terragrunt.hcl:4:32-4:33"
@@ -39,24 +33,9 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "locals/canonical/terragrunt.hcl:3:3-3:16",
         "locals/canonical/terragrunt.hcl:8:16-8:29"
-      ]
-    },
-    {
-      "at": "3:23",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:3:23-3:23"
-      ]
-    },
-    {
-      "at": "3:29",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:3:29-3:29"
       ]
     },
     {
@@ -68,9 +47,6 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "locals/canonical/terragrunt.hcl:4:3-4:20",
         "locals/canonical/terragrunt.hcl:9:18-9:35"
@@ -114,21 +90,12 @@
     },
     {
       "at": "7:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "7:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:8:3-8:3"
       ]
     },
     {
@@ -165,12 +132,6 @@
       "references": [
         "locals/canonical/terragrunt.hcl:3:3-3:16",
         "locals/canonical/terragrunt.hcl:8:16-8:29"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "locals/canonical/terragrunt.hcl:9:3-9:3"
       ]
     },
     {

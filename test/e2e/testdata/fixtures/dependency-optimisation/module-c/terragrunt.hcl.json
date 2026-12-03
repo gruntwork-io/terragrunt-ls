@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,34 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "5:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:5:10-5:10"
       ]
     },
     {
@@ -67,21 +43,12 @@
     },
     {
       "at": "9:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "9:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:9:13-9:13"
       ]
     },
     {
@@ -98,45 +65,12 @@
     },
     {
       "at": "13:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "13:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:14",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:14:14-14:14"
-      ]
-    },
-    {
-      "at": "14:25",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:14:25-14:25"
-      ]
-    },
-    {
-      "at": "14:34",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:14:34-14:34"
-      ]
-    },
-    {
-      "at": "14:42",
-      "definition": [
-        "dependency-optimisation/module-c/terragrunt.hcl:14:42-14:42"
       ]
     }
   ],

@@ -1,16 +1,12 @@
 {
   "diagnostics": [
-    "10:5-10:35 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
     "10:47-10:55 error [HCL] Unsupported attribute: This object does not have an attribute named \"account\".",
     "22:25-22:33 error [HCL] Unsupported attribute: This object does not have an attribute named \"account\"."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -21,23 +17,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "6:2",
@@ -46,71 +27,8 @@
       ]
     },
     {
-      "at": "6:11",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:6:11-6:11"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:16",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:7:16-7:16"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:16",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:8:16-8:16"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:37",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:10:37-10:37"
-      ]
-    },
-    {
-      "at": "10:48",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:10:48-10:48"
-      ]
-    },
-    {
-      "at": "10:56",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:10:56-10:56"
-      ]
-    },
-    {
-      "at": "10:64",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:10:64-10:64"
-      ]
-    },
-    {
       "at": "15:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:15:1-15:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "15:2",
@@ -119,93 +37,9 @@
       ]
     },
     {
-      "at": "16:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:14",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:16:14-16:14"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
       "at": "17:4",
       "completion": [
         "generate"
-      ]
-    },
-    {
-      "at": "18:5",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:18:5-18:5"
-      ]
-    },
-    {
-      "at": "18:18",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:18:18-18:18"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:18",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:19:18-19:18"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
-      "at": "22:5",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:5-22:5"
-      ]
-    },
-    {
-      "at": "22:15",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:15-22:15"
-      ]
-    },
-    {
-      "at": "22:26",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:26-22:26"
-      ]
-    },
-    {
-      "at": "22:34",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:34-22:34"
-      ]
-    },
-    {
-      "at": "22:42",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:42-22:42"
-      ]
-    },
-    {
-      "at": "22:47",
-      "definition": [
-        "stacks/stack-deps-nested-remote-state-dep/catalog/units/roles/terragrunt.hcl:22:47-22:47"
       ]
     }
   ],

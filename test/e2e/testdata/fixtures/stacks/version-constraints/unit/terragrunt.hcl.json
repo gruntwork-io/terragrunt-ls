@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)",
-      "definition": [
-        "stacks/version-constraints/unit/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)"
     },
     {
       "at": "2:2",
@@ -14,17 +11,8 @@
       ]
     },
     {
-      "at": "2:34",
-      "definition": [
-        "stacks/version-constraints/unit/terragrunt.hcl:2:34-2:34"
-      ]
-    },
-    {
       "at": "4:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "stacks/version-constraints/unit/terragrunt.hcl:4:1-4:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "4:2",
@@ -32,18 +20,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "stacks/version-constraints/unit/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "stacks/version-constraints/unit/terragrunt.hcl:5:13-5:13"
       ]
     }
   ],

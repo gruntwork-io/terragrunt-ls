@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "report/second-early-exit/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,34 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "report/second-early-exit/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "report/second-early-exit/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "report/second-early-exit/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "5:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "report/second-early-exit/terragrunt.hcl:5:13-5:13"
       ]
     },
     {

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
@@ -14,41 +11,17 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:34",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:2:34-2:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "5:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:5:13-5:13"
       ]
     },
     {
@@ -64,52 +37,13 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:18",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:7:18-7:18"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:9:13-9:13"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "13:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "13:13",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:13:13-13:13"
       ]
     },
     {
@@ -125,130 +59,13 @@
       ]
     },
     {
-      "at": "15:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:18",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:15:18-15:18"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "17:5",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:17:5-17:5"
-      ]
-    },
-    {
-      "at": "17:13",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:17:13-17:13"
-      ]
-    },
-    {
       "at": "21:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:21:1-21:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "21:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "22:3",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:22:3-22:3"
-      ]
-    },
-    {
-      "at": "22:10",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:22:10-22:10"
-      ]
-    },
-    {
-      "at": "23:6",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:23:6-23:6"
-      ]
-    },
-    {
-      "at": "23:7",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:23:7-23:7"
-      ]
-    },
-    {
-      "at": "23:9",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:23:9-23:9"
-      ]
-    },
-    {
-      "at": "23:10",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:23:10-23:10"
-      ]
-    },
-    {
-      "at": "24:5",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:24:5-24:5"
-      ]
-    },
-    {
-      "at": "24:16",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:24:16-24:16"
-      ]
-    },
-    {
-      "at": "24:29",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:24:29-24:29"
-      ]
-    },
-    {
-      "at": "24:37",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:24:37-24:37"
-      ]
-    },
-    {
-      "at": "25:5",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:25:5-25:5"
-      ]
-    },
-    {
-      "at": "25:16",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:25:16-25:16"
-      ]
-    },
-    {
-      "at": "25:29",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:25:29-25:29"
-      ]
-    },
-    {
-      "at": "25:37",
-      "definition": [
-        "regressions/multiple-dependency-load-sync/main/terragrunt.hcl:25:37-25:37"
       ]
     }
   ],

@@ -2,90 +2,15 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:10",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:3:5-3:5"
-      ]
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
     },
     {
       "at": "3:24",
-      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:3:24-3:24"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:10",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:8:10-8:10"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:26",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:9:26-9:26"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:11:5-11:5"
-      ]
+      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)"
     },
     {
       "at": "15:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:15:1-15:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "15:2",
@@ -94,29 +19,8 @@
       ]
     },
     {
-      "at": "16:3",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
       "at": "16:30",
-      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:16:30-16:30"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:19",
-      "definition": [
-        "errors/get-default-errors/terragrunt.hcl:17:19-17:19"
-      ]
+      "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)"
     }
   ],
   "formats": true

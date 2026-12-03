@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,23 +13,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "5:2",
@@ -41,105 +23,9 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:14",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:6:14-6:14"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
       "at": "8:4",
       "completion": [
         "generate"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:18",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:9:18-9:18"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:18",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:10:18-10:18"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:17",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:14:17-14:17"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:17",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:15:17-15:17"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:17",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:16:17-16:17"
-      ]
-    },
-    {
-      "at": "17:5",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:17:5-17:5"
-      ]
-    },
-    {
-      "at": "17:17",
-      "definition": [
-        "s3-backend-migrate/unit2/terragrunt.hcl:17:17-17:17"
       ]
     }
   ],

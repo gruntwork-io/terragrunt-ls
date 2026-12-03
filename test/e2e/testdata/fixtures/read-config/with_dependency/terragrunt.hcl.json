@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "read-config/with_dependency/terragrunt.hcl:2:3-2:25",
         "read-config/with_dependency/terragrunt.hcl:9:16-9:38"
@@ -32,30 +26,15 @@
     },
     {
       "at": "2:28",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:2:28-2:28"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:54",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:2:54-2:54"
-      ]
-    },
-    {
-      "at": "2:75",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:2:75-2:75"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -66,30 +45,12 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "6:36",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:6:36-6:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",
@@ -129,24 +90,6 @@
       "references": [
         "read-config/with_dependency/terragrunt.hcl:2:3-2:25",
         "read-config/with_dependency/terragrunt.hcl:9:16-9:38"
-      ]
-    },
-    {
-      "at": "9:39",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:9:39-9:39"
-      ]
-    },
-    {
-      "at": "9:50",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:9:50-9:50"
-      ]
-    },
-    {
-      "at": "9:57",
-      "definition": [
-        "read-config/with_dependency/terragrunt.hcl:9:57-9:57"
       ]
     }
   ],

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:2:3-2:16",
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:25-3:38"
@@ -32,23 +26,11 @@
     },
     {
       "at": "2:19",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:2:19-2:19"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:42",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:2:42-2:42"
-      ]
-    },
-    {
-      "at": "2:66",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:2:66-2:66"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -59,9 +41,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:3-3:9",
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:14:19-14:25"
@@ -102,18 +81,6 @@
       ]
     },
     {
-      "at": "3:39",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:39-3:39"
-      ]
-    },
-    {
-      "at": "3:46",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:46-3:46"
-      ]
-    },
-    {
       "rename": {
         "range": "4:3-4:16",
         "edits": [
@@ -122,9 +89,6 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:4:3-4:16",
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:15:19-15:32"
@@ -132,23 +96,11 @@
     },
     {
       "at": "4:19",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:4:19-4:19"
-      ]
-    },
-    {
-      "at": "4:43",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:4:43-4:43"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "7:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "7:2",
@@ -159,70 +111,13 @@
       ]
     },
     {
-      "at": "8:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:8:13-8:13"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "11:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:13",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:12:13-12:13"
-      ]
-    },
-    {
-      "at": "12:20",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:12:20-12:20"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:13",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:13:13-13:13"
-      ]
-    },
-    {
-      "at": "13:20",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:13:20-13:20"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:14:3-14:3"
       ]
     },
     {
@@ -257,12 +152,6 @@
       "references": [
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:3:3-3:9",
         "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:14:19-14:25"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "stacks/stack-deps-locals-readconfig-dep/catalog/units/account/terragrunt.hcl:15:3-15:3"
       ]
     },
     {

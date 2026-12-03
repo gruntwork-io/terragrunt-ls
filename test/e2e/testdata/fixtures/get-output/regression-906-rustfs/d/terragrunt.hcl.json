@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -33,10 +24,7 @@
     },
     {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
@@ -45,41 +33,8 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:10",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:6:10-6:10"
-      ]
-    },
-    {
-      "at": "6:21",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:6:21-6:21"
-      ]
-    },
-    {
-      "at": "6:33",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:6:33-6:33"
-      ]
-    },
-    {
-      "at": "6:41",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:6:41-6:41"
-      ]
-    },
-    {
       "at": "9:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "9:2",
@@ -87,18 +42,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "get-output/regression-906-rustfs/d/terragrunt.hcl:10:13-10:13"
       ]
     }
   ],

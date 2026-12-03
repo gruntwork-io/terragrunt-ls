@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "broken-locals/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,31 +22,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "broken-locals/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "broken-locals/terragrunt.hcl:2:3-2:7"
       ]
     },
     {
-      "at": "2:10",
-      "definition": [
-        "broken-locals/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
       "at": "2:21",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "broken-locals/terragrunt.hcl:2:21-2:21"
-      ]
-    },
-    {
-      "at": "2:40",
-      "definition": [
-        "broken-locals/terragrunt.hcl:2:40-2:40"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     }
   ],
   "formats": false

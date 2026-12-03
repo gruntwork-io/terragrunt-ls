@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -26,9 +23,6 @@
         ]
       },
       "at": "2:2",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:2:2-2:2"
-      ],
       "references": [
         "units-reading/reading-sops/terragrunt.hcl:2:2-2:8",
         "units-reading/reading-sops/terragrunt.hcl:6:17-6:23"
@@ -36,41 +30,20 @@
     },
     {
       "at": "2:11",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:2:11-2:11"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "2:29",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:2:29-2:29"
-      ]
-    },
-    {
-      "at": "2:53",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:2:53-2:53"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "6:2",
-      "definition": [
-        "units-reading/reading-sops/terragrunt.hcl:6:2-6:2"
       ]
     },
     {

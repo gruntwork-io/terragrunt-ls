@@ -1,15 +1,11 @@
 {
   "diagnostics": [
-    "6:17-6:18 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
     "6:18-6:42 error [HCL] Call to unknown function: There is no function named \"nonexistent_function_xyz\"."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -20,71 +16,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:2:15-2:15"
-      ]
-    },
-    {
-      "at": "2:36",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:2:36-2:36"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:20",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:4:20-4:20"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:19",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:5:19-5:19"
-      ]
-    },
-    {
-      "at": "5:27",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:5:27-5:27"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:18",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:6:18-6:18"
-      ]
-    },
-    {
-      "at": "6:44",
-      "definition": [
-        "regressions/dependency-genuine-error/module-a/terragrunt.hcl:6:44-6:44"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

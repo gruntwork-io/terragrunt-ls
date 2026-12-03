@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "2:10-2:33 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
@@ -17,30 +11,12 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:34",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:2:34-2:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -51,40 +27,13 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:6:13-6:13"
-      ]
-    },
-    {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "skip-legacy-root/skip-false/resource2/terragrunt.hcl:10:13-10:13"
       ]
     }
   ],

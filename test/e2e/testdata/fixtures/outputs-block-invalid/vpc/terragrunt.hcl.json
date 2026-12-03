@@ -2,58 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:2:11-2:11"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:19",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:3:19-3:19"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:11",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:6:11-6:11"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:19",
-      "definition": [
-        "outputs-block-invalid/vpc/terragrunt.hcl:7:19-7:19"
-      ]
+      "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)"
     }
   ],
   "formats": false

@@ -2,69 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/override/root.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "variables-block/override/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "variables-block/override/root.hcl:2:11-2:11"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "variables-block/override/root.hcl:4:3-4:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "4:4",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "variables-block/override/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:19",
-      "definition": [
-        "variables-block/override/root.hcl:5:19-5:19"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "variables-block/override/root.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:19",
-      "definition": [
-        "variables-block/override/root.hcl:6:19-6:19"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "variables-block/override/root.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:19",
-      "definition": [
-        "variables-block/override/root.hcl:7:19-7:19"
       ]
     }
   ],

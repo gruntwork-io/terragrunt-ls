@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "2:15-2:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
-    "2:15-2:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "1:2",
@@ -18,58 +11,13 @@
       ]
     },
     {
-      "at": "1:8",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:1:8-1:8"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:2:15-2:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "2:31",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:2:31-2:31"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:3:13-3:13"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "values-block/live/nested/terragrunt.stack.hcl:6:13-6:13"
+      "at": "5:4",
+      "completion": [
+        "values"
       ]
     }
   ],

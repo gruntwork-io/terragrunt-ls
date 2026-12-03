@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "auth-provider-cmd/per-unit-read-config/common.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,25 +21,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "auth-provider-cmd/per-unit-read-config/common.hcl:2:3-2:3"
-      ],
       "references": [
         "auth-provider-cmd/per-unit-read-config/common.hcl:2:3-2:9"
       ]
     },
     {
       "at": "2:12",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "auth-provider-cmd/per-unit-read-config/common.hcl:2:12-2:12"
-      ]
-    },
-    {
-      "at": "2:21",
-      "definition": [
-        "auth-provider-cmd/per-unit-read-config/common.hcl:2:21-2:21"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     }
   ],
   "formats": false

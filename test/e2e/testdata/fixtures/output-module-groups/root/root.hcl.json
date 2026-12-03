@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "output-module-groups/root/root.hcl:2:1-2:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "2:2",
@@ -14,101 +11,17 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "output-module-groups/root/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "output-module-groups/root/root.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "output-module-groups/root/root.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "output-module-groups/root/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:15",
-      "definition": [
-        "output-module-groups/root/root.hcl:5:15-5:15"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "output-module-groups/root/root.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:15",
-      "definition": [
-        "output-module-groups/root/root.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "output-module-groups/root/root.hcl:7:5-7:5"
-      ]
-    },
-    {
       "at": "7:14",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "output-module-groups/root/root.hcl:7:14-7:14"
-      ]
-    },
-    {
-      "at": "7:41",
-      "definition": [
-        "output-module-groups/root/root.hcl:7:41-7:41"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "output-module-groups/root/root.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:15",
-      "definition": [
-        "output-module-groups/root/root.hcl:8:15-8:15"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     },
     {
       "at": "12:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "output-module-groups/root/root.hcl:12:1-12:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "12:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "output-module-groups/root/root.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:39",
-      "definition": [
-        "output-module-groups/root/root.hcl:13:39-13:39"
       ]
     }
   ],

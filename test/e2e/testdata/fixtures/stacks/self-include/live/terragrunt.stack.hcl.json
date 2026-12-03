@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,23 +11,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:2:14-2:14"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "5:2",
@@ -39,63 +21,9 @@
       ]
     },
     {
-      "at": "5:7",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:5:7-5:7"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:6:13-6:13"
-      ]
-    },
-    {
-      "at": "6:79",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:6:79-6:79"
-      ]
-    },
-    {
-      "at": "6:85",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:6:85-6:85"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "stacks/self-include/live/terragrunt.stack.hcl:9:13-9:13"
+      "at": "8:4",
+      "completion": [
+        "values"
       ]
     }
   ],

@@ -5,28 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:3:3-3:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "3:4",
@@ -35,58 +14,13 @@
       ]
     },
     {
-      "at": "3:14",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "3:22",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:3:22-3:22"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:6:1-6:1"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:8:3-8:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "8:4",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "variables-block/duplicate/terragrunt.hcl:9:13-9:13"
       ]
     }
   ],

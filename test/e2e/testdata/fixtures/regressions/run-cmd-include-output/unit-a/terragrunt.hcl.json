@@ -5,21 +5,12 @@
   "probes": [
     {
       "at": "4:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/run-cmd-include-output/unit-a/terragrunt.hcl:4:1-4:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "4:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "4:10",
-      "definition": [
-        "regressions/run-cmd-include-output/unit-a/terragrunt.hcl:4:10-4:10"
       ]
     },
     {

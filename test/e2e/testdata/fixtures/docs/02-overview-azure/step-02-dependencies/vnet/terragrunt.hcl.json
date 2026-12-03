@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "2:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "2:10",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:2:10-2:10"
       ]
     },
     {
@@ -40,10 +31,7 @@
     },
     {
       "at": "6:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "6:2",
@@ -54,34 +42,13 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "10:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:10:13-10:13"
       ]
     },
     {
@@ -98,177 +65,12 @@
     },
     {
       "at": "14:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "14:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:16",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:15:16-15:16"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:16",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:16:16-16:16"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:15",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:17:15-17:15"
-      ]
-    },
-    {
-      "at": "17:26",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:17:26-17:26"
-      ]
-    },
-    {
-      "at": "17:29",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:17:29-17:29"
-      ]
-    },
-    {
-      "at": "17:37",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:17:37-17:37"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
-      "at": "19:21",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:19:21-19:21"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
-      "at": "22:5",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:22:5-22:5"
-      ]
-    },
-    {
-      "at": "23:7",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:23:7-23:7"
-      ]
-    },
-    {
-      "at": "23:27",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:23:27-23:27"
-      ]
-    },
-    {
-      "at": "24:7",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:24:7-24:7"
-      ]
-    },
-    {
-      "at": "24:28",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:24:28-24:28"
-      ]
-    },
-    {
-      "at": "26:5",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:26:5-26:5"
-      ]
-    },
-    {
-      "at": "27:7",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:27:7-27:7"
-      ]
-    },
-    {
-      "at": "27:27",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:27:27-27:27"
-      ]
-    },
-    {
-      "at": "28:7",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:28:7-28:7"
-      ]
-    },
-    {
-      "at": "28:28",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:28:28-28:28"
-      ]
-    },
-    {
-      "at": "32:3",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:32:3-32:3"
-      ]
-    },
-    {
-      "at": "33:5",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:33:5-33:5"
-      ]
-    },
-    {
-      "at": "33:20",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:33:20-33:20"
-      ]
-    },
-    {
-      "at": "34:5",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:34:5-34:5"
-      ]
-    },
-    {
-      "at": "34:20",
-      "definition": [
-        "docs/02-overview-azure/step-02-dependencies/vnet/terragrunt.hcl:34:20-34:20"
       ]
     }
   ],

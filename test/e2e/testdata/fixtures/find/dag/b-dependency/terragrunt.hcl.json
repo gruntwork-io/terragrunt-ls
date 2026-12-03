@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "find/dag/b-dependency/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -13,18 +10,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "2:5",
-      "definition": [
-        "find/dag/b-dependency/terragrunt.hcl:2:5-2:5"
-      ]
-    },
-    {
-      "at": "2:15",
-      "definition": [
-        "find/dag/b-dependency/terragrunt.hcl:2:15-2:15"
       ]
     }
   ],

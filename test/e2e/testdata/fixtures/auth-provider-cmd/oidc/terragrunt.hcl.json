@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "auth-provider-cmd/oidc/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,19 +21,13 @@
         ]
       },
       "at": "2:5",
-      "definition": [
-        "auth-provider-cmd/oidc/terragrunt.hcl:2:5-2:5"
-      ],
       "references": [
         "auth-provider-cmd/oidc/terragrunt.hcl:2:5-2:15"
       ]
     },
     {
       "at": "2:18",
-      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)",
-      "definition": [
-        "auth-provider-cmd/oidc/terragrunt.hcl:2:18-2:18"
-      ]
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)"
     }
   ],
   "formats": true

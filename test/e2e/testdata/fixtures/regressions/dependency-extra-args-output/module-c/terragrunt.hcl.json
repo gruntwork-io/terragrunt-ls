@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -32,100 +23,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:47",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:3:47-3:47"
-      ]
-    },
-    {
-      "at": "3:53",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:3:53-3:53"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:47",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:47-4:47"
-      ]
-    },
-    {
-      "at": "4:55",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:55-4:55"
-      ]
-    },
-    {
-      "at": "4:67",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:67-4:67"
-      ]
-    },
-    {
-      "at": "4:75",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:75-4:75"
-      ]
-    },
-    {
-      "at": "4:85",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:4:85-4:85"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "7:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:8",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:8:8-8:8"
-      ]
-    },
-    {
-      "at": "8:19",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:8:19-8:19"
-      ]
-    },
-    {
-      "at": "8:28",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:8:28-8:28"
-      ]
-    },
-    {
-      "at": "8:36",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-c/terragrunt.hcl:8:36-8:36"
       ]
     }
   ],

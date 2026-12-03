@@ -2,63 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "strcontains/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "strcontains/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:8",
-      "definition": [
-        "strcontains/terragrunt.hcl:2:8-2:8"
-      ]
-    },
-    {
-      "at": "2:21",
-      "definition": [
-        "strcontains/terragrunt.hcl:2:21-2:21"
-      ]
-    },
-    {
-      "at": "2:36",
-      "definition": [
-        "strcontains/terragrunt.hcl:2:36-2:36"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "strcontains/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:8",
-      "definition": [
-        "strcontains/terragrunt.hcl:3:8-3:8"
-      ]
-    },
-    {
-      "at": "3:21",
-      "definition": [
-        "strcontains/terragrunt.hcl:3:21-3:21"
-      ]
-    },
-    {
-      "at": "3:36",
-      "definition": [
-        "strcontains/terragrunt.hcl:3:36-3:36"
       ]
     }
   ],

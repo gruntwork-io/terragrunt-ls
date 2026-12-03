@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,26 +18,17 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "filter/mark-as-read/unit-empty/terragrunt.hcl:2:3-2:9"
       ]
     },
     {
       "at": "2:12",
-      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:2:12-2:12"
-      ]
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
     },
     {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -48,18 +36,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "filter/mark-as-read/unit-empty/terragrunt.hcl:6:13-6:13"
       ]
     }
   ],

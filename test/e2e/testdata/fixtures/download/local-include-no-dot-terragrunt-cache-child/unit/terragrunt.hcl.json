@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -40,10 +31,7 @@
     },
     {
       "at": "7:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "7:2",
@@ -54,40 +42,13 @@
       ]
     },
     {
-      "at": "8:3",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:29",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:8:29-8:29"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "11:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:17",
-      "definition": [
-        "download/local-include-no-dot-terragrunt-cache-child/unit/terragrunt.hcl:12:17-12:17"
       ]
     }
   ],

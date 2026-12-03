@@ -14,6 +14,10 @@ var (
 	ErrOutOfRange = errors.New("range out of bounds")
 	// ErrEmptyHover is a hover with no text.
 	ErrEmptyHover = errors.New("empty hover")
+	// ErrDefinitionAtCursor is a definition whose range is empty and starts at
+	// the position of the request, in the requested file. The server answers
+	// null when there is no definition, which lets the editor say so.
+	ErrDefinitionAtCursor = errors.New("definition at the cursor")
 	// ErrRename is a rename edit that does not replace the name prepareRename
 	// accepted with [RenameTo], or a rename that leaves that name unchanged.
 	ErrRename = errors.New("bad rename edit")

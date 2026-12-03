@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "get-output/localstate/live/root.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
@@ -14,54 +11,12 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "get-output/localstate/live/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "get-output/localstate/live/root.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "get-output/localstate/live/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "get-output/localstate/live/root.hcl:4:5-4:5"
-      ]
-    },
-    {
       "at": "4:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "get-output/localstate/live/root.hcl:4:15-4:15"
-      ]
-    },
-    {
-      "at": "4:36",
-      "definition": [
-        "get-output/localstate/live/root.hcl:4:36-4:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "4:39",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "get-output/localstate/live/root.hcl:4:39-4:39"
-      ]
-    },
-    {
-      "at": "4:66",
-      "definition": [
-        "get-output/localstate/live/root.hcl:4:66-4:66"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

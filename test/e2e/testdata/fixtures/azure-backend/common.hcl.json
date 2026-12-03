@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
-      "definition": [
-        "azure-backend/common.hcl:1:1-1:1"
-      ]
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
     },
     {
       "at": "1:2",
@@ -17,29 +14,8 @@
       ]
     },
     {
-      "at": "1:10",
-      "definition": [
-        "azure-backend/common.hcl:1:10-1:10"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "azure-backend/common.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "azure-backend/common.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
-      "definition": [
-        "azure-backend/common.hcl:5:1-5:1"
-      ]
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
     },
     {
       "at": "5:2",
@@ -48,29 +24,8 @@
       ]
     },
     {
-      "at": "5:10",
-      "definition": [
-        "azure-backend/common.hcl:5:10-5:10"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "azure-backend/common.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "azure-backend/common.hcl:6:13-6:13"
-      ]
-    },
-    {
       "at": "9:1",
-      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)",
-      "definition": [
-        "azure-backend/common.hcl:9:1-9:1"
-      ]
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
     },
     {
       "at": "9:2",
@@ -79,23 +34,8 @@
       ]
     },
     {
-      "at": "9:10",
-      "definition": [
-        "azure-backend/common.hcl:9:10-9:10"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "azure-backend/common.hcl:10:3-10:3"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "azure-backend/common.hcl:13:1-13:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "13:2",
@@ -104,233 +44,8 @@
       ]
     },
     {
-      "at": "14:3",
-      "definition": [
-        "azure-backend/common.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:14",
-      "definition": [
-        "azure-backend/common.hcl:14:14-14:14"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "azure-backend/common.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "17:5",
-      "definition": [
-        "azure-backend/common.hcl:17:5-17:5"
-      ]
-    },
-    {
-      "at": "17:31",
-      "definition": [
-        "azure-backend/common.hcl:17:31-17:31"
-      ]
-    },
-    {
-      "at": "17:39",
-      "definition": [
-        "azure-backend/common.hcl:17:39-17:39"
-      ]
-    },
-    {
-      "at": "17:50",
-      "definition": [
-        "azure-backend/common.hcl:17:50-17:50"
-      ]
-    },
-    {
       "at": "17:58",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "azure-backend/common.hcl:17:58-17:58"
-      ]
-    },
-    {
-      "at": "17:85",
-      "definition": [
-        "azure-backend/common.hcl:17:85-17:85"
-      ]
-    },
-    {
-      "at": "18:5",
-      "definition": [
-        "azure-backend/common.hcl:18:5-18:5"
-      ]
-    },
-    {
-      "at": "18:29",
-      "definition": [
-        "azure-backend/common.hcl:18:29-18:29"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "azure-backend/common.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:29",
-      "definition": [
-        "azure-backend/common.hcl:19:29-19:29"
-      ]
-    },
-    {
-      "at": "20:5",
-      "definition": [
-        "azure-backend/common.hcl:20:5-20:5"
-      ]
-    },
-    {
-      "at": "20:29",
-      "definition": [
-        "azure-backend/common.hcl:20:29-20:29"
-      ]
-    },
-    {
-      "at": "21:5",
-      "definition": [
-        "azure-backend/common.hcl:21:5-21:5"
-      ]
-    },
-    {
-      "at": "21:29",
-      "definition": [
-        "azure-backend/common.hcl:21:29-21:29"
-      ]
-    },
-    {
-      "at": "26:5",
-      "definition": [
-        "azure-backend/common.hcl:26:5-26:5"
-      ]
-    },
-    {
-      "at": "26:33",
-      "definition": [
-        "azure-backend/common.hcl:26:33-26:33"
-      ]
-    },
-    {
-      "at": "27:5",
-      "definition": [
-        "azure-backend/common.hcl:27:5-27:5"
-      ]
-    },
-    {
-      "at": "27:33",
-      "definition": [
-        "azure-backend/common.hcl:27:33-27:33"
-      ]
-    },
-    {
-      "at": "28:5",
-      "definition": [
-        "azure-backend/common.hcl:28:5-28:5"
-      ]
-    },
-    {
-      "at": "28:33",
-      "definition": [
-        "azure-backend/common.hcl:28:33-28:33"
-      ]
-    },
-    {
-      "at": "29:5",
-      "definition": [
-        "azure-backend/common.hcl:29:5-29:5"
-      ]
-    },
-    {
-      "at": "29:33",
-      "definition": [
-        "azure-backend/common.hcl:29:33-29:33"
-      ]
-    },
-    {
-      "at": "30:5",
-      "definition": [
-        "azure-backend/common.hcl:30:5-30:5"
-      ]
-    },
-    {
-      "at": "30:33",
-      "definition": [
-        "azure-backend/common.hcl:30:33-30:33"
-      ]
-    },
-    {
-      "at": "32:5",
-      "definition": [
-        "azure-backend/common.hcl:32:5-32:5"
-      ]
-    },
-    {
-      "at": "32:34",
-      "definition": [
-        "azure-backend/common.hcl:32:34-32:34"
-      ]
-    },
-    {
-      "at": "32:42",
-      "definition": [
-        "azure-backend/common.hcl:32:42-32:42"
-      ]
-    },
-    {
-      "at": "32:61",
-      "definition": [
-        "azure-backend/common.hcl:32:61-32:61"
-      ]
-    },
-    {
-      "at": "33:5",
-      "definition": [
-        "azure-backend/common.hcl:33:5-33:5"
-      ]
-    },
-    {
-      "at": "33:34",
-      "definition": [
-        "azure-backend/common.hcl:33:34-33:34"
-      ]
-    },
-    {
-      "at": "33:42",
-      "definition": [
-        "azure-backend/common.hcl:33:42-33:42"
-      ]
-    },
-    {
-      "at": "33:61",
-      "definition": [
-        "azure-backend/common.hcl:33:61-33:61"
-      ]
-    },
-    {
-      "at": "34:5",
-      "definition": [
-        "azure-backend/common.hcl:34:5-34:5"
-      ]
-    },
-    {
-      "at": "36:5",
-      "definition": [
-        "azure-backend/common.hcl:36:5-36:5"
-      ]
-    },
-    {
-      "at": "36:29",
-      "definition": [
-        "azure-backend/common.hcl:36:29-36:29"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

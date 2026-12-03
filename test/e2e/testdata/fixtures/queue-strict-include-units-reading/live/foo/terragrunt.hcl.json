@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,23 +13,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "5:2",
@@ -48,25 +30,13 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:3-6:3"
-      ],
       "references": [
         "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:3-6:16"
       ]
     },
     {
       "at": "6:19",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:19-6:19"
-      ]
-    },
-    {
-      "at": "6:43",
-      "definition": [
-        "queue-strict-include-units-reading/live/foo/terragrunt.hcl:6:43-6:43"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     }
   ],
   "formats": false

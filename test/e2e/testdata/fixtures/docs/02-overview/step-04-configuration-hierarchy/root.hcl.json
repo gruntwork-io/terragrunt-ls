@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "28:1-29:13 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:2:3-2:3"
-      ],
       "references": [
         "docs/02-overview/step-04-configuration-hierarchy/root.hcl:2:3-2:13",
         "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:45-3:55"
@@ -35,16 +26,7 @@
     },
     {
       "at": "2:16",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:2:16-2:16"
-      ]
-    },
-    {
-      "at": "2:40",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:2:40-2:40"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -55,9 +37,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:3-3:3"
-      ],
       "references": [
         "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:3-3:9",
         "docs/02-overview/step-04-configuration-hierarchy/root.hcl:29:21-29:27"
@@ -65,10 +44,7 @@
     },
     {
       "at": "3:16",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:16-3:16"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "rename": {
@@ -105,46 +81,13 @@
       ]
     },
     {
-      "at": "3:57",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:57-3:57"
-      ]
-    },
-    {
-      "at": "3:64",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:3:64-3:64"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:6:1-6:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "6:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:14",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:7:14-7:14"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:9:3-9:3"
       ]
     },
     {
@@ -154,149 +97,17 @@
       ]
     },
     {
-      "at": "10:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:18",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:10:18-10:18"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:18",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:11:18-11:18"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:15",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:15:15-15:15"
-      ]
-    },
-    {
-      "at": "17:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:17:5-17:5"
-      ]
-    },
-    {
       "at": "17:25",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:17:25-17:25"
-      ]
-    },
-    {
-      "at": "17:52",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:17:52-17:52"
-      ]
-    },
-    {
-      "at": "18:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:18:5-18:5"
-      ]
-    },
-    {
-      "at": "18:23",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:18:23-18:23"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:22",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:19:22-19:22"
-      ]
-    },
-    {
-      "at": "20:5",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:20:5-20:5"
-      ]
-    },
-    {
-      "at": "20:23",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:20:23-20:23"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     },
     {
       "at": "24:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:24:1-24:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "24:2",
       "completion": [
         "generate"
-      ]
-    },
-    {
-      "at": "24:11",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:24:11-24:11"
-      ]
-    },
-    {
-      "at": "25:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:25:3-25:3"
-      ]
-    },
-    {
-      "at": "25:11",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:25:11-25:11"
-      ]
-    },
-    {
-      "at": "26:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:26:3-26:3"
-      ]
-    },
-    {
-      "at": "26:16",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:26:16-26:16"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "docs/02-overview/step-04-configuration-hierarchy/root.hcl:27:3-27:3"
       ]
     },
     {

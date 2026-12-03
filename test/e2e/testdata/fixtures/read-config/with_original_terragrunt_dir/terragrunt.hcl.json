@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -23,9 +20,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "read-config/with_original_terragrunt_dir/terragrunt.hcl:2:3-2:6",
         "read-config/with_original_terragrunt_dir/terragrunt.hcl:10:35-10:38",
@@ -34,34 +28,16 @@
     },
     {
       "at": "2:9",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:2:9-2:9"
-      ]
-    },
-    {
-      "at": "2:33",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:2:33-2:33"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "5:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "5:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:5:13-5:13"
       ]
     },
     {
@@ -78,21 +54,12 @@
     },
     {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:10:3-10:3"
       ]
     },
     {
@@ -134,24 +101,6 @@
       ]
     },
     {
-      "at": "10:39",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:10:39-10:39"
-      ]
-    },
-    {
-      "at": "10:46",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:10:46-10:46"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
       "rename": {
         "range": "11:35-11:38",
         "edits": [
@@ -187,138 +136,6 @@
         "read-config/with_original_terragrunt_dir/terragrunt.hcl:2:3-2:6",
         "read-config/with_original_terragrunt_dir/terragrunt.hcl:10:35-10:38",
         "read-config/with_original_terragrunt_dir/terragrunt.hcl:11:35-11:38"
-      ]
-    },
-    {
-      "at": "11:39",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:11:39-11:39"
-      ]
-    },
-    {
-      "at": "11:46",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:11:46-11:46"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:33",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:13:33-13:33"
-      ]
-    },
-    {
-      "at": "13:44",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:13:44-13:44"
-      ]
-    },
-    {
-      "at": "13:48",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:13:48-13:48"
-      ]
-    },
-    {
-      "at": "13:56",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:13:56-13:56"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:33",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:14:33-14:33"
-      ]
-    },
-    {
-      "at": "14:44",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:14:44-14:44"
-      ]
-    },
-    {
-      "at": "14:48",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:14:48-14:48"
-      ]
-    },
-    {
-      "at": "14:56",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:14:56-14:56"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:37",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:16:37-16:37"
-      ]
-    },
-    {
-      "at": "16:48",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:16:48-16:48"
-      ]
-    },
-    {
-      "at": "16:52",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:16:52-16:52"
-      ]
-    },
-    {
-      "at": "16:60",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:16:60-16:60"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:37",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:17:37-17:37"
-      ]
-    },
-    {
-      "at": "17:48",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:17:48-17:48"
-      ]
-    },
-    {
-      "at": "17:52",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:17:52-17:52"
-      ]
-    },
-    {
-      "at": "17:60",
-      "definition": [
-        "read-config/with_original_terragrunt_dir/terragrunt.hcl:17:60-17:60"
       ]
     }
   ],

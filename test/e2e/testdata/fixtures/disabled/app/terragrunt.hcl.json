@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "disabled/app/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "disabled/app/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -32,40 +23,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "4:6",
-      "definition": [
-        "disabled/app/terragrunt.hcl:4:6-4:6"
-      ]
-    },
-    {
-      "at": "4:18",
-      "definition": [
-        "disabled/app/terragrunt.hcl:4:18-4:18"
-      ]
-    },
-    {
       "at": "8:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "disabled/app/terragrunt.hcl:8:1-8:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "8:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "disabled/app/terragrunt.hcl:8:13-8:13"
       ]
     },
     {
@@ -81,52 +45,13 @@
       ]
     },
     {
-      "at": "10:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:17",
-      "definition": [
-        "disabled/app/terragrunt.hcl:10:17-10:17"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "13:6",
-      "definition": [
-        "disabled/app/terragrunt.hcl:13:6-13:6"
-      ]
-    },
-    {
-      "at": "13:18",
-      "definition": [
-        "disabled/app/terragrunt.hcl:13:18-13:18"
-      ]
-    },
-    {
       "at": "17:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "disabled/app/terragrunt.hcl:17:1-17:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "17:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "17:13",
-      "definition": [
-        "disabled/app/terragrunt.hcl:17:13-17:13"
       ]
     },
     {
@@ -142,76 +67,13 @@
       ]
     },
     {
-      "at": "19:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
-      "at": "19:17",
-      "definition": [
-        "disabled/app/terragrunt.hcl:19:17-19:17"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
-      "at": "22:6",
-      "definition": [
-        "disabled/app/terragrunt.hcl:22:6-22:6"
-      ]
-    },
-    {
-      "at": "22:18",
-      "definition": [
-        "disabled/app/terragrunt.hcl:22:18-22:18"
-      ]
-    },
-    {
       "at": "26:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "disabled/app/terragrunt.hcl:26:1-26:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "26:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "26:13",
-      "definition": [
-        "disabled/app/terragrunt.hcl:26:13-26:13"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:27:3-27:3"
-      ]
-    },
-    {
-      "at": "27:18",
-      "definition": [
-        "disabled/app/terragrunt.hcl:27:18-27:18"
-      ]
-    },
-    {
-      "at": "28:3",
-      "definition": [
-        "disabled/app/terragrunt.hcl:28:3-28:3"
-      ]
-    },
-    {
-      "at": "28:17",
-      "definition": [
-        "disabled/app/terragrunt.hcl:28:17-28:17"
       ]
     }
   ],

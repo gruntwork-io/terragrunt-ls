@@ -3,19 +3,5 @@
     "2:1-2:2 error [HCL] Argument or block definition required: An argument or block definition is required here.",
     "2:1-2:2 error [HCL] Invalid character: This character is not used within the language."
   ],
-  "probes": [
-    {
-      "at": "2:2",
-      "definition": [
-        "hcl-filter/validate/syntax-error/invalid-char/terragrunt.hcl:2:2-2:2"
-      ]
-    },
-    {
-      "at": "2:9",
-      "definition": [
-        "hcl-filter/validate/syntax-error/invalid-char/terragrunt.hcl:2:9-2:9"
-      ]
-    }
-  ],
   "formats": true
 }

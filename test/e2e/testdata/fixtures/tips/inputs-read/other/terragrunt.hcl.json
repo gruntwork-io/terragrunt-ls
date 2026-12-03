@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,49 +19,19 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "tips/inputs-read/other/terragrunt.hcl:2:3-2:9",
         "tips/inputs-read/other/terragrunt.hcl:6:19-6:25"
       ]
     },
     {
-      "at": "2:12",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:2:12-2:12"
-      ]
-    },
-    {
-      "at": "2:23",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:2:23-2:23"
-      ]
-    },
-    {
-      "at": "2:29",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:2:29-2:29"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:6:3-6:3"
       ]
     },
     {
@@ -99,12 +66,6 @@
       "references": [
         "tips/inputs-read/other/terragrunt.hcl:2:3-2:9",
         "tips/inputs-read/other/terragrunt.hcl:6:19-6:25"
-      ]
-    },
-    {
-      "at": "6:26",
-      "definition": [
-        "tips/inputs-read/other/terragrunt.hcl:6:26-6:26"
       ]
     }
   ],

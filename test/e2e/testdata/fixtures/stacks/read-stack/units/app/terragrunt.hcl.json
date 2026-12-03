@@ -1,15 +1,12 @@
 {
   "diagnostics": [
-    "2:42-2:56 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
+    "2:16-2:39 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/live/terragrunt.stack.hcl\".",
     "3:17-3:40 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/stacks/read-stack/units/app/terragrunt.values.hcl\"."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -31,9 +28,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "stacks/read-stack/units/app/terragrunt.hcl:2:3-2:13",
         "stacks/read-stack/units/app/terragrunt.hcl:7:31-7:41",
@@ -46,23 +40,11 @@
     },
     {
       "at": "2:16",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:2:16-2:16"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:42",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:2:42-2:42"
-      ]
-    },
-    {
-      "at": "2:58",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:2:58-2:58"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
       "rename": {
@@ -75,9 +57,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "stacks/read-stack/units/app/terragrunt.hcl:3:3-3:14",
         "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
@@ -87,34 +66,16 @@
     },
     {
       "at": "3:17",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:3:17-3:17"
-      ]
-    },
-    {
-      "at": "3:41",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:3:41-3:41"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:7:3-7:3"
       ]
     },
     {
@@ -172,24 +133,6 @@
       ]
     },
     {
-      "at": "7:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:7:42-7:42"
-      ]
-    },
-    {
-      "at": "7:48",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:7:48-7:48"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
       "rename": {
         "range": "8:31-8:41",
         "edits": [
@@ -241,30 +184,6 @@
         "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
         "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
         "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
-      ]
-    },
-    {
-      "at": "8:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:8:42-8:42"
-      ]
-    },
-    {
-      "at": "8:47",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:8:47-8:47"
-      ]
-    },
-    {
-      "at": "8:56",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:8:56-8:56"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:9:3-9:3"
       ]
     },
     {
@@ -322,30 +241,6 @@
       ]
     },
     {
-      "at": "9:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:9:42-9:42"
-      ]
-    },
-    {
-      "at": "9:47",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:9:47-9:47"
-      ]
-    },
-    {
-      "at": "9:56",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:9:56-9:56"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
       "rename": {
         "range": "10:31-10:41",
         "edits": [
@@ -397,36 +292,6 @@
         "stacks/read-stack/units/app/terragrunt.hcl:10:31-10:41",
         "stacks/read-stack/units/app/terragrunt.hcl:11:31-11:41",
         "stacks/read-stack/units/app/terragrunt.hcl:12:31-12:41"
-      ]
-    },
-    {
-      "at": "10:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:10:42-10:42"
-      ]
-    },
-    {
-      "at": "10:47",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:10:47-10:47"
-      ]
-    },
-    {
-      "at": "10:56",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:10:56-10:56"
-      ]
-    },
-    {
-      "at": "10:63",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:10:63-10:63"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:11:3-11:3"
       ]
     },
     {
@@ -484,30 +349,6 @@
       ]
     },
     {
-      "at": "11:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:11:42-11:42"
-      ]
-    },
-    {
-      "at": "11:48",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:11:48-11:48"
-      ]
-    },
-    {
-      "at": "11:52",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:11:52-11:52"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
       "rename": {
         "range": "12:31-12:41",
         "edits": [
@@ -562,36 +403,6 @@
       ]
     },
     {
-      "at": "12:42",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:12:42-12:42"
-      ]
-    },
-    {
-      "at": "12:48",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:12:48-12:48"
-      ]
-    },
-    {
-      "at": "12:52",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:12:52-12:52"
-      ]
-    },
-    {
-      "at": "12:59",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:12:59-12:59"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
       "rename": {
         "range": "13:34-13:45",
         "edits": [
@@ -631,18 +442,6 @@
         "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
         "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
         "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
-      ]
-    },
-    {
-      "at": "13:46",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:13:46-13:46"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:14:3-14:3"
       ]
     },
     {
@@ -688,18 +487,6 @@
       ]
     },
     {
-      "at": "14:43",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:14:43-14:43"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
       "rename": {
         "range": "15:31-15:42",
         "edits": [
@@ -739,12 +526,6 @@
         "stacks/read-stack/units/app/terragrunt.hcl:13:34-13:45",
         "stacks/read-stack/units/app/terragrunt.hcl:14:31-14:42",
         "stacks/read-stack/units/app/terragrunt.hcl:15:31-15:42"
-      ]
-    },
-    {
-      "at": "15:43",
-      "definition": [
-        "stacks/read-stack/units/app/terragrunt.hcl:15:43-15:43"
       ]
     }
   ],

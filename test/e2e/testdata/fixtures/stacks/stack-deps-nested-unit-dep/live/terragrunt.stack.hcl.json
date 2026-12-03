@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "5:15-5:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
-    "5:15-5:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "4:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:4:1-4:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "4:2",
@@ -18,41 +11,8 @@
       ]
     },
     {
-      "at": "4:8",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:4:8-4:8"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
       "at": "5:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:5:15-5:15"
-      ]
-    },
-    {
-      "at": "5:31",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:5:31-5:31"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "stacks/stack-deps-nested-unit-dep/live/terragrunt.stack.hcl:6:13-6:13"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     }
   ],
   "formats": false

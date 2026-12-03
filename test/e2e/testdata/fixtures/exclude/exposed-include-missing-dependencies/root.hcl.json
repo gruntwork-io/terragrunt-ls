@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,25 +18,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:2:3-2:3"
-      ],
       "references": [
         "exclude/exposed-include-missing-dependencies/root.hcl:2:3-2:7"
       ]
     },
     {
-      "at": "2:10",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:2:10-2:10"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:5:1-5:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "5:2",
@@ -48,23 +33,8 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "6:36",
-      "definition": [
-        "exclude/exposed-include-missing-dependencies/root.hcl:6:36-6:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

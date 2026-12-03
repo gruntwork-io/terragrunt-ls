@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,49 +22,22 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "include-parent/dependency/terragrunt.hcl:2:3-2:13"
       ]
     },
     {
       "at": "2:16",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:2:16-2:16"
-      ]
-    },
-    {
-      "at": "2:25",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:2:25-2:25"
-      ]
-    },
-    {
-      "at": "2:33",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:2:33-2:33"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     },
     {
       "at": "5:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "5:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "include-parent/dependency/terragrunt.hcl:5:10-5:10"
       ]
     },
     {

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
@@ -14,41 +11,17 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:34",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:2:34-2:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "5:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:5:10-5:10"
       ]
     },
     {
@@ -84,21 +57,12 @@
     },
     {
       "at": "10:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "10:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "10:10",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:10:10-10:10"
       ]
     },
     {
@@ -134,10 +98,7 @@
     },
     {
       "at": "21:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:21:1-21:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "21:2",
@@ -146,47 +107,8 @@
       ]
     },
     {
-      "at": "21:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:21:13-21:13"
-      ]
-    },
-    {
-      "at": "22:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:22:3-22:3"
-      ]
-    },
-    {
-      "at": "22:18",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:22:18-22:18"
-      ]
-    },
-    {
-      "at": "23:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:23:3-23:3"
-      ]
-    },
-    {
-      "at": "24:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:24:5-24:5"
-      ]
-    },
-    {
-      "at": "24:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:24:13-24:13"
-      ]
-    },
-    {
       "at": "28:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:28:1-28:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "28:2",
@@ -195,47 +117,8 @@
       ]
     },
     {
-      "at": "28:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:28:13-28:13"
-      ]
-    },
-    {
-      "at": "29:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:29:3-29:3"
-      ]
-    },
-    {
-      "at": "29:18",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:29:18-29:18"
-      ]
-    },
-    {
-      "at": "30:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:30:3-30:3"
-      ]
-    },
-    {
-      "at": "31:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:31:5-31:5"
-      ]
-    },
-    {
-      "at": "31:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:31:13-31:13"
-      ]
-    },
-    {
       "at": "35:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:35:1-35:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "35:2",
@@ -244,47 +127,8 @@
       ]
     },
     {
-      "at": "35:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:35:13-35:13"
-      ]
-    },
-    {
-      "at": "36:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:36:3-36:3"
-      ]
-    },
-    {
-      "at": "36:18",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:36:18-36:18"
-      ]
-    },
-    {
-      "at": "37:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:37:3-37:3"
-      ]
-    },
-    {
-      "at": "38:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:38:5-38:5"
-      ]
-    },
-    {
-      "at": "38:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:38:13-38:13"
-      ]
-    },
-    {
       "at": "42:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:42:1-42:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "42:2",
@@ -293,47 +137,8 @@
       ]
     },
     {
-      "at": "42:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:42:13-42:13"
-      ]
-    },
-    {
-      "at": "43:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:43:3-43:3"
-      ]
-    },
-    {
-      "at": "43:18",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:43:18-43:18"
-      ]
-    },
-    {
-      "at": "44:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:44:3-44:3"
-      ]
-    },
-    {
-      "at": "45:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:45:5-45:5"
-      ]
-    },
-    {
-      "at": "45:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:45:13-45:13"
-      ]
-    },
-    {
       "at": "49:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:49:1-49:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "49:2",
@@ -344,197 +149,17 @@
       ]
     },
     {
-      "at": "50:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:50:3-50:3"
-      ]
-    },
-    {
       "at": "50:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:50:15-50:15"
-      ]
-    },
-    {
-      "at": "50:36",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:50:36-50:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "53:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:53:1-53:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "53:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "54:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:3-54:3"
-      ]
-    },
-    {
-      "at": "54:13",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:13-54:13"
-      ]
-    },
-    {
-      "at": "54:21",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:21-54:21"
-      ]
-    },
-    {
-      "at": "54:38",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:38-54:38"
-      ]
-    },
-    {
-      "at": "54:45",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:45-54:45"
-      ]
-    },
-    {
-      "at": "54:57",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:57-54:57"
-      ]
-    },
-    {
-      "at": "54:60",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:60-54:60"
-      ]
-    },
-    {
-      "at": "54:68",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:68-54:68"
-      ]
-    },
-    {
-      "at": "54:77",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:77-54:77"
-      ]
-    },
-    {
-      "at": "54:84",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:54:84-54:84"
-      ]
-    },
-    {
-      "at": "56:3",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:56:3-56:3"
-      ]
-    },
-    {
-      "at": "57:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:57:5-57:5"
-      ]
-    },
-    {
-      "at": "57:16",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:57:16-57:16"
-      ]
-    },
-    {
-      "at": "57:35",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:57:35-57:35"
-      ]
-    },
-    {
-      "at": "57:43",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:57:43-57:43"
-      ]
-    },
-    {
-      "at": "58:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:58:5-58:5"
-      ]
-    },
-    {
-      "at": "58:16",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:58:16-58:16"
-      ]
-    },
-    {
-      "at": "58:35",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:58:35-58:35"
-      ]
-    },
-    {
-      "at": "58:43",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:58:43-58:43"
-      ]
-    },
-    {
-      "at": "59:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:59:5-59:5"
-      ]
-    },
-    {
-      "at": "59:16",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:59:16-59:16"
-      ]
-    },
-    {
-      "at": "59:35",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:59:35-59:35"
-      ]
-    },
-    {
-      "at": "59:43",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:59:43-59:43"
-      ]
-    },
-    {
-      "at": "60:5",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:60:5-60:5"
-      ]
-    },
-    {
-      "at": "60:16",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:60:16-60:16"
-      ]
-    },
-    {
-      "at": "60:35",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:60:35-60:35"
-      ]
-    },
-    {
-      "at": "60:43",
-      "definition": [
-        "regressions/benchmark-parsing-includes/production/deployment-group-1/webserver/terragrunt.hcl:60:43-60:43"
       ]
     }
   ],

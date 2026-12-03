@@ -2,81 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "s3-errors/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "s3-errors/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "s3-errors/terragrunt.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "s3-errors/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "s3-errors/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:15",
-      "definition": [
-        "s3-errors/terragrunt.hcl:4:15-4:15"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "s3-errors/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:15",
-      "definition": [
-        "s3-errors/terragrunt.hcl:5:15-5:15"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "s3-errors/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:12",
-      "definition": [
-        "s3-errors/terragrunt.hcl:6:12-6:12"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "s3-errors/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:15",
-      "definition": [
-        "s3-errors/terragrunt.hcl:7:15-7:15"
       ]
     }
   ],

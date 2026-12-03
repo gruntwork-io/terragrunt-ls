@@ -1,38 +1,16 @@
 {
   "diagnostics": [
-    "3:14-3:15 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
     "4:28-4:47 error [HCL] Error in function call: Call to function \"get_aws_account_id\" failed: operation error STS: GetCallerIdentity, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:3:3-3:3"
       ]
     },
     {
@@ -42,102 +20,12 @@
       ]
     },
     {
-      "at": "4:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:18",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:4:18-4:18"
-      ]
-    },
-    {
       "at": "4:28",
-      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:4:28-4:28"
-      ]
-    },
-    {
-      "at": "4:49",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:4:49-4:49"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:18",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:5:18-5:18"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:16",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:8:16-8:16"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:9:5-9:5"
-      ]
+      "hover": "Returns the ID of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_id/)"
     },
     {
       "at": "9:18",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:9:18-9:18"
-      ]
-    },
-    {
-      "at": "9:45",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:9:45-9:45"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:16",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:10:16-10:16"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:15",
-      "definition": [
-        "auth-provider-cmd/remote-state-w-oidc/terragrunt.hcl:11:15-11:15"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "modules/json-module-b/root.hcl:2:1-2:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "2:2",
@@ -14,60 +11,12 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "modules/json-module-b/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "modules/json-module-b/root.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "modules/json-module-b/root.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "modules/json-module-b/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:15",
-      "definition": [
-        "modules/json-module-b/root.hcl:5:15-5:15"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "modules/json-module-b/root.hcl:6:5-6:5"
-      ]
-    },
-    {
       "at": "6:14",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "modules/json-module-b/root.hcl:6:14-6:14"
-      ]
-    },
-    {
-      "at": "6:41",
-      "definition": [
-        "modules/json-module-b/root.hcl:6:41-6:41"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     },
     {
       "at": "9:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "modules/json-module-b/root.hcl:9:1-9:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "9:2",
@@ -75,18 +24,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "modules/json-module-b/root.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "modules/json-module-b/root.hcl:10:13-10:13"
       ]
     }
   ],

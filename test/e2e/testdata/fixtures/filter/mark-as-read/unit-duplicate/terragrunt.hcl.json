@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,25 +18,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "filter/mark-as-read/unit-duplicate/terragrunt.hcl:2:3-2:10"
       ]
     },
     {
       "at": "2:13",
-      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
-      "at": "2:27",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:2:27-2:27"
-      ]
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
     },
     {
       "rename": {
@@ -49,25 +34,13 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "filter/mark-as-read/unit-duplicate/terragrunt.hcl:3:3-3:10"
       ]
     },
     {
       "at": "3:13",
-      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:3:13-3:13"
-      ]
-    },
-    {
-      "at": "3:27",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:3:27-3:27"
-      ]
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
     },
     {
       "rename": {
@@ -77,32 +50,17 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "filter/mark-as-read/unit-duplicate/terragrunt.hcl:4:3-4:10"
       ]
     },
     {
       "at": "4:13",
-      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:4:13-4:13"
-      ]
-    },
-    {
-      "at": "4:27",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:4:27-4:27"
-      ]
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
     },
     {
       "at": "7:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "7:2",
@@ -110,18 +68,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "filter/mark-as-read/unit-duplicate/terragrunt.hcl:8:13-8:13"
       ]
     }
   ],

@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "17:1-18:10 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -19,23 +13,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "5:2",
@@ -44,23 +23,8 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:6:13-6:13"
-      ]
-    },
-    {
       "at": "9:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "9:2",
@@ -69,29 +33,8 @@
       ]
     },
     {
-      "at": "9:13",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:9:13-9:13"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:18",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:10:18-10:18"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "13:2",
@@ -100,118 +43,13 @@
       ]
     },
     {
-      "at": "13:11",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:13:11-13:11"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:16",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:14:16-14:16"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:16",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:15:16-15:16"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "18:12",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:18:12-18:12"
-      ]
-    },
-    {
-      "at": "18:23",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:18:23-18:23"
-      ]
-    },
-    {
-      "at": "18:29",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:18:29-18:29"
-      ]
-    },
-    {
-      "at": "18:37",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:18:37-18:37"
-      ]
-    },
-    {
-      "at": "18:45",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:18:45-18:45"
-      ]
-    },
-    {
       "at": "22:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:22:1-22:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "22:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "24:3",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:3-24:3"
-      ]
-    },
-    {
-      "at": "24:21",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:21-24:21"
-      ]
-    },
-    {
-      "at": "24:32",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:32-24:32"
-      ]
-    },
-    {
-      "at": "24:38",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:38-24:38"
-      ]
-    },
-    {
-      "at": "24:46",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:46-24:46"
-      ]
-    },
-    {
-      "at": "24:54",
-      "definition": [
-        "regressions/dependency-generate/testing/terragrunt.hcl:24:54-24:54"
       ]
     }
   ],

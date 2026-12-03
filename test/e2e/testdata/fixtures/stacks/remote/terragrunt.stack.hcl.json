@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,23 +11,8 @@
       ]
     },
     {
-      "at": "2:2",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:2:2-2:2"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "5:2",
@@ -39,100 +21,13 @@
       ]
     },
     {
-      "at": "5:7",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:5:7-5:7"
-      ]
-    },
-    {
-      "at": "6:2",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:6:2-6:2"
-      ]
-    },
-    {
-      "at": "6:12",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:6:12-6:12"
-      ]
-    },
-    {
-      "at": "6:78",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:6:78-6:78"
-      ]
-    },
-    {
-      "at": "6:84",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:6:84-6:84"
-      ]
-    },
-    {
-      "at": "7:2",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:7:2-7:2"
-      ]
-    },
-    {
-      "at": "7:12",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:7:12-7:12"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:10:1-10:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "10:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "10:7",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:10:7-10:7"
-      ]
-    },
-    {
-      "at": "11:2",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:11:2-11:2"
-      ]
-    },
-    {
-      "at": "11:12",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:11:12-11:12"
-      ]
-    },
-    {
-      "at": "11:78",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:11:78-11:78"
-      ]
-    },
-    {
-      "at": "11:84",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:11:84-11:84"
-      ]
-    },
-    {
-      "at": "12:2",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:12:2-12:2"
-      ]
-    },
-    {
-      "at": "12:12",
-      "definition": [
-        "stacks/remote/terragrunt.stack.hcl:12:12-12:12"
       ]
     }
   ],

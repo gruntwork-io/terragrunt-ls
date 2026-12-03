@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -64,75 +55,12 @@
     },
     {
       "at": "7:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "7:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:15",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:15-8:15"
-      ]
-    },
-    {
-      "at": "8:23",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:23-8:23"
-      ]
-    },
-    {
-      "at": "8:28",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:28-8:28"
-      ]
-    },
-    {
-      "at": "8:35",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:35-8:35"
-      ]
-    },
-    {
-      "at": "8:42",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:42-8:42"
-      ]
-    },
-    {
-      "at": "8:45",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:45-8:45"
-      ]
-    },
-    {
-      "at": "8:56",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:56-8:56"
-      ]
-    },
-    {
-      "at": "8:60",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:60-8:60"
-      ]
-    },
-    {
-      "at": "8:68",
-      "definition": [
-        "include-expose/with-dependency/child/terragrunt.hcl:8:68-8:68"
       ]
     }
   ],

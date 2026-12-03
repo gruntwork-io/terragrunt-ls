@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "3:1",
-      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:3:1-3:1"
-      ]
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
     },
     {
       "at": "3:2",
@@ -14,28 +11,13 @@
       ]
     },
     {
-      "at": "3:21",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:3:21-3:21"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "5:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:5:13-5:13"
       ]
     },
     {
@@ -52,45 +34,12 @@
     },
     {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:15",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:10:15-10:15"
-      ]
-    },
-    {
-      "at": "10:26",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:10:26-10:26"
-      ]
-    },
-    {
-      "at": "10:30",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:10:30-10:30"
-      ]
-    },
-    {
-      "at": "10:38",
-      "definition": [
-        "tf-path/dependency/app/terragrunt.hcl:10:38-10:38"
       ]
     }
   ],

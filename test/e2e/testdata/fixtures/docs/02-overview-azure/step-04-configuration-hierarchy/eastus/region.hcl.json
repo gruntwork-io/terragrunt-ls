@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/region.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,17 +18,8 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/region.hcl:2:3-2:3"
-      ],
       "references": [
         "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/region.hcl:2:3-2:9"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/region.hcl:2:13-2:13"
       ]
     }
   ],

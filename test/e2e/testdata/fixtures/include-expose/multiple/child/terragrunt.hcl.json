@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -52,21 +43,12 @@
     },
     {
       "at": "6:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "6:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "6:10",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:6:10-6:10"
       ]
     },
     {
@@ -102,10 +84,7 @@
     },
     {
       "at": "11:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "11:2",
@@ -122,85 +101,19 @@
         ]
       },
       "at": "12:3",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:3-12:3"
-      ],
       "references": [
         "include-expose/multiple/child/terragrunt.hcl:12:3-12:16",
         "include-expose/multiple/child/terragrunt.hcl:16:18-16:31"
       ]
     },
     {
-      "at": "12:22",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:22-12:22"
-      ]
-    },
-    {
-      "at": "12:30",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:30-12:30"
-      ]
-    },
-    {
-      "at": "12:35",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:35-12:35"
-      ]
-    },
-    {
-      "at": "12:42",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:42-12:42"
-      ]
-    },
-    {
-      "at": "12:49",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:49-12:49"
-      ]
-    },
-    {
-      "at": "12:52",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:52-12:52"
-      ]
-    },
-    {
-      "at": "12:60",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:60-12:60"
-      ]
-    },
-    {
-      "at": "12:64",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:64-12:64"
-      ]
-    },
-    {
-      "at": "12:71",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:12:71-12:71"
-      ]
-    },
-    {
       "at": "15:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:15:1-15:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "15:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "include-expose/multiple/child/terragrunt.hcl:16:3-16:3"
       ]
     },
     {

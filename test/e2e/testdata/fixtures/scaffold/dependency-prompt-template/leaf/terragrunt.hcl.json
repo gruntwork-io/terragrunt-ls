@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "2:2",
@@ -16,40 +13,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:3:13-3:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:19",
-      "definition": [
-        "scaffold/dependency-prompt-template/leaf/terragrunt.hcl:7:19-7:19"
       ]
     }
   ],

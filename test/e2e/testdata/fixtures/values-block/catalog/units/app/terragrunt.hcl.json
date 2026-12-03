@@ -1,123 +1,36 @@
 {
-  "diagnostics": [
-    "1:1-1:7 error [HCL] Missing required value \"name\": The unit at <fixtures>/values-block/catalog/units/app/terragrunt.hcl requires the value \"name\", declared on line 2 of its config, and nothing sets it."
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:1:1-1:1"
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "values"
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:2:3-2:3"
+      "at": "2:4",
+      "completion": [
+        "values"
       ]
     },
     {
-      "at": "2:10",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:2:10-2:10"
+      "at": "7:4",
+      "completion": [
+        "values"
       ]
     },
     {
-      "at": "3:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:19",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:3:19-3:19"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:20",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:4:20-4:20"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:10",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:7:10-7:10"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:15",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:8:15-8:15"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:10",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:12:10-12:10"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:13:5-13:5"
-      ]
-    },
-    {
-      "at": "13:15",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:13:15-13:15"
-      ]
-    },
-    {
-      "at": "13:19",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:13:19-13:19"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:14:5-14:5"
+      "at": "12:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "18:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:18:1-18:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "18:2",
@@ -126,57 +39,60 @@
       ]
     },
     {
-      "at": "19:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
       "at": "19:20",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```\n\nName of the app.",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:19:20-19:20"
+        "values-block/catalog/units/app/terragrunt.hcl:2:9-2:15"
       ]
     },
     {
       "at": "19:27",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```\n\nName of the app.",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:19:27-19:27"
-      ]
-    },
-    {
-      "at": "20:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:20:3-20:3"
+        "values-block/catalog/units/app/terragrunt.hcl:2:9-2:15"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
       ]
     },
     {
       "at": "20:20",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 1\n}\n```",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:20:20-20:20"
+        "values-block/catalog/units/app/terragrunt.hcl:7:9-7:25"
       ]
     },
     {
       "at": "20:27",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 1\n}\n```",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:20:27-20:27"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:21:3-21:3"
+        "values-block/catalog/units/app/terragrunt.hcl:7:9-7:25"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
       ]
     },
     {
       "at": "21:20",
+      "hover": "```hcl\nvalue \"tags\" {\n  type    = map(string)\n  default = {}\n}\n```",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:21:20-21:20"
+        "values-block/catalog/units/app/terragrunt.hcl:12:9-12:15"
       ]
     },
     {
       "at": "21:27",
+      "hover": "```hcl\nvalue \"tags\" {\n  type    = map(string)\n  default = {}\n}\n```",
       "definition": [
-        "values-block/catalog/units/app/terragrunt.hcl:21:27-21:27"
+        "values-block/catalog/units/app/terragrunt.hcl:12:9-12:15"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
       ]
     }
   ],

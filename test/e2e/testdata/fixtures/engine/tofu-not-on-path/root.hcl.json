@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:1:1-1:1"
-      ]
+      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)"
     },
     {
       "at": "1:2",
@@ -14,46 +11,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:5:1-5:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "5:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:14",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:6:14-6:14"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:7:3-7:3"
       ]
     },
     {
@@ -63,53 +27,8 @@
       ]
     },
     {
-      "at": "8:5",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:18",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:8:18-8:18"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:18",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:9:18-9:18"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "12:5",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:12:5-12:5"
-      ]
-    },
-    {
       "at": "12:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:12:15-12:15"
-      ]
-    },
-    {
-      "at": "12:36",
-      "definition": [
-        "engine/tofu-not-on-path/root.hcl:12:36-12:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

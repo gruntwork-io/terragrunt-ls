@@ -2,33 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "1:7",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:1:7-1:7"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:2:13-2:13"
       ]
     },
     {
@@ -44,64 +23,19 @@
       ]
     },
     {
-      "at": "5:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:5:13-5:13"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:8:13-8:13"
+      "at": "7:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "12:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:12:1-12:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "12:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "12:7",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:12:7-12:7"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:13:13-13:13"
       ]
     },
     {
@@ -117,94 +51,19 @@
       ]
     },
     {
-      "at": "16:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:16:13-16:13"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:18:3-18:3"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:19:13-19:13"
+      "at": "18:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "23:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:23:1-23:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "23:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "23:7",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:23:7-23:7"
-      ]
-    },
-    {
-      "at": "24:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:24:3-24:3"
-      ]
-    },
-    {
-      "at": "25:5",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:25:5-25:5"
-      ]
-    },
-    {
-      "at": "25:16",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:25:16-25:16"
-      ]
-    },
-    {
-      "at": "25:24",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:25:24-25:24"
-      ]
-    },
-    {
-      "at": "25:31",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:25:31-25:31"
-      ]
-    },
-    {
-      "at": "28:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:28:3-28:3"
-      ]
-    },
-    {
-      "at": "28:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:28:13-28:13"
       ]
     },
     {
@@ -220,57 +79,9 @@
       ]
     },
     {
-      "at": "31:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:31:3-31:3"
-      ]
-    },
-    {
-      "at": "31:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:31:13-31:13"
-      ]
-    },
-    {
-      "at": "31:21",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:31:21-31:21"
-      ]
-    },
-    {
-      "at": "31:26",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:31:26-31:26"
-      ]
-    },
-    {
-      "at": "33:3",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:33:3-33:3"
-      ]
-    },
-    {
-      "at": "34:5",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:34:5-34:5"
-      ]
-    },
-    {
-      "at": "34:13",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:34:13-34:13"
-      ]
-    },
-    {
-      "at": "34:21",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:34:21-34:21"
-      ]
-    },
-    {
-      "at": "34:26",
-      "definition": [
-        "stacks/enabled/live/terragrunt.stack.hcl:34:26-34:26"
+      "at": "33:4",
+      "completion": [
+        "values"
       ]
     }
   ],

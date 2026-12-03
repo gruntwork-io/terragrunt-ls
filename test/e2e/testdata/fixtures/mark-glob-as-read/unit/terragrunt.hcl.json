@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "mark-glob-as-read/unit/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,25 +18,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "mark-glob-as-read/unit/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "mark-glob-as-read/unit/terragrunt.hcl:2:3-2:11"
       ]
     },
     {
       "at": "2:14",
-      "hover": "Records every file that matches a glob as read by the unit and returns their absolute paths.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_glob_as_read/)",
-      "definition": [
-        "mark-glob-as-read/unit/terragrunt.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "2:33",
-      "definition": [
-        "mark-glob-as-read/unit/terragrunt.hcl:2:33-2:33"
-      ]
+      "hover": "Records every file that matches a glob as read by the unit and returns their absolute paths.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_glob_as_read/)"
     }
   ],
   "formats": false

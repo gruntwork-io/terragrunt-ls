@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -40,10 +31,7 @@
     },
     {
       "at": "5:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "5:2",
@@ -62,9 +50,6 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:6:3-6:3"
-      ],
       "references": [
         "path-variable/live/db/terragrunt.hcl:6:3-6:6",
         "path-variable/live/db/terragrunt.hcl:15:23-15:26",
@@ -74,23 +59,11 @@
     },
     {
       "at": "6:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:6:12-6:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "6:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:6:35-6:35"
-      ]
-    },
-    {
-      "at": "6:59",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:6:59-6:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -101,9 +74,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:7:3-7:3"
-      ],
       "references": [
         "path-variable/live/db/terragrunt.hcl:7:3-7:9",
         "path-variable/live/db/terragrunt.hcl:18:23-18:29"
@@ -111,30 +81,15 @@
     },
     {
       "at": "7:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:7:12-7:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "7:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:7:35-7:35"
-      ]
-    },
-    {
-      "at": "7:59",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:7:59-7:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "10:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "10:2",
@@ -143,33 +98,15 @@
       ]
     },
     {
-      "at": "11:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
       "at": "11:17",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:11:17-11:17"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "11:22",
       "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:11:22-11:22"
-      ],
       "completion": [
         "path.download",
         "path.unit"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:12:3-12:3"
       ]
     },
     {
@@ -179,111 +116,39 @@
       ]
     },
     {
-      "at": "12:17",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:12:17-12:17"
-      ]
-    },
-    {
       "at": "12:21",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:12:21-12:21"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "12:26",
       "hover": "The absolute path of the included file, e.g. `/path/to/root.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/include/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:12:26-12:26"
-      ],
       "completion": [
         "path.download",
         "path.unit"
-      ]
-    },
-    {
-      "at": "12:36",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:12:36-12:36"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:17",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:13:17-13:17"
       ]
     },
     {
       "at": "13:21",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:13:21-13:21"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "13:26",
       "hover": "The absolute path of the file that `read_terragrunt_config` reads, e.g. `/path/to/env.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/read/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:13:26-13:26"
-      ],
       "completion": [
         "path.download",
         "path.unit"
-      ]
-    },
-    {
-      "at": "13:33",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:13:33-13:33"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:17",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:14:17-14:17"
       ]
     },
     {
       "at": "14:21",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:14:21-14:21"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "14:26",
       "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:14:26-14:26"
-      ],
       "completion": [
         "path.download",
         "path.unit"
-      ]
-    },
-    {
-      "at": "14:34",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:14:34-14:34"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:15:3-15:3"
       ]
     },
     {
@@ -329,24 +194,6 @@
       ]
     },
     {
-      "at": "15:27",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:15:27-15:27"
-      ]
-    },
-    {
-      "at": "15:34",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:15:34-15:34"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
       "rename": {
         "range": "16:23-16:26",
         "edits": [
@@ -386,24 +233,6 @@
         "path-variable/live/db/terragrunt.hcl:15:23-15:26",
         "path-variable/live/db/terragrunt.hcl:16:23-16:26",
         "path-variable/live/db/terragrunt.hcl:17:23-17:26"
-      ]
-    },
-    {
-      "at": "16:27",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:16:27-16:27"
-      ]
-    },
-    {
-      "at": "16:34",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:16:34-16:34"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:17:3-17:3"
       ]
     },
     {
@@ -449,24 +278,6 @@
       ]
     },
     {
-      "at": "17:27",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:17:27-17:27"
-      ]
-    },
-    {
-      "at": "17:34",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:17:34-17:34"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:18:3-18:3"
-      ]
-    },
-    {
       "rename": {
         "range": "18:23-18:29",
         "edits": [
@@ -498,18 +309,6 @@
       "references": [
         "path-variable/live/db/terragrunt.hcl:7:3-7:9",
         "path-variable/live/db/terragrunt.hcl:18:23-18:29"
-      ]
-    },
-    {
-      "at": "18:30",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:18:30-18:30"
-      ]
-    },
-    {
-      "at": "18:37",
-      "definition": [
-        "path-variable/live/db/terragrunt.hcl:18:37-18:37"
       ]
     }
   ],

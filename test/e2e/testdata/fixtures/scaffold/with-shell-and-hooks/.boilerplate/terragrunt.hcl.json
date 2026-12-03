@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "2:2",
@@ -19,136 +16,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:3:13-3:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:15",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:7:15-7:15"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:21",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:21-8:21"
-      ]
-    },
-    {
-      "at": "8:31",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:31-8:31"
-      ]
-    },
-    {
-      "at": "8:36",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:36-8:36"
-      ]
-    },
-    {
-      "at": "8:39",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:39-8:39"
-      ]
-    },
-    {
-      "at": "8:41",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:41-8:41"
-      ]
-    },
-    {
-      "at": "8:43",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:43-8:43"
-      ]
-    },
-    {
-      "at": "8:58",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:8:58-8:58"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:21",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:21-9:21"
-      ]
-    },
-    {
-      "at": "9:31",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:31-9:31"
-      ]
-    },
-    {
-      "at": "9:36",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:36-9:36"
-      ]
-    },
-    {
-      "at": "9:39",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:39-9:39"
-      ]
-    },
-    {
-      "at": "9:41",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:41-9:41"
-      ]
-    },
-    {
-      "at": "9:43",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:43-9:43"
-      ]
-    },
-    {
-      "at": "9:58",
-      "definition": [
-        "scaffold/with-shell-and-hooks/.boilerplate/terragrunt.hcl:9:58-9:58"
       ]
     }
   ],

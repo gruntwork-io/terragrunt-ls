@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "2:32-2:46 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
-    "2:32-2:46 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
@@ -18,60 +11,12 @@
       ]
     },
     {
-      "at": "1:7",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:1:7-1:7"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:32",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:2:32-2:32"
-      ]
-    },
-    {
-      "at": "2:48",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:2:48-2:48"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:30",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:3:30-3:30"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:29",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:4:29-4:29"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
       "at": "7:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:7:1-7:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "7:2",
@@ -80,66 +25,18 @@
       ]
     },
     {
-      "at": "7:7",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:7:7-7:7"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:8:3-8:3"
-      ]
-    },
-    {
       "at": "8:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:8:15-8:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "8:31",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:8:31-8:31"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:9:13-9:13"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:12",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:11:12-11:12"
+      "at": "10:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "15:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:15:1-15:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "15:2",
@@ -148,66 +45,18 @@
       ]
     },
     {
-      "at": "15:7",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:15:7-15:7"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:16:3-16:3"
-      ]
-    },
-    {
       "at": "16:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:16:15-16:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "16:31",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:16:31-16:31"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:13",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:17:13-17:13"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:18:3-18:3"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:12",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:19:12-19:12"
+      "at": "18:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "23:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:23:1-23:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "23:2",
@@ -216,58 +65,13 @@
       ]
     },
     {
-      "at": "23:7",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:23:7-23:7"
-      ]
-    },
-    {
-      "at": "24:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:24:3-24:3"
-      ]
-    },
-    {
       "at": "24:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:24:15-24:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "24:31",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:24:31-24:31"
-      ]
-    },
-    {
-      "at": "25:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:25:3-25:3"
-      ]
-    },
-    {
-      "at": "25:13",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:25:13-25:13"
-      ]
-    },
-    {
-      "at": "26:3",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:26:3-26:3"
-      ]
-    },
-    {
-      "at": "27:5",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:27:5-27:5"
-      ]
-    },
-    {
-      "at": "27:12",
-      "definition": [
-        "stacks/no-stack/stacks/dev/terragrunt.stack.hcl:27:12-27:12"
+      "at": "26:4",
+      "completion": [
+        "values"
       ]
     }
   ],

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,52 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
     },
     {
       "at": "6:2",
       "completion": [
         "exclude"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:15",
-      "definition": [
-        "exclude/comprehensive/exclude-apply-only/terragrunt.hcl:8:15-8:15"
       ]
     }
   ],

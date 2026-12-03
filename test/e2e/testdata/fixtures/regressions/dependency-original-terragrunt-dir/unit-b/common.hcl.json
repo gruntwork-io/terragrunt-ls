@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:2:3-2:3"
-      ],
       "references": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:2:3-2:15",
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:53-3:65"
@@ -32,10 +26,7 @@
     },
     {
       "at": "2:21",
-      "hover": "Returns the absolute path of the directory of the unit or stack file that Terragrunt is parsing.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_original_terragrunt_dir/)",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:2:21-2:21"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file that Terragrunt is parsing.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_original_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -46,9 +37,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:3"
-      ],
       "references": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:16",
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:27-4:40"
@@ -56,10 +44,7 @@
     },
     {
       "at": "3:21",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:21-3:21"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "rename": {
@@ -98,12 +83,6 @@
       ]
     },
     {
-      "at": "3:66",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:66-3:66"
-      ]
-    },
-    {
       "rename": {
         "range": "4:3-4:11",
         "edits": [
@@ -111,9 +90,6 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:3-4:3"
-      ],
       "references": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:3-4:11"
       ]
@@ -150,18 +126,6 @@
       "references": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:16",
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:27-4:40"
-      ]
-    },
-    {
-      "at": "4:41",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:41-4:41"
-      ]
-    },
-    {
-      "at": "4:48",
-      "definition": [
-        "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:48-4:48"
       ]
     }
   ],

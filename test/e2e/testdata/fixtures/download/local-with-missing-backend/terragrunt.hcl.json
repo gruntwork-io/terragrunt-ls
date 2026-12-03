@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
@@ -14,23 +11,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:2:11-2:11"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -41,106 +23,13 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:6:13-6:13"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "11:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:14",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:12:14-12:14"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:15",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:14:15-14:15"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:15",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:15:15-15:15"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:12",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:16:12-16:12"
-      ]
-    },
-    {
-      "at": "17:5",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:17:5-17:5"
-      ]
-    },
-    {
-      "at": "17:15",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:17:15-17:15"
-      ]
-    },
-    {
-      "at": "18:5",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:18:5-18:5"
-      ]
-    },
-    {
-      "at": "18:23",
-      "definition": [
-        "download/local-with-missing-backend/terragrunt.hcl:18:23-18:23"
       ]
     }
   ],

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,34 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "5:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:5:13-5:13"
       ]
     },
     {
@@ -59,100 +35,13 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:47",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:7:47-7:47"
-      ]
-    },
-    {
-      "at": "7:55",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:7:55-7:55"
-      ]
-    },
-    {
-      "at": "7:63",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:7:63-7:63"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:46",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:8:46-8:46"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:18",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:10:18-10:18"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "14:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:14",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:15:14-15:14"
-      ]
-    },
-    {
-      "at": "15:25",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:15:25-15:25"
-      ]
-    },
-    {
-      "at": "15:34",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:15:34-15:34"
-      ]
-    },
-    {
-      "at": "15:42",
-      "definition": [
-        "terragrunt-info-error/module-b/terragrunt.hcl:15:42-15:42"
       ]
     }
   ],

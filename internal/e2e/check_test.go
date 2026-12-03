@@ -58,6 +58,13 @@ func TestCheckFails(t *testing.T) {
 			want: e2e.ErrOutOfRange,
 		},
 		{
+			name: "definition at the cursor",
+			breakIt: func(r *e2e.Record) {
+				r.Probes[0].Definition = []e2e.Location{{URI: selfURI, Range: span(4, 21, 4, 21)}}
+			},
+			want: e2e.ErrDefinitionAtCursor,
+		},
+		{
 			name: "definition of a directory",
 			breakIt: func(r *e2e.Record) {
 				r.Probes[0].Definition = []e2e.Location{{URI: dirURI, Range: span(0, 0, 0, 0)}}

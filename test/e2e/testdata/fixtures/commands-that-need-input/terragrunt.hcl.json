@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,53 +13,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:20",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:3:20-3:20"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
       "at": "4:17",
-      "hover": "Returns the OpenTofu/Terraform commands that accept `-input`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_input/)",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:4:17-4:17"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:19",
-      "definition": [
-        "commands-that-need-input/terragrunt.hcl:5:19-5:19"
-      ]
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-input`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_input/)"
     }
   ],
   "formats": false

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,29 +11,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:9",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:2:9-2:9"
-      ]
-    },
-    {
-      "at": "2:16",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:2:16-2:16"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "5:2",
@@ -45,53 +21,8 @@
       ]
     },
     {
-      "at": "5:7",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:5:7-5:7"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "6:31",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:6:31-6:31"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:15",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:7:15-7:15"
-      ]
-    },
-    {
-      "at": "7:21",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:7:21-7:21"
-      ]
-    },
-    {
-      "at": "7:25",
-      "definition": [
-        "stacks/stack-deps-stack-values-locals/stacks/network/terragrunt.stack.hcl:7:25-7:25"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     }
   ],
   "formats": false

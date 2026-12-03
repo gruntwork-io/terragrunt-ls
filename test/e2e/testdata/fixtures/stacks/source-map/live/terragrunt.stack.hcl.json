@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:2:1-2:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "2:2",
@@ -14,59 +11,14 @@
       ]
     },
     {
-      "at": "2:7",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:2:7-2:7"
-      ]
-    },
-    {
-      "at": "3:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:3:2-3:2"
-      ]
-    },
-    {
-      "at": "3:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:3:12-3:12"
-      ]
-    },
-    {
-      "at": "4:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:4:2-4:2"
-      ]
-    },
-    {
-      "at": "4:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:4:12-4:12"
-      ]
-    },
-    {
-      "at": "5:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:5:2-5:2"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:6:12-6:12"
+      "at": "5:3",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "10:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:10:1-10:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "10:2",
@@ -75,51 +27,9 @@
       ]
     },
     {
-      "at": "10:7",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:10:7-10:7"
-      ]
-    },
-    {
-      "at": "11:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:11:2-11:2"
-      ]
-    },
-    {
-      "at": "11:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:11:12-11:12"
-      ]
-    },
-    {
-      "at": "12:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:12:2-12:2"
-      ]
-    },
-    {
-      "at": "12:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:12:12-12:12"
-      ]
-    },
-    {
-      "at": "13:2",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:13:2-13:2"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:12",
-      "definition": [
-        "stacks/source-map/live/terragrunt.stack.hcl:14:12-14:12"
+      "at": "13:3",
+      "completion": [
+        "values"
       ]
     }
   ],

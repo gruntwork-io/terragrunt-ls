@@ -135,8 +135,8 @@ type sweep struct {
 	env         []string
 }
 
-// setUp copies the fixtures into a temporary directory and writes the plan for
-// this shard.
+// setUp copies the fixtures into a git repository in a temporary directory and
+// writes the plan for this shard.
 func setUp(t *testing.T) *sweep {
 	t.Helper()
 
@@ -152,6 +152,15 @@ func setUp(t *testing.T) *sweep {
 
 	module := goOutput(t, "list", "-m", "-f", "{{.Dir}}", "github.com/gruntwork-io/terragrunt")
 	require.NoError(t, os.CopyFS(s.root, os.DirFS(filepath.Join(module, "test", "fixtures"))))
+
+	// Users keep their configuration in a git repository, and get_repo_root
+	// fails outside one. Terragrunt's own tests make a repository of the fixture
+	// they run, so a path that a fixture builds from get_repo_root may not exist
+	// under this one.
+	gitInit := exec.CommandContext(t.Context(), "git", "init", "--quiet", s.root)
+	gitInit.Env = s.env
+	out, err := gitInit.CombinedOutput()
+	require.NoError(t, err, "%s", out)
 
 	k, n := parseShard(t, *shard)
 	s.plan, err = e2e.NewPlan(os.DirFS(s.root), s.root, k, n)

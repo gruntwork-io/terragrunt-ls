@@ -2,51 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:1:1-1:1"
-      ]
+      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)"
     },
     {
       "at": "1:2",
       "completion": [
         "engine"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:14",
-      "definition": [
-        "engine/opentofu-run-all/root.hcl:4:14-4:14"
       ]
     }
   ],

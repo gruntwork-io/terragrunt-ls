@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "5:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/dependency-include-error/unit/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "5:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "regressions/dependency-include-error/unit/terragrunt.hcl:5:10-5:10"
       ]
     },
     {
@@ -40,21 +31,12 @@
     },
     {
       "at": "9:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/dependency-include-error/unit/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "9:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "9:10",
-      "definition": [
-        "regressions/dependency-include-error/unit/terragrunt.hcl:9:10-9:10"
       ]
     },
     {

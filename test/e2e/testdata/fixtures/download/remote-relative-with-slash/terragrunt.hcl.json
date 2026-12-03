@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
@@ -14,23 +11,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:2:11-2:11"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -38,18 +20,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "download/remote-relative-with-slash/terragrunt.hcl:6:13-6:13"
       ]
     }
   ],

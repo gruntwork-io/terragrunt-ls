@@ -14,10 +14,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "sops/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -38,9 +35,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "sops/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "sops/terragrunt.hcl:2:3-2:7",
         "sops/terragrunt.hcl:10:29-10:33",
@@ -51,30 +45,12 @@
       ]
     },
     {
-      "at": "2:10",
-      "definition": [
-        "sops/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
       "at": "2:21",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "sops/terragrunt.hcl:2:21-2:21"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "2:42",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "sops/terragrunt.hcl:2:42-2:42"
-      ]
-    },
-    {
-      "at": "2:63",
-      "definition": [
-        "sops/terragrunt.hcl:2:63-2:63"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -89,9 +65,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "sops/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "sops/terragrunt.hcl:3:3-3:7",
         "sops/terragrunt.hcl:15:29-15:33",
@@ -102,30 +75,12 @@
       ]
     },
     {
-      "at": "3:10",
-      "definition": [
-        "sops/terragrunt.hcl:3:10-3:10"
-      ]
-    },
-    {
       "at": "3:21",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "sops/terragrunt.hcl:3:21-3:21"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "3:42",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "sops/terragrunt.hcl:3:42-3:42"
-      ]
-    },
-    {
-      "at": "3:63",
-      "definition": [
-        "sops/terragrunt.hcl:3:63-3:63"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -136,9 +91,6 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "sops/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "sops/terragrunt.hcl:4:3-4:7",
         "sops/terragrunt.hcl:20:29-20:33"
@@ -146,23 +98,11 @@
     },
     {
       "at": "4:10",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "sops/terragrunt.hcl:4:10-4:10"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "4:31",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "sops/terragrunt.hcl:4:31-4:31"
-      ]
-    },
-    {
-      "at": "4:52",
-      "definition": [
-        "sops/terragrunt.hcl:4:52-4:52"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -173,9 +113,6 @@
         ]
       },
       "at": "5:3",
-      "definition": [
-        "sops/terragrunt.hcl:5:3-5:3"
-      ],
       "references": [
         "sops/terragrunt.hcl:5:3-5:6",
         "sops/terragrunt.hcl:21:29-21:32"
@@ -183,23 +120,11 @@
     },
     {
       "at": "5:10",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "sops/terragrunt.hcl:5:10-5:10"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "5:31",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "sops/terragrunt.hcl:5:31-5:31"
-      ]
-    },
-    {
-      "at": "5:52",
-      "definition": [
-        "sops/terragrunt.hcl:5:52-5:52"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -210,9 +135,6 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "sops/terragrunt.hcl:6:3-6:3"
-      ],
       "references": [
         "sops/terragrunt.hcl:6:3-6:6",
         "sops/terragrunt.hcl:22:29-22:32"
@@ -220,41 +142,20 @@
     },
     {
       "at": "6:10",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "sops/terragrunt.hcl:6:10-6:10"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     },
     {
       "at": "6:31",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "sops/terragrunt.hcl:6:31-6:31"
-      ]
-    },
-    {
-      "at": "6:52",
-      "definition": [
-        "sops/terragrunt.hcl:6:52-6:52"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "sops/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "sops/terragrunt.hcl:10:3-10:3"
       ]
     },
     {
@@ -308,18 +209,6 @@
       ]
     },
     {
-      "at": "10:35",
-      "definition": [
-        "sops/terragrunt.hcl:10:35-10:35"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "sops/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
       "rename": {
         "range": "11:29-11:33",
         "edits": [
@@ -367,18 +256,6 @@
         "sops/terragrunt.hcl:12:29-12:33",
         "sops/terragrunt.hcl:13:29-13:33",
         "sops/terragrunt.hcl:14:29-14:33"
-      ]
-    },
-    {
-      "at": "11:35",
-      "definition": [
-        "sops/terragrunt.hcl:11:35-11:35"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "sops/terragrunt.hcl:12:3-12:3"
       ]
     },
     {
@@ -432,18 +309,6 @@
       ]
     },
     {
-      "at": "12:35",
-      "definition": [
-        "sops/terragrunt.hcl:12:35-12:35"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "sops/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
       "rename": {
         "range": "13:29-13:33",
         "edits": [
@@ -491,18 +356,6 @@
         "sops/terragrunt.hcl:12:29-12:33",
         "sops/terragrunt.hcl:13:29-13:33",
         "sops/terragrunt.hcl:14:29-14:33"
-      ]
-    },
-    {
-      "at": "13:35",
-      "definition": [
-        "sops/terragrunt.hcl:13:35-13:35"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "sops/terragrunt.hcl:14:3-14:3"
       ]
     },
     {
@@ -556,18 +409,6 @@
       ]
     },
     {
-      "at": "14:35",
-      "definition": [
-        "sops/terragrunt.hcl:14:35-14:35"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "sops/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
       "rename": {
         "range": "15:29-15:33",
         "edits": [
@@ -615,18 +456,6 @@
         "sops/terragrunt.hcl:17:29-17:33",
         "sops/terragrunt.hcl:18:29-18:33",
         "sops/terragrunt.hcl:19:29-19:33"
-      ]
-    },
-    {
-      "at": "15:35",
-      "definition": [
-        "sops/terragrunt.hcl:15:35-15:35"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "sops/terragrunt.hcl:16:3-16:3"
       ]
     },
     {
@@ -680,18 +509,6 @@
       ]
     },
     {
-      "at": "16:35",
-      "definition": [
-        "sops/terragrunt.hcl:16:35-16:35"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "sops/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
       "rename": {
         "range": "17:29-17:33",
         "edits": [
@@ -739,18 +556,6 @@
         "sops/terragrunt.hcl:17:29-17:33",
         "sops/terragrunt.hcl:18:29-18:33",
         "sops/terragrunt.hcl:19:29-19:33"
-      ]
-    },
-    {
-      "at": "17:35",
-      "definition": [
-        "sops/terragrunt.hcl:17:35-17:35"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "sops/terragrunt.hcl:18:3-18:3"
       ]
     },
     {
@@ -804,18 +609,6 @@
       ]
     },
     {
-      "at": "18:35",
-      "definition": [
-        "sops/terragrunt.hcl:18:35-18:35"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "sops/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
       "rename": {
         "range": "19:29-19:33",
         "edits": [
@@ -866,18 +659,6 @@
       ]
     },
     {
-      "at": "19:35",
-      "definition": [
-        "sops/terragrunt.hcl:19:35-19:35"
-      ]
-    },
-    {
-      "at": "20:3",
-      "definition": [
-        "sops/terragrunt.hcl:20:3-20:3"
-      ]
-    },
-    {
       "rename": {
         "range": "20:29-20:33",
         "edits": [
@@ -912,12 +693,6 @@
       ]
     },
     {
-      "at": "21:3",
-      "definition": [
-        "sops/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
       "rename": {
         "range": "21:29-21:32",
         "edits": [
@@ -949,12 +724,6 @@
       "references": [
         "sops/terragrunt.hcl:5:3-5:6",
         "sops/terragrunt.hcl:21:29-21:32"
-      ]
-    },
-    {
-      "at": "22:3",
-      "definition": [
-        "sops/terragrunt.hcl:22:3-22:3"
       ]
     },
     {

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,26 +19,14 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:3"
-      ],
       "references": [
         "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23",
         "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46"
       ]
     },
     {
-      "at": "2:27",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:2:27-2:27"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:6:1-6:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "6:2",
@@ -50,88 +35,13 @@
       ]
     },
     {
-      "at": "6:11",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:6:11-6:11"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:16",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:7:16-7:16"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:16",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:8:16-8:16"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:9:3-9:3"
-      ]
-    },
-    {
       "at": "16:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:16:1-16:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "16:2",
       "completion": [
         "generate"
-      ]
-    },
-    {
-      "at": "16:11",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:16:11-16:11"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:16",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:17:16-17:16"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:18:3-18:3"
-      ]
-    },
-    {
-      "at": "18:16",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:18:16-18:16"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "regressions/parsing-run-all-with-generate/root.hcl:19:3-19:3"
       ]
     },
     {

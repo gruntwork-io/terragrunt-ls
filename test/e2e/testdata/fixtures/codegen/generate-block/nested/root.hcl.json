@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:1:1-1:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "1:2",
@@ -14,47 +11,8 @@
       ]
     },
     {
-      "at": "1:11",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:1:11-1:11"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:16",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:2:16-2:16"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:16",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:3:16-3:16"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:4:3-4:3"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:13:1-13:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "13:2",
@@ -65,23 +23,8 @@
       ]
     },
     {
-      "at": "14:3",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:14:3-14:3"
-      ]
-    },
-    {
       "at": "14:15",
-      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:14:15-14:15"
-      ]
-    },
-    {
-      "at": "14:43",
-      "definition": [
-        "codegen/generate-block/nested/root.hcl:14:43-14:43"
-      ]
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
     }
   ],
   "formats": false

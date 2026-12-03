@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "include-parent/common.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,31 +21,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "include-parent/common.hcl:2:3-2:3"
-      ],
       "references": [
         "include-parent/common.hcl:2:3-2:9"
       ]
     },
     {
       "at": "2:12",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "include-parent/common.hcl:2:12-2:12"
-      ]
-    },
-    {
-      "at": "2:21",
-      "definition": [
-        "include-parent/common.hcl:2:21-2:21"
-      ]
-    },
-    {
-      "at": "2:29",
-      "definition": [
-        "include-parent/common.hcl:2:29-2:29"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     }
   ],
   "formats": false

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,34 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "5:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:5:10-5:10"
       ]
     },
     {
@@ -67,21 +43,12 @@
     },
     {
       "at": "9:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "9:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "9:10",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:9:10-9:10"
       ]
     },
     {
@@ -105,27 +72,12 @@
     },
     {
       "at": "13:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "13:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:11",
-      "definition": [
-        "render-json-with-encryption/main/terragrunt.hcl:14:11-14:11"
       ]
     }
   ],

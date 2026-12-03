@@ -5,33 +5,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)",
-      "definition": [
-        "partial-parse/terragrunt-version-constraint/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)"
     },
     {
       "at": "1:2",
       "completion": [
         "terragrunt_version_constraint"
-      ]
-    },
-    {
-      "at": "1:95",
-      "definition": [
-        "partial-parse/terragrunt-version-constraint/terragrunt.hcl:1:95-1:95"
-      ]
-    },
-    {
-      "at": "2:1",
-      "definition": [
-        "partial-parse/terragrunt-version-constraint/terragrunt.hcl:2:1-2:1"
-      ]
-    },
-    {
-      "at": "2:95",
-      "definition": [
-        "partial-parse/terragrunt-version-constraint/terragrunt.hcl:2:95-2:95"
       ]
     }
   ],

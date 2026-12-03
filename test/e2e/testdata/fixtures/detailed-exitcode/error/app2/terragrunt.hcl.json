@@ -2,27 +2,12 @@
   "probes": [
     {
       "at": "9:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "detailed-exitcode/error/app2/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "9:2",
       "completion": [
         "dependencies"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "detailed-exitcode/error/app2/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "detailed-exitcode/error/app2/terragrunt.hcl:10:13-10:13"
       ]
     }
   ],

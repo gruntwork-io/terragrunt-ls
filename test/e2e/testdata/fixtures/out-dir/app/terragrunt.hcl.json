@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "2:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:2:13-2:13"
       ]
     },
     {
@@ -32,88 +23,13 @@
       ]
     },
     {
-      "at": "5:3",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:15",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:47",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:8:47-8:47"
-      ]
-    },
-    {
-      "at": "8:55",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:8:55-8:55"
-      ]
-    },
-    {
-      "at": "8:64",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:8:64-8:64"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "11:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:17",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:12:17-12:17"
-      ]
-    },
-    {
-      "at": "12:28",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:12:28-12:28"
-      ]
-    },
-    {
-      "at": "12:39",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:12:39-12:39"
-      ]
-    },
-    {
-      "at": "12:47",
-      "definition": [
-        "out-dir/app/terragrunt.hcl:12:47-12:47"
       ]
     }
   ],

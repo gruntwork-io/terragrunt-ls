@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -52,39 +43,12 @@
     },
     {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "7:21",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:7:21-7:21"
-      ]
-    },
-    {
-      "at": "7:26",
-      "definition": [
-        "include/stage/my-app/terragrunt.hcl:7:26-7:26"
       ]
     }
   ],

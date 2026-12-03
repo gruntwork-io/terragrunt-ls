@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "6:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:6:1-6:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "6:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "6:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:6:7-6:7"
       ]
     },
     {
@@ -32,34 +23,13 @@
       ]
     },
     {
-      "at": "8:3",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:8:13-8:13"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:11:1-11:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "11:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "11:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:11:7-11:7"
       ]
     },
     {
@@ -75,148 +45,19 @@
       ]
     },
     {
-      "at": "13:3",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:13",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:13:13-13:13"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:17",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:16:17-16:17"
-      ]
-    },
-    {
-      "at": "17:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:17:7-17:7"
-      ]
-    },
-    {
-      "at": "17:21",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:17:21-17:21"
-      ]
-    },
-    {
-      "at": "17:26",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:17:26-17:26"
-      ]
-    },
-    {
-      "at": "17:33",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:17:33-17:33"
-      ]
-    },
-    {
-      "at": "19:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:19:7-19:7"
-      ]
-    },
-    {
-      "at": "19:51",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:19:51-19:51"
-      ]
-    },
-    {
-      "at": "19:63",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:19:63-19:63"
-      ]
-    },
-    {
-      "at": "20:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:20:7-20:7"
-      ]
-    },
-    {
-      "at": "21:9",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:21:9-21:9"
-      ]
-    },
-    {
-      "at": "21:16",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:21:16-21:16"
-      ]
-    },
-    {
-      "at": "25:5",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:25:5-25:5"
-      ]
-    },
-    {
-      "at": "26:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:26:7-26:7"
-      ]
-    },
-    {
-      "at": "26:20",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:26:20-26:20"
-      ]
-    },
-    {
-      "at": "26:31",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:26:31-26:31"
-      ]
-    },
-    {
-      "at": "26:38",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:26:38-26:38"
-      ]
-    },
-    {
-      "at": "26:46",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:26:46-26:46"
+      "at": "21:10",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "31:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:31:1-31:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "31:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "31:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:31:7-31:7"
       ]
     },
     {
@@ -232,129 +73,9 @@
       ]
     },
     {
-      "at": "33:3",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:33:3-33:3"
-      ]
-    },
-    {
-      "at": "33:13",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:33:13-33:13"
-      ]
-    },
-    {
-      "at": "35:3",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:35:3-35:3"
-      ]
-    },
-    {
-      "at": "36:5",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:36:5-36:5"
-      ]
-    },
-    {
-      "at": "36:17",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:36:17-36:17"
-      ]
-    },
-    {
-      "at": "37:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:37:7-37:7"
-      ]
-    },
-    {
-      "at": "37:21",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:37:21-37:21"
-      ]
-    },
-    {
-      "at": "37:26",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:37:26-37:26"
-      ]
-    },
-    {
-      "at": "37:33",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:37:33-37:33"
-      ]
-    },
-    {
-      "at": "39:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:39:7-39:7"
-      ]
-    },
-    {
-      "at": "39:51",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:39:51-39:51"
-      ]
-    },
-    {
-      "at": "39:63",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:39:63-39:63"
-      ]
-    },
-    {
-      "at": "40:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:40:7-40:7"
-      ]
-    },
-    {
-      "at": "41:9",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:41:9-41:9"
-      ]
-    },
-    {
-      "at": "41:16",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:41:16-41:16"
-      ]
-    },
-    {
-      "at": "45:5",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:45:5-45:5"
-      ]
-    },
-    {
-      "at": "46:7",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:46:7-46:7"
-      ]
-    },
-    {
-      "at": "46:20",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:46:20-46:20"
-      ]
-    },
-    {
-      "at": "46:31",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:46:31-46:31"
-      ]
-    },
-    {
-      "at": "46:38",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:46:38-46:38"
-      ]
-    },
-    {
-      "at": "46:46",
-      "definition": [
-        "stacks/stack-deps-chain/live/terragrunt.stack.hcl:46:46-46:46"
+      "at": "41:10",
+      "completion": [
+        "values"
       ]
     }
   ],

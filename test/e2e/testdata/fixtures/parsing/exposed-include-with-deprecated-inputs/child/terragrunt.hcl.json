@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "4:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:4:1-4:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "4:2",
@@ -18,48 +15,12 @@
       ]
     },
     {
-      "at": "4:10",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:4:10-4:10"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
       "at": "5:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:5:10-5:10"
-      ]
-    },
-    {
-      "at": "5:34",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:5:34-5:34"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:12",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:6:12-6:12"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "9:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "9:2",
@@ -68,48 +29,12 @@
       ]
     },
     {
-      "at": "9:10",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:9:10-9:10"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
       "at": "10:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:10:10-10:10"
-      ]
-    },
-    {
-      "at": "10:34",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:10:34-10:34"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "11:12",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:11:12-11:12"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "14:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "14:2",
@@ -120,23 +45,8 @@
       ]
     },
     {
-      "at": "15:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:13",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:15:13-15:13"
-      ]
-    },
-    {
       "at": "18:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:18:1-18:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "18:2",
@@ -145,154 +55,13 @@
       ]
     },
     {
-      "at": "18:13",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:18:13-18:13"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
-      "at": "19:18",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:19:18-19:18"
-      ]
-    },
-    {
-      "at": "20:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:20:3-20:3"
-      ]
-    },
-    {
-      "at": "20:47",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:20:47-20:47"
-      ]
-    },
-    {
-      "at": "20:59",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:20:59-20:59"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
-      "at": "22:5",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:22:5-22:5"
-      ]
-    },
-    {
-      "at": "22:19",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:22:19-22:19"
-      ]
-    },
-    {
-      "at": "24:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:24:3-24:3"
-      ]
-    },
-    {
-      "at": "24:45",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:24:45-24:45"
-      ]
-    },
-    {
       "at": "29:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:29:1-29:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "29:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "30:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:3-30:3"
-      ]
-    },
-    {
-      "at": "30:17",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:17-30:17"
-      ]
-    },
-    {
-      "at": "30:21",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:21-30:21"
-      ]
-    },
-    {
-      "at": "30:29",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:29-30:29"
-      ]
-    },
-    {
-      "at": "30:40",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:40-30:40"
-      ]
-    },
-    {
-      "at": "30:47",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:47-30:47"
-      ]
-    },
-    {
-      "at": "30:64",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:30:64-30:64"
-      ]
-    },
-    {
-      "at": "31:3",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:31:3-31:3"
-      ]
-    },
-    {
-      "at": "31:18",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:31:18-31:18"
-      ]
-    },
-    {
-      "at": "31:29",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:31:29-31:29"
-      ]
-    },
-    {
-      "at": "31:37",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:31:37-31:37"
-      ]
-    },
-    {
-      "at": "31:45",
-      "definition": [
-        "parsing/exposed-include-with-deprecated-inputs/child/terragrunt.hcl:31:45-31:45"
       ]
     }
   ],

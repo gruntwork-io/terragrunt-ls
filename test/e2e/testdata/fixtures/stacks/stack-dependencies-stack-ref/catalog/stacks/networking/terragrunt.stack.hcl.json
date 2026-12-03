@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "1:7",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:1:7-1:7"
       ]
     },
     {
@@ -32,34 +23,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:3:13-3:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:6:1-6:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "6:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "6:7",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:6:7-6:7"
       ]
     },
     {
@@ -72,18 +42,6 @@
       "at": "7:13",
       "definition": [
         "stacks/stack-dependencies-stack-ref/units/subnets/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:8:13-8:13"
       ]
     }
   ],

@@ -2,33 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:3:3-3:3"
       ]
     },
     {
@@ -38,53 +17,8 @@
       ]
     },
     {
-      "at": "5:5",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:18",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:5:18-5:18"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:18",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:6:18-6:18"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:13",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:9:13-9:13"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "13:2",
@@ -92,18 +26,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:13",
-      "definition": [
-        "codegen/remote-state/error/terragrunt.hcl:14:13-14:13"
       ]
     }
   ],

@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "3:25-3:39 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository."
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/stack-deps-autoinclude-funcs/live/pointers.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,25 +18,13 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "stacks/stack-deps-autoinclude-funcs/live/pointers.hcl:3:3-3:3"
-      ],
       "references": [
         "stacks/stack-deps-autoinclude-funcs/live/pointers.hcl:3:3-3:19"
       ]
     },
     {
       "at": "3:25",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/stack-deps-autoinclude-funcs/live/pointers.hcl:3:25-3:25"
-      ]
-    },
-    {
-      "at": "3:41",
-      "definition": [
-        "stacks/stack-deps-autoinclude-funcs/live/pointers.hcl:3:41-3:41"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     }
   ],
   "formats": false

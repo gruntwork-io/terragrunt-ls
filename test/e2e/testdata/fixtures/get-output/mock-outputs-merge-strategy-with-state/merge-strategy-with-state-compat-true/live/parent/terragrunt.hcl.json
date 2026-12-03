@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
@@ -14,30 +11,12 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:34",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:2:34-2:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -45,18 +24,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-true/live/parent/terragrunt.hcl:6:13-6:13"
       ]
     }
   ],

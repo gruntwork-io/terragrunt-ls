@@ -2,69 +2,12 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "2:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:17",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:6:17-6:17"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:17",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:7:17-7:17"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:17",
-      "definition": [
-        "gcs-no-prefix/terragrunt.hcl:8:17-8:17"
       ]
     }
   ],

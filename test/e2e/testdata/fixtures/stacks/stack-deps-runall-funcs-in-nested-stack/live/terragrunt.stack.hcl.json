@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "3:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:3:1-3:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "3:2",
       "completion": [
         "stack"
-      ]
-    },
-    {
-      "at": "3:8",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:3:8-3:8"
       ]
     },
     {
@@ -32,34 +23,13 @@
       ]
     },
     {
-      "at": "5:3",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:5:13-5:13"
-      ]
-    },
-    {
       "at": "8:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:8:1-8:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "8:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "8:7",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:8:7-8:7"
       ]
     },
     {
@@ -72,108 +42,6 @@
       "at": "9:13",
       "definition": [
         "stacks/stack-deps-runall-funcs-in-nested-stack/catalog/units/vpc/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:10:13-10:13"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:13:5-13:5"
-      ]
-    },
-    {
-      "at": "13:17",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:13:17-13:17"
-      ]
-    },
-    {
-      "at": "14:7",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:14:7-14:7"
-      ]
-    },
-    {
-      "at": "14:21",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:14:21-14:21"
-      ]
-    },
-    {
-      "at": "14:27",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:14:27-14:27"
-      ]
-    },
-    {
-      "at": "14:38",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:14:38-14:38"
-      ]
-    },
-    {
-      "at": "16:7",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:16:7-16:7"
-      ]
-    },
-    {
-      "at": "16:51",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:16:51-16:51"
-      ]
-    },
-    {
-      "at": "16:63",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:16:63-16:63"
-      ]
-    },
-    {
-      "at": "16:71",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:16:71-16:71"
-      ]
-    },
-    {
-      "at": "16:80",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:16:80-16:80"
-      ]
-    },
-    {
-      "at": "17:7",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:17:7-17:7"
-      ]
-    },
-    {
-      "at": "18:9",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:18:9-18:9"
-      ]
-    },
-    {
-      "at": "18:19",
-      "definition": [
-        "stacks/stack-deps-runall-funcs-in-nested-stack/live/terragrunt.stack.hcl:18:19-18:19"
       ]
     }
   ],

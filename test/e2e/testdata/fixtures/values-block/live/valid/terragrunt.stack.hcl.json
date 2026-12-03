@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "1:7",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:1:7-1:7"
       ]
     },
     {
@@ -32,45 +23,9 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:3:13-3:13"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:23",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:6:23-6:23"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:23",
-      "definition": [
-        "values-block/live/valid/terragrunt.stack.hcl:7:23-7:23"
+      "at": "5:4",
+      "completion": [
+        "values"
       ]
     }
   ],

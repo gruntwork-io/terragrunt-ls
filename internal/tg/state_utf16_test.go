@@ -59,7 +59,7 @@ func TestState_UTF16Positions(t *testing.T) {
 
 		resp := s.Definition(testutils.NewTestLogger(t), venv.MemVenv(), 1, docURI, fooReference.Start)
 
-		assert.Equal(t, protocol.Location{URI: docURI, Range: fooDeclaration}, resp.Result)
+		assert.Equal(t, &protocol.Location{URI: docURI, Range: fooDeclaration}, resp.Result)
 	})
 
 	t.Run("rename of a local", func(t *testing.T) {

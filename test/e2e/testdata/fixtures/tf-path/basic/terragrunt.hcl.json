@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)",
-      "definition": [
-        "tf-path/basic/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
     },
     {
       "at": "1:2",
       "completion": [
         "terraform_binary"
-      ]
-    },
-    {
-      "at": "1:21",
-      "definition": [
-        "tf-path/basic/terragrunt.hcl:1:21-1:21"
       ]
     }
   ],

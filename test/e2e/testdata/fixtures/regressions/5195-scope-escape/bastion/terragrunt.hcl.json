@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -29,42 +20,6 @@
       "at": "2:18",
       "definition": [
         "regressions/5195-scope-escape/module2/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:21",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:6:21-6:21"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:47",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:8:47-8:47"
-      ]
-    },
-    {
-      "at": "8:55",
-      "definition": [
-        "regressions/5195-scope-escape/bastion/terragrunt.hcl:8:55-8:55"
       ]
     }
   ],

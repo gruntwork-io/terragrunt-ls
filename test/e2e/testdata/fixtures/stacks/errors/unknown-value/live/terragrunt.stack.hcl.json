@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/errors/unknown-value/live/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "1:7",
-      "definition": [
-        "stacks/errors/unknown-value/live/terragrunt.stack.hcl:1:7-1:7"
       ]
     },
     {
@@ -29,18 +20,6 @@
       "at": "2:12",
       "definition": [
         "stacks/errors/unknown-value/units/bad-unit/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "3:2",
-      "definition": [
-        "stacks/errors/unknown-value/live/terragrunt.stack.hcl:3:2-3:2"
-      ]
-    },
-    {
-      "at": "3:12",
-      "definition": [
-        "stacks/errors/unknown-value/live/terragrunt.stack.hcl:3:12-3:12"
       ]
     }
   ],

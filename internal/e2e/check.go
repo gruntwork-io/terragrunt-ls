@@ -89,16 +89,22 @@ func (c *checker) fail(sentinel error, format string, args ...any) {
 	c.errs = append(c.errs, fmt.Errorf("%w: "+format, append([]any{sentinel}, args...)...))
 }
 
-// probe checks the responses at one probe: hovers have text, locations fit the
-// files they point into, and renames replace the accepted name and only it.
+// probe checks the responses at one probe: hovers have text, no definition is
+// the empty range at the cursor, locations fit the files they point into, and
+// renames replace the accepted name and only it.
 func (c *checker) probe(p *ProbeResult) {
 	at := formatPosition(p.Position)
+	filePath := uri.URI(c.fileURI).FsPath()
 
 	if p.Hover != nil && strings.TrimSpace(*p.Hover) == "" {
 		c.fail(ErrEmptyHover, "at %s", at)
 	}
 
 	for _, l := range p.Definition {
+		if l.Range == (Range{Start: p.Position, End: p.Position}) && uri.URI(l.URI).FsPath() == filePath {
+			c.fail(ErrDefinitionAtCursor, "at %s", at)
+		}
+
 		c.inBounds("definition at "+at, l)
 	}
 
@@ -132,8 +138,6 @@ func (c *checker) probe(p *ProbeResult) {
 			c.fail(ErrRename, "at %s: %q to %q, want %q to %q", at, old, e.NewText, name, RenameTo)
 		}
 	}
-
-	filePath := uri.URI(c.fileURI).FsPath()
 
 	// A rename that failed has no edits, and its error is already in the record.
 	if len(p.Rename) > 0 && !slices.ContainsFunc(p.Rename, func(e Edit) bool {

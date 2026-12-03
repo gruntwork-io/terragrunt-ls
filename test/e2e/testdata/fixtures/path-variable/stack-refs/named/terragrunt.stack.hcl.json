@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,45 +11,24 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:15",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:2:15-2:15"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "2:20",
       "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:2:20-2:20"
-      ],
       "completion": [
         "path.stack"
       ]
     },
     {
       "at": "5:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "5:2",
       "completion": [
         "stack"
-      ]
-    },
-    {
-      "at": "5:8",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:5:8-5:8"
       ]
     },
     {
@@ -68,34 +44,13 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:7:13-7:13"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:10:1-10:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "10:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "10:7",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:10:7-10:7"
       ]
     },
     {
@@ -111,63 +66,9 @@
       ]
     },
     {
-      "at": "12:3",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:13",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:12:13-12:13"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:17",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:15:17-15:17"
-      ]
-    },
-    {
-      "at": "15:23",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:15:23-15:23"
-      ]
-    },
-    {
-      "at": "15:28",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:15:28-15:28"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:17",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:16:17-16:17"
-      ]
-    },
-    {
-      "at": "16:23",
-      "definition": [
-        "path-variable/stack-refs/named/terragrunt.stack.hcl:16:23-16:23"
+      "at": "14:4",
+      "completion": [
+        "values"
       ]
     }
   ],

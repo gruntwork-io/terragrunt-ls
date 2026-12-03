@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,76 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:20",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:2:20-2:20"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:18",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:3:18-3:18"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "6:7",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:6:7-6:7"
-      ]
-    },
-    {
-      "at": "6:53",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:6:53-6:53"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "11:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:14",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:12:14-12:14"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:14:3-14:3"
       ]
     },
     {
@@ -95,101 +29,17 @@
       ]
     },
     {
-      "at": "15:5",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:18",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:15:18-15:18"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:18",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:16:18-16:18"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:19:3-19:3"
-      ]
-    },
-    {
-      "at": "20:5",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:5-20:5"
-      ]
-    },
-    {
       "at": "20:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:15-20:15"
-      ]
-    },
-    {
-      "at": "20:36",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:36-20:36"
-      ]
-    },
-    {
-      "at": "20:39",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:39-20:39"
-      ]
-    },
-    {
-      "at": "20:50",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:50-20:50"
-      ]
-    },
-    {
-      "at": "20:59",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:59-20:59"
-      ]
-    },
-    {
-      "at": "20:67",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:67-20:67"
-      ]
-    },
-    {
-      "at": "20:78",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:20:78-20:78"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "24:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:24:1-24:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "24:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "24:13",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:24:13-24:13"
       ]
     },
     {
@@ -205,65 +55,8 @@
       ]
     },
     {
-      "at": "26:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:26:3-26:3"
-      ]
-    },
-    {
-      "at": "26:47",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:26:47-26:47"
-      ]
-    },
-    {
-      "at": "26:61",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:26:61-26:61"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:3-27:3"
-      ]
-    },
-    {
-      "at": "27:47",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:47-27:47"
-      ]
-    },
-    {
-      "at": "27:55",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:55-27:55"
-      ]
-    },
-    {
-      "at": "27:67",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:67-27:67"
-      ]
-    },
-    {
-      "at": "27:75",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:75-27:75"
-      ]
-    },
-    {
-      "at": "27:85",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:27:85-27:85"
-      ]
-    },
-    {
       "at": "30:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:30:1-30:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "30:2",
@@ -272,42 +65,12 @@
       ]
     },
     {
-      "at": "31:3",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:3-31:3"
-      ]
-    },
-    {
       "at": "31:8",
-      "hover": "Returns the OpenTofu/Terraform command Terragrunt is running, e.g. `plan`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_command/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:8-31:8"
-      ]
-    },
-    {
-      "at": "31:36",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:36-31:36"
-      ]
+      "hover": "Returns the OpenTofu/Terraform command Terragrunt is running, e.g. `plan`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_command/)"
     },
     {
       "at": "31:46",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:46-31:46"
-      ]
-    },
-    {
-      "at": "31:55",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:55-31:55"
-      ]
-    },
-    {
-      "at": "31:103",
-      "definition": [
-        "regressions/dependency-remote-state-fallback-extra-args-env/module-b/terragrunt.hcl:31:103-31:103"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     }
   ],
   "formats": false

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,17 +18,8 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:2:3-2:3"
-      ],
       "references": [
         "render-json-metadata/includes/app/locals.hcl:2:3-2:5"
-      ]
-    },
-    {
-      "at": "2:9",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:2:9-2:9"
       ]
     },
     {
@@ -43,37 +31,19 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:3:3-3:3"
-      ],
       "references": [
         "render-json-metadata/includes/app/locals.hcl:3:3-3:10",
         "render-json-metadata/includes/app/locals.hcl:7:19-7:26"
       ]
     },
     {
-      "at": "3:14",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:3:14-3:14"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "render-json-metadata/includes/app/locals.hcl:7:3-7:3"
       ]
     },
     {

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,41 +11,17 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:9",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:2:9-2:9"
-      ]
-    },
-    {
-      "at": "2:33",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:2:33-2:33"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "5:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "5:2",
       "completion": [
         "unit"
-      ]
-    },
-    {
-      "at": "5:7",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:5:7-5:7"
       ]
     },
     {
@@ -64,123 +37,9 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:17",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:10:17-10:17"
-      ]
-    },
-    {
-      "at": "10:23",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:10:23-10:23"
-      ]
-    },
-    {
-      "at": "10:27",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:10:27-10:27"
-      ]
-    },
-    {
-      "at": "10:34",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:10:34-10:34"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:17",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:11:17-11:17"
-      ]
-    },
-    {
-      "at": "11:23",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:11:23-11:23"
-      ]
-    },
-    {
-      "at": "11:27",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:11:27-11:27"
-      ]
-    },
-    {
-      "at": "11:34",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:11:34-11:34"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "16:7",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:16:7-16:7"
-      ]
-    },
-    {
-      "at": "16:24",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:16:24-16:24"
-      ]
-    },
-    {
-      "at": "16:30",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:16:30-16:30"
-      ]
-    },
-    {
-      "at": "16:34",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:16:34-16:34"
-      ]
-    },
-    {
-      "at": "16:41",
-      "definition": [
-        "path-variable/stack-read-dependency/live/terragrunt.stack.hcl:16:41-16:41"
+      "at": "9:4",
+      "completion": [
+        "values"
       ]
     }
   ],

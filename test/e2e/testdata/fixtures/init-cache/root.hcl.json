@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "4:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "init-cache/root.hcl:4:1-4:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "4:2",
@@ -14,47 +11,8 @@
       ]
     },
     {
-      "at": "4:11",
-      "definition": [
-        "init-cache/root.hcl:4:11-4:11"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "init-cache/root.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:11",
-      "definition": [
-        "init-cache/root.hcl:5:11-5:11"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "init-cache/root.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:16",
-      "definition": [
-        "init-cache/root.hcl:6:16-6:16"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "init-cache/root.hcl:7:3-7:3"
-      ]
-    },
-    {
       "at": "21:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "init-cache/root.hcl:21:1-21:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "21:2",
@@ -65,59 +23,8 @@
       ]
     },
     {
-      "at": "22:3",
-      "definition": [
-        "init-cache/root.hcl:22:3-22:3"
-      ]
-    },
-    {
-      "at": "22:13",
-      "definition": [
-        "init-cache/root.hcl:22:13-22:13"
-      ]
-    },
-    {
-      "at": "23:3",
-      "definition": [
-        "init-cache/root.hcl:23:3-23:3"
-      ]
-    },
-    {
-      "at": "23:20",
-      "definition": [
-        "init-cache/root.hcl:23:20-23:20"
-      ]
-    },
-    {
-      "at": "24:5",
-      "definition": [
-        "init-cache/root.hcl:24:5-24:5"
-      ]
-    },
-    {
       "at": "24:16",
-      "hover": "Returns the OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_vars/)",
-      "definition": [
-        "init-cache/root.hcl:24:16-24:16"
-      ]
-    },
-    {
-      "at": "25:5",
-      "definition": [
-        "init-cache/root.hcl:25:5-25:5"
-      ]
-    },
-    {
-      "at": "26:8",
-      "definition": [
-        "init-cache/root.hcl:26:8-26:8"
-      ]
-    },
-    {
-      "at": "26:16",
-      "definition": [
-        "init-cache/root.hcl:26:16-26:16"
-      ]
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_vars/)"
     }
   ],
   "formats": true

@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "catalog/config4.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,37 +21,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "catalog/config4.hcl:2:3-2:3"
-      ],
       "references": [
         "catalog/config4.hcl:2:3-2:11"
       ]
     },
     {
-      "at": "2:15",
-      "definition": [
-        "catalog/config4.hcl:2:15-2:15"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
-      "definition": [
-        "catalog/config4.hcl:5:1-5:1"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "catalog/config4.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:23",
-      "definition": [
-        "catalog/config4.hcl:6:23-6:23"
-      ]
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
     }
   ],
   "formats": false

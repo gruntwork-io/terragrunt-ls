@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "1:2",
@@ -14,53 +11,8 @@
       ]
     },
     {
-      "at": "1:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:1:11-1:11"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:2:11-2:11"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:16",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:3:16-3:16"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:15",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:4:15-4:15"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "7:2",
@@ -69,53 +21,8 @@
       ]
     },
     {
-      "at": "7:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:7:11-7:11"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:8:11-8:11"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:16",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:9:16-9:16"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:15",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:10:15-10:15"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "13:2",
@@ -124,53 +31,8 @@
       ]
     },
     {
-      "at": "13:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:13:11-13:11"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:14:11-14:11"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:16",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:15:16-15:16"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:15",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:16:15-16:15"
-      ]
-    },
-    {
       "at": "19:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:19:1-19:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "19:2",
@@ -179,53 +41,8 @@
       ]
     },
     {
-      "at": "19:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:19:11-19:11"
-      ]
-    },
-    {
-      "at": "20:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:20:3-20:3"
-      ]
-    },
-    {
-      "at": "20:11",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:20:11-20:11"
-      ]
-    },
-    {
-      "at": "21:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:21:3-21:3"
-      ]
-    },
-    {
-      "at": "21:16",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:21:16-21:16"
-      ]
-    },
-    {
-      "at": "22:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:22:3-22:3"
-      ]
-    },
-    {
-      "at": "22:15",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:22:15-22:15"
-      ]
-    },
-    {
       "at": "26:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:26:1-26:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "26:2",
@@ -233,18 +50,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:27:3-27:3"
-      ]
-    },
-    {
-      "at": "27:13",
-      "definition": [
-        "codegen/generate-block/same_name_pair_error/terragrunt.hcl:27:13-27:13"
       ]
     }
   ],

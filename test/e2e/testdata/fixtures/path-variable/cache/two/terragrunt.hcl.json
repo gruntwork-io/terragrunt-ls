@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "path-variable/cache/two/terragrunt.hcl:2:3-2:6",
         "path-variable/cache/two/terragrunt.hcl:7:23-7:26"
@@ -32,23 +26,11 @@
     },
     {
       "at": "2:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:2:12-2:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:2:35-2:35"
-      ]
-    },
-    {
-      "at": "2:59",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:2:59-2:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -59,9 +41,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "path-variable/cache/two/terragrunt.hcl:3:3-3:9",
         "path-variable/cache/two/terragrunt.hcl:8:23-8:29"
@@ -69,41 +48,20 @@
     },
     {
       "at": "3:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:3:12-3:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "3:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:3:35-3:35"
-      ]
-    },
-    {
-      "at": "3:59",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:3:59-3:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:7:3-7:3"
       ]
     },
     {
@@ -141,24 +99,6 @@
       ]
     },
     {
-      "at": "7:27",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:7:27-7:27"
-      ]
-    },
-    {
-      "at": "7:34",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:7:34-7:34"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
       "rename": {
         "range": "8:23-8:29",
         "edits": [
@@ -190,18 +130,6 @@
       "references": [
         "path-variable/cache/two/terragrunt.hcl:3:3-3:9",
         "path-variable/cache/two/terragrunt.hcl:8:23-8:29"
-      ]
-    },
-    {
-      "at": "8:30",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:8:30-8:30"
-      ]
-    },
-    {
-      "at": "8:37",
-      "definition": [
-        "path-variable/cache/two/terragrunt.hcl:8:37-8:37"
       ]
     }
   ],

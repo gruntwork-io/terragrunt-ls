@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "parallelism/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "2:2",
@@ -14,46 +11,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "parallelism/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "parallelism/terragrunt.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "parallelism/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "parallelism/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "7:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "parallelism/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:39",
-      "definition": [
-        "parallelism/terragrunt.hcl:8:39-8:39"
       ]
     }
   ],

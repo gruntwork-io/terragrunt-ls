@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,38 +21,17 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:2:3-2:3"
-      ],
       "references": [
         "relative-include-cmd/terragrunt-test.hcl:2:3-2:7"
       ]
     },
     {
       "at": "2:10",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:19",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:2:19-2:19"
-      ]
-    },
-    {
-      "at": "2:27",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:2:27-2:27"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     },
     {
       "at": "2:54",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "relative-include-cmd/terragrunt-test.hcl:2:54-2:54"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -20,88 +17,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:13",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "7:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:18",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:8:18-8:18"
-      ]
-    },
-    {
-      "at": "8:29",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:8:29-8:29"
-      ]
-    },
-    {
-      "at": "8:37",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:8:37-8:37"
-      ]
-    },
-    {
-      "at": "8:45",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:8:45-8:45"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:18",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:9:18-9:18"
-      ]
-    },
-    {
-      "at": "9:29",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:9:29-9:29"
-      ]
-    },
-    {
-      "at": "9:37",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:9:37-9:37"
-      ]
-    },
-    {
-      "at": "9:45",
-      "definition": [
-        "stacks/stack-deps-mock-local/units/iam/terragrunt.hcl:9:45-9:45"
       ]
     }
   ],

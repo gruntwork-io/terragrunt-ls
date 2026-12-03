@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "3:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "tfr/version-constraint-multi/unit-c/terragrunt.hcl:3:1-3:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "3:2",
@@ -13,30 +10,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "tfr/version-constraint-multi/unit-c/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:14",
-      "definition": [
-        "tfr/version-constraint-multi/unit-c/terragrunt.hcl:4:14-4:14"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "tfr/version-constraint-multi/unit-c/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:14",
-      "definition": [
-        "tfr/version-constraint-multi/unit-c/terragrunt.hcl:5:14-5:14"
       ]
     }
   ],

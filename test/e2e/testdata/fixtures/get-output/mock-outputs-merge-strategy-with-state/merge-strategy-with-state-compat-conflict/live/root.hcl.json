@@ -2,33 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:4:3-4:3"
       ]
     },
     {
@@ -38,66 +17,12 @@
       ]
     },
     {
-      "at": "5:5",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:18",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:5:18-5:18"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:18",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:6:18-6:18"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:10:5-10:5"
-      ]
-    },
-    {
       "at": "10:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:10:15-10:15"
-      ]
-    },
-    {
-      "at": "10:36",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:10:36-10:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "10:39",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:10:39-10:39"
-      ]
-    },
-    {
-      "at": "10:66",
-      "definition": [
-        "get-output/mock-outputs-merge-strategy-with-state/merge-strategy-with-state-compat-conflict/live/root.hcl:10:66-10:66"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

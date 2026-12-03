@@ -2,46 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:10",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:26",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:3:26-3:26"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "detailed-exitcode/fail-on-first-run-with-status/terragrunt.hcl:5:5-5:5"
-      ]
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
     }
   ],
   "formats": true

@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,31 +22,13 @@
         ]
       },
       "at": "2:5",
-      "definition": [
-        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:5-2:5"
-      ],
       "references": [
         "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:5-2:12"
       ]
     },
     {
-      "at": "2:15",
-      "definition": [
-        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:15-2:15"
-      ]
-    },
-    {
       "at": "2:26",
-      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)",
-      "definition": [
-        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:26-2:26"
-      ]
-    },
-    {
-      "at": "2:45",
-      "definition": [
-        "destroy-dependent-module-errors/prod/app2/terragrunt.hcl:2:45-2:45"
-      ]
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
     }
   ],
   "formats": true

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "extra-args/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,146 +13,20 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "extra-args/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:20",
-      "definition": [
-        "extra-args/terragrunt.hcl:2:20-2:20"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "extra-args/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "4:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:4:8-4:8"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "extra-args/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
       "at": "8:10",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:10-8:10"
-      ]
-    },
-    {
-      "at": "8:31",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:31-8:31"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "8:34",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:34-8:34"
-      ]
-    },
-    {
-      "at": "8:43",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:43-8:43"
-      ]
-    },
-    {
-      "at": "8:57",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:57-8:57"
-      ]
-    },
-    {
-      "at": "8:63",
-      "definition": [
-        "extra-args/terragrunt.hcl:8:63-8:63"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     },
     {
       "at": "9:10",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:10-9:10"
-      ]
-    },
-    {
-      "at": "9:31",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:31-9:31"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "9:34",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:34-9:34"
-      ]
-    },
-    {
-      "at": "9:43",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:43-9:43"
-      ]
-    },
-    {
-      "at": "9:60",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:60-9:60"
-      ]
-    },
-    {
-      "at": "9:72",
-      "definition": [
-        "extra-args/terragrunt.hcl:9:72-9:72"
-      ]
-    },
-    {
-      "at": "12:5",
-      "definition": [
-        "extra-args/terragrunt.hcl:12:5-12:5"
-      ]
-    },
-    {
-      "at": "13:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:13:8-13:8"
-      ]
-    },
-    {
-      "at": "14:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:14:8-14:8"
-      ]
-    },
-    {
-      "at": "15:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:15:8-15:8"
-      ]
-    },
-    {
-      "at": "16:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:16:8-16:8"
-      ]
-    },
-    {
-      "at": "17:8",
-      "definition": [
-        "extra-args/terragrunt.hcl:17:8-17:8"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     }
   ],
   "formats": false

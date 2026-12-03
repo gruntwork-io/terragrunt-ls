@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "path-variable/stack-read/base/terragrunt.hcl:2:3-2:7",
         "path-variable/stack-read/base/terragrunt.hcl:6:16-6:20"
@@ -32,38 +26,23 @@
     },
     {
       "at": "2:10",
-      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:2:10-2:10"
-      ]
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
     },
     {
       "at": "2:15",
       "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:2:15-2:15"
-      ],
       "completion": [
         "path.unit"
       ]
     },
     {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "path-variable/stack-read/base/terragrunt.hcl:6:3-6:3"
       ]
     },
     {

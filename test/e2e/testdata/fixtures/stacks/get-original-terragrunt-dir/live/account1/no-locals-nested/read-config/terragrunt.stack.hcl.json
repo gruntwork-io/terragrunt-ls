@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -14,37 +11,16 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:2:12-2:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:2:35-2:35"
-      ]
-    },
-    {
-      "at": "2:59",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:2:59-2:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "5:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:5:1-5:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "5:2",
@@ -53,76 +29,13 @@
       ]
     },
     {
-      "at": "5:8",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:5:8-5:8"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:12",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:6:12-6:12"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
-      "at": "6:36",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:6:36-6:36"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:7:13-7:13"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "10:17",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:10:17-10:17"
-      ]
-    },
-    {
-      "at": "10:23",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:10:23-10:23"
-      ]
-    },
-    {
-      "at": "10:30",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:10:30-10:30"
-      ]
-    },
-    {
-      "at": "10:37",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/live/account1/no-locals-nested/read-config/terragrunt.stack.hcl:10:37-10:37"
+      "at": "9:4",
+      "completion": [
+        "values"
       ]
     }
   ],

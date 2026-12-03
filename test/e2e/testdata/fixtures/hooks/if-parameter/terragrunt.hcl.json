@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -23,9 +20,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "hooks/if-parameter/terragrunt.hcl:2:3-2:11",
         "hooks/if-parameter/terragrunt.hcl:7:16-7:24",
@@ -33,17 +27,8 @@
       ]
     },
     {
-      "at": "2:14",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:2:14-2:14"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -51,24 +36,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:16",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:6:16-6:16"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:7:5-7:5"
       ]
     },
     {
@@ -112,60 +79,6 @@
       ]
     },
     {
-      "at": "8:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:18",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:8:18-8:18"
-      ]
-    },
-    {
-      "at": "8:27",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:8:27-8:27"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:17",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:9:17-9:17"
-      ]
-    },
-    {
-      "at": "9:25",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:9:25-9:25"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:15",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:12:15-12:15"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:13:5-13:5"
-      ]
-    },
-    {
       "rename": {
         "range": "13:17-13:25",
         "edits": [
@@ -203,42 +116,6 @@
         "hooks/if-parameter/terragrunt.hcl:2:3-2:11",
         "hooks/if-parameter/terragrunt.hcl:7:16-7:24",
         "hooks/if-parameter/terragrunt.hcl:13:17-13:25"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:18",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:14:18-14:18"
-      ]
-    },
-    {
-      "at": "14:27",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:14:27-14:27"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:17",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:15:17-15:17"
-      ]
-    },
-    {
-      "at": "15:25",
-      "definition": [
-        "hooks/if-parameter/terragrunt.hcl:15:25-15:25"
       ]
     }
   ],

@@ -1,195 +1,20 @@
 {
   "diagnostics": [
-    "2:10-2:18 error [HCL] Error in function call: Call to function \"get_env\" failed: EnvVarNotFoundError: Required environment variable TG_TEST_VARIABLES_KIND - not found.",
-    "2:10-2:18 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+    "2:10-2:18 error [HCL] Error in function call: Call to function \"get_env\" failed: EnvVarNotFoundError: Required environment variable TG_TEST_VARIABLES_KIND - not found."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:2:3-2:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "2:10",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "2:19",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:2:19-2:19"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:4:3-4:3"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     },
     {
       "at": "4:4",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:22",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:7:22-7:22"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:24",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:8:24-8:24"
-      ]
-    },
-    {
-      "at": "8:32",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:8:32-8:32"
-      ]
-    },
-    {
-      "at": "8:38",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:8:38-8:38"
-      ]
-    },
-    {
-      "at": "9:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:9:5-9:5"
-      ]
-    },
-    {
-      "at": "9:25",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:9:25-9:25"
-      ]
-    },
-    {
-      "at": "9:33",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:9:33-9:33"
-      ]
-    },
-    {
-      "at": "9:41",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:9:41-9:41"
-      ]
-    },
-    {
-      "at": "9:48",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:9:48-9:48"
-      ]
-    },
-    {
-      "at": "10:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:10:5-10:5"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "12:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:12:5-12:5"
-      ]
-    },
-    {
-      "at": "12:23",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:12:23-12:23"
-      ]
-    },
-    {
-      "at": "12:26",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:12:26-12:26"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:13:5-13:5"
-      ]
-    },
-    {
-      "at": "13:23",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:13:23-13:23"
-      ]
-    },
-    {
-      "at": "13:26",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:13:26-13:26"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:23",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:14:23-14:23"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:23",
-      "definition": [
-        "variables-block/values/terragrunt.hcl:15:23-15:23"
       ]
     }
   ],

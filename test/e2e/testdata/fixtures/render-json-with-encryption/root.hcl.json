@@ -2,33 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "render-json-with-encryption/root.hcl:1:1-1:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "1:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:14",
-      "definition": [
-        "render-json-with-encryption/root.hcl:2:14-2:14"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:3:3-3:3"
       ]
     },
     {
@@ -38,83 +17,8 @@
       ]
     },
     {
-      "at": "4:5",
-      "definition": [
-        "render-json-with-encryption/root.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:13",
-      "definition": [
-        "render-json-with-encryption/root.hcl:4:13-4:13"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "render-json-with-encryption/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:18",
-      "definition": [
-        "render-json-with-encryption/root.hcl:5:18-5:18"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "render-json-with-encryption/root.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "render-json-with-encryption/root.hcl:8:13-8:13"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "render-json-with-encryption/root.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:21",
-      "definition": [
-        "render-json-with-encryption/root.hcl:11:21-11:21"
-      ]
-    },
-    {
-      "at": "12:5",
-      "definition": [
-        "render-json-with-encryption/root.hcl:12:5-12:5"
-      ]
-    },
-    {
-      "at": "12:21",
-      "definition": [
-        "render-json-with-encryption/root.hcl:12:21-12:21"
-      ]
-    },
-    {
       "at": "16:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "render-json-with-encryption/root.hcl:16:1-16:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "16:2",
@@ -123,64 +27,13 @@
       ]
     },
     {
-      "at": "16:11",
-      "definition": [
-        "render-json-with-encryption/root.hcl:16:11-16:11"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:11",
-      "definition": [
-        "render-json-with-encryption/root.hcl:17:11-17:11"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:18:3-18:3"
-      ]
-    },
-    {
-      "at": "18:16",
-      "definition": [
-        "render-json-with-encryption/root.hcl:18:16-18:16"
-      ]
-    },
-    {
-      "at": "19:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:19:3-19:3"
-      ]
-    },
-    {
       "at": "26:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "render-json-with-encryption/root.hcl:26:1-26:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "26:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "render-json-with-encryption/root.hcl:27:3-27:3"
-      ]
-    },
-    {
-      "at": "27:17",
-      "definition": [
-        "render-json-with-encryption/root.hcl:27:17-27:17"
       ]
     }
   ],

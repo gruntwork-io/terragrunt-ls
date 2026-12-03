@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "render-json-metadata/dependency/dependency/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -24,31 +21,13 @@
         ]
       },
       "at": "3:5",
-      "definition": [
-        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:5-3:5"
-      ],
       "references": [
         "render-json-metadata/dependency/dependency/terragrunt.hcl:3:5-3:6"
       ]
     },
     {
       "at": "3:9",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:9-3:9"
-      ]
-    },
-    {
-      "at": "3:18",
-      "definition": [
-        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:18-3:18"
-      ]
-    },
-    {
-      "at": "3:26",
-      "definition": [
-        "render-json-metadata/dependency/dependency/terragrunt.hcl:3:26-3:26"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     }
   ],
   "formats": true

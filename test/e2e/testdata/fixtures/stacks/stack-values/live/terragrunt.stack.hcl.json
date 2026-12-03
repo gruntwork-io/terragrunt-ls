@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "3:15-3:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
-    "3:15-3:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "2:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:2:1-2:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "2:2",
@@ -18,78 +11,18 @@
       ]
     },
     {
-      "at": "2:8",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:2:8-2:8"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
       "at": "3:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:3:15-3:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "3:31",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:3:31-3:31"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:11",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:4:11-4:11"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "6:5",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:16",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:6:16-6:16"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:12",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:7:12-7:12"
+      "at": "5:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "11:1",
-      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:11:1-11:1"
-      ]
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
     },
     {
       "at": "11:2",
@@ -98,70 +31,13 @@
       ]
     },
     {
-      "at": "11:8",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:11:8-11:8"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:12:3-12:3"
-      ]
-    },
-    {
       "at": "12:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:12:15-12:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "12:31",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:12:31-12:31"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:11",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:13:11-13:11"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "15:7",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:15:7-15:7"
-      ]
-    },
-    {
-      "at": "15:18",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:15:18-15:18"
-      ]
-    },
-    {
-      "at": "16:7",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:16:7-16:7"
-      ]
-    },
-    {
-      "at": "16:14",
-      "definition": [
-        "stacks/stack-values/live/terragrunt.stack.hcl:16:14-16:14"
+      "at": "14:4",
+      "completion": [
+        "values"
       ]
     }
   ],

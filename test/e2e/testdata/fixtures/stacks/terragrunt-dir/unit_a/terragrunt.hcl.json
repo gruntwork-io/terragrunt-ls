@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "3:10-3:33 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "2:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "2:2",
@@ -17,36 +11,12 @@
       ]
     },
     {
-      "at": "2:10",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:2:10-2:10"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
       "at": "3:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:3:10-3:10"
-      ]
-    },
-    {
-      "at": "3:34",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:3:34-3:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "6:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "6:2",
@@ -57,46 +27,13 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "10:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "11:20",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:11:20-11:20"
-      ]
-    },
-    {
-      "at": "11:27",
-      "definition": [
-        "stacks/terragrunt-dir/unit_a/terragrunt.hcl:11:27-11:27"
       ]
     }
   ],

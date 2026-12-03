@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "4:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:4:1-4:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "4:2",
@@ -16,23 +13,8 @@
       ]
     },
     {
-      "at": "5:3",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:5:13-5:13"
-      ]
-    },
-    {
       "at": "8:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:8:1-8:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "8:2",
@@ -49,32 +31,14 @@
         ]
       },
       "at": "11:3",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:11:3-11:3"
-      ],
       "references": [
         "regressions/run-cmd-include-output/root.hcl:11:3-11:11",
         "regressions/run-cmd-include-output/root.hcl:14:58-14:66"
       ]
     },
     {
-      "at": "11:14",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:11:14-11:14"
-      ]
-    },
-    {
       "at": "11:22",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:11:22-11:22"
-      ]
-    },
-    {
-      "at": "11:46",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:11:46-11:46"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -85,9 +49,6 @@
         ]
       },
       "at": "14:3",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:14:3-14:3"
-      ],
       "references": [
         "regressions/run-cmd-include-output/root.hcl:14:3-14:9",
         "regressions/run-cmd-include-output/root.hcl:18:18-18:24"
@@ -95,16 +56,7 @@
     },
     {
       "at": "14:12",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:14:12-14:12"
-      ]
-    },
-    {
-      "at": "14:21",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:14:21-14:21"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     },
     {
       "rename": {
@@ -141,28 +93,13 @@
       ]
     },
     {
-      "at": "14:67",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:14:67-14:67"
-      ]
-    },
-    {
       "at": "17:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:17:1-17:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "17:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "regressions/run-cmd-include-output/root.hcl:18:3-18:3"
       ]
     },
     {

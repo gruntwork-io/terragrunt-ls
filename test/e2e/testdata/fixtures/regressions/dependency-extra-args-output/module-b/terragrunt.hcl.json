@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "4:16-4:17 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
-    "7:17-7:18 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -20,202 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:20",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:2:20-2:20"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:18",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:3:18-3:18"
-      ]
-    },
-    {
-      "at": "3:26",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:3:26-3:26"
-      ]
-    },
-    {
-      "at": "3:34",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:3:34-3:34"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "5:7",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:5:7-5:7"
-      ]
-    },
-    {
-      "at": "5:23",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:5:23-5:23"
-      ]
-    },
-    {
-      "at": "5:34",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:5:34-5:34"
-      ]
-    },
-    {
-      "at": "5:43",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:5:43-5:43"
-      ]
-    },
-    {
-      "at": "5:51",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:5:51-5:51"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:19",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:19-7:19"
-      ]
-    },
-    {
-      "at": "7:27",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:27-7:27"
-      ]
-    },
-    {
-      "at": "7:33",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:33-7:33"
-      ]
-    },
-    {
-      "at": "7:44",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:44-7:44"
-      ]
-    },
-    {
-      "at": "7:53",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:53-7:53"
-      ]
-    },
-    {
-      "at": "7:61",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:7:61-7:61"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:11:1-11:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "11:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "11:13",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:11:13-11:13"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:46",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:12:46-12:46"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:47",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:13:47-13:47"
-      ]
-    },
-    {
-      "at": "13:61",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:13:61-13:61"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:47",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:47-14:47"
-      ]
-    },
-    {
-      "at": "14:55",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:55-14:55"
-      ]
-    },
-    {
-      "at": "14:67",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:67-14:67"
-      ]
-    },
-    {
-      "at": "14:75",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:75-14:75"
-      ]
-    },
-    {
-      "at": "14:85",
-      "definition": [
-        "regressions/dependency-extra-args-output/module-b/terragrunt.hcl:14:85-14:85"
       ]
     }
   ],

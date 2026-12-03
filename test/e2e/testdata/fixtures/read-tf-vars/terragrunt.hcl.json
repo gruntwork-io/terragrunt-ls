@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,9 +22,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7",
         "read-tf-vars/terragrunt.hcl:6:24-6:28",
@@ -37,23 +31,8 @@
       ]
     },
     {
-      "at": "2:18",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:2:18-2:18"
-      ]
-    },
-    {
       "at": "2:29",
-      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:2:29-2:29"
-      ]
-    },
-    {
-      "at": "2:47",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:2:47-2:47"
-      ]
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
     },
     {
       "rename": {
@@ -66,9 +45,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12",
         "read-tf-vars/terragrunt.hcl:11:27-11:36",
@@ -77,23 +53,8 @@
       ]
     },
     {
-      "at": "3:18",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:3:18-3:18"
-      ]
-    },
-    {
       "at": "3:29",
-      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:3:29-3:29"
-      ]
-    },
-    {
-      "at": "3:47",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:3:47-3:47"
-      ]
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
     },
     {
       "rename": {
@@ -103,31 +64,13 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:4:3-4:13"
       ]
     },
     {
-      "at": "4:18",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:4:18-4:18"
-      ]
-    },
-    {
       "at": "4:29",
-      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:4:29-4:29"
-      ]
-    },
-    {
-      "at": "4:47",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:4:47-4:47"
-      ]
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
     },
     {
       "rename": {
@@ -137,31 +80,13 @@
         ]
       },
       "at": "5:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:5:3-5:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:5:3-5:15"
       ]
     },
     {
-      "at": "5:18",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:5:18-5:18"
-      ]
-    },
-    {
       "at": "5:29",
-      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:5:29-5:29"
-      ]
-    },
-    {
-      "at": "5:47",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:5:47-5:47"
-      ]
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
     },
     {
       "rename": {
@@ -171,9 +96,6 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:6:3-6:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:6:3-6:13"
       ]
@@ -225,12 +147,6 @@
       ]
     },
     {
-      "at": "6:29",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:6:29-6:29"
-      ]
-    },
-    {
       "rename": {
         "range": "7:3-7:11",
         "edits": [
@@ -238,9 +154,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:7:3-7:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:7:3-7:11"
       ]
@@ -292,12 +205,6 @@
       ]
     },
     {
-      "at": "7:29",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:7:29-7:29"
-      ]
-    },
-    {
       "rename": {
         "range": "8:3-8:13",
         "edits": [
@@ -305,9 +212,6 @@
         ]
       },
       "at": "8:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:8:3-8:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:8:3-8:13"
       ]
@@ -359,12 +263,6 @@
       ]
     },
     {
-      "at": "8:29",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:8:29-8:29"
-      ]
-    },
-    {
       "rename": {
         "range": "9:3-9:11",
         "edits": [
@@ -372,9 +270,6 @@
         ]
       },
       "at": "9:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:9:3-9:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:9:3-9:11"
       ]
@@ -426,12 +321,6 @@
       ]
     },
     {
-      "at": "9:29",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:9:29-9:29"
-      ]
-    },
-    {
       "rename": {
         "range": "11:3-11:18",
         "edits": [
@@ -439,9 +328,6 @@
         ]
       },
       "at": "11:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:11:3-11:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:11:3-11:18"
       ]
@@ -489,12 +375,6 @@
       ]
     },
     {
-      "at": "11:37",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:11:37-11:37"
-      ]
-    },
-    {
       "rename": {
         "range": "12:3-12:16",
         "edits": [
@@ -502,9 +382,6 @@
         ]
       },
       "at": "12:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:12:3-12:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:12:3-12:16"
       ]
@@ -552,12 +429,6 @@
       ]
     },
     {
-      "at": "12:37",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:12:37-12:37"
-      ]
-    },
-    {
       "rename": {
         "range": "13:3-13:18",
         "edits": [
@@ -565,9 +436,6 @@
         ]
       },
       "at": "13:3",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:13:3-13:3"
-      ],
       "references": [
         "read-tf-vars/terragrunt.hcl:13:3-13:18"
       ]
@@ -612,12 +480,6 @@
         "read-tf-vars/terragrunt.hcl:11:27-11:36",
         "read-tf-vars/terragrunt.hcl:12:27-12:36",
         "read-tf-vars/terragrunt.hcl:13:27-13:36"
-      ]
-    },
-    {
-      "at": "13:37",
-      "definition": [
-        "read-tf-vars/terragrunt.hcl:13:37-13:37"
       ]
     }
   ],

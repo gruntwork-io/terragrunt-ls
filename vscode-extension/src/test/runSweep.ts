@@ -35,6 +35,8 @@ async function main(): Promise<void> {
 				'terragrunt-ls.fetchDocs': false,
 				// Completion would otherwise add words from open documents to the server's items.
 				'editor.wordBasedSuggestions': 'off',
+				// The fixtures are a git repository, which the built-in git extension would scan.
+				'git.enabled': false,
 				'workbench.startupEditor': 'none',
 				'extensions.autoUpdate': false,
 				'telemetry.telemetryLevel': 'off',

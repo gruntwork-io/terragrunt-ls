@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
@@ -14,23 +11,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:11",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:2:11-2:11"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "5:2",
@@ -41,23 +23,8 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "6:13",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:6:13-6:13"
-      ]
-    },
-    {
       "at": "9:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "9:2",
@@ -66,34 +33,13 @@
       ]
     },
     {
-      "at": "10:3",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:13",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:10:13-10:13"
-      ]
-    },
-    {
       "at": "13:1",
-      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:13:1-13:1"
-      ]
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
     },
     {
       "at": "13:2",
       "completion": [
         "prevent_destroy"
-      ]
-    },
-    {
-      "at": "13:19",
-      "definition": [
-        "download/local-with-prevent-destroy-dependencies/module-b/terragrunt.hcl:13:19-13:19"
       ]
     }
   ],

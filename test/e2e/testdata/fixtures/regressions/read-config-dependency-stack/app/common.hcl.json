@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:1:13-1:13"
       ]
     },
     {
@@ -32,82 +23,13 @@
       ]
     },
     {
-      "at": "4:3",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:13",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:5:13-5:13"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:47",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:7:47-7:47"
-      ]
-    },
-    {
-      "at": "7:59",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:7:59-7:59"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:10:1-10:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "10:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "11:14",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:11:14-11:14"
-      ]
-    },
-    {
-      "at": "11:25",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:11:25-11:25"
-      ]
-    },
-    {
-      "at": "11:29",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:11:29-11:29"
-      ]
-    },
-    {
-      "at": "11:37",
-      "definition": [
-        "regressions/read-config-dependency-stack/app/common.hcl:11:37-11:37"
       ]
     }
   ],

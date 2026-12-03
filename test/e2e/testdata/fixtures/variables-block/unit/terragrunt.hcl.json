@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -40,10 +31,7 @@
     },
     {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
@@ -52,65 +40,8 @@
       ]
     },
     {
-      "at": "5:12",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:5:12-5:12"
-      ]
-    },
-    {
-      "at": "5:25",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:5:25-5:25"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:7:1-7:1"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:15",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:8:15-8:15"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:14",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:9:14-9:14"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "10:14",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:10:14-10:14"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:3-11:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "11:4",
@@ -119,88 +50,13 @@
       ]
     },
     {
-      "at": "11:16",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:16-11:16"
-      ]
-    },
-    {
-      "at": "11:26",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:26-11:26"
-      ]
-    },
-    {
-      "at": "11:34",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:34-11:34"
-      ]
-    },
-    {
-      "at": "11:43",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:43-11:43"
-      ]
-    },
-    {
-      "at": "11:49",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:49-11:49"
-      ]
-    },
-    {
-      "at": "11:61",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:61-11:61"
-      ]
-    },
-    {
-      "at": "11:64",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:11:64-11:64"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:14:1-14:1"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:15:3-15:3"
-      ]
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
       "at": "15:4",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "15:14",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:15:14-15:14"
-      ]
-    },
-    {
-      "at": "15:26",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:15:26-15:26"
-      ]
-    },
-    {
-      "at": "15:32",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:15:32-15:32"
-      ]
-    },
-    {
-      "at": "15:42",
-      "definition": [
-        "variables-block/unit/terragrunt.hcl:15:42-15:42"
       ]
     }
   ],

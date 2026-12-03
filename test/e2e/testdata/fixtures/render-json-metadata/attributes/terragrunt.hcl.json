@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:2:3-2:3"
       ]
     },
     {
@@ -60,12 +51,6 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
       "rename": {
         "range": "3:21-3:31",
         "edits": [
@@ -106,17 +91,8 @@
       ]
     },
     {
-      "at": "3:32",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:3:32-3:32"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "6:2",
@@ -134,9 +110,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:3"
-      ],
       "references": [
         "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
         "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
@@ -144,17 +117,8 @@
       ]
     },
     {
-      "at": "7:17",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:7:17-7:17"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)"
     },
     {
       "at": "10:2",
@@ -163,17 +127,8 @@
       ]
     },
     {
-      "at": "10:17",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:10:17-10:17"
-      ]
-    },
-    {
       "at": "12:1",
-      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:12:1-12:1"
-      ]
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
     },
     {
       "at": "12:2",
@@ -182,17 +137,8 @@
       ]
     },
     {
-      "at": "12:19",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:12:19-12:19"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
     },
     {
       "at": "14:2",
@@ -201,47 +147,8 @@
       ]
     },
     {
-      "at": "15:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:8",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:15:8-15:8"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:15",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:16:15-16:15"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
-      "at": "17:12",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:17:12-17:12"
-      ]
-    },
-    {
       "at": "20:1",
-      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:20:1-20:1"
-      ]
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
     },
     {
       "at": "20:2",
@@ -250,17 +157,8 @@
       ]
     },
     {
-      "at": "20:13",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:20:13-20:13"
-      ]
-    },
-    {
       "at": "21:1",
-      "hover": "Sets the STS session duration, in seconds, for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_duration/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:21:1-21:1"
-      ]
+      "hover": "Sets the STS session duration, in seconds, for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_duration/)"
     },
     {
       "at": "21:2",
@@ -270,10 +168,7 @@
     },
     {
       "at": "23:1",
-      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:23:1-23:1"
-      ]
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
     },
     {
       "at": "23:2",
@@ -283,29 +178,11 @@
     },
     {
       "at": "23:20",
-      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:23:20-23:20"
-      ]
-    },
-    {
-      "at": "23:29",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:23:29-23:29"
-      ]
-    },
-    {
-      "at": "23:43",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:23:43-23:43"
-      ]
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
     },
     {
       "at": "24:1",
-      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:24:1-24:1"
-      ]
+      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)"
     },
     {
       "at": "24:2",
@@ -314,77 +191,17 @@
       ]
     },
     {
-      "at": "24:33",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:24:33-24:33"
-      ]
-    },
-    {
       "at": "26:1",
-      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:26:1-26:1"
-      ]
-    },
-    {
-      "at": "27:3",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:27:3-27:3"
-      ]
-    },
-    {
-      "at": "27:10",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:27:10-27:10"
-      ]
-    },
-    {
-      "at": "28:5",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:28:5-28:5"
-      ]
-    },
-    {
-      "at": "29:8",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:29:8-29:8"
-      ]
-    },
-    {
-      "at": "30:8",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:30:8-30:8"
-      ]
-    },
-    {
-      "at": "32:5",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:32:5-32:5"
-      ]
-    },
-    {
-      "at": "33:5",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:33:5-33:5"
-      ]
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
     },
     {
       "at": "37:1",
-      "hover": "Sets the STS session name for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_session_name/)",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:37:1-37:1"
-      ]
+      "hover": "Sets the STS session name for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_session_name/)"
     },
     {
       "at": "37:2",
       "completion": [
         "iam_assume_role_session_name"
-      ]
-    },
-    {
-      "at": "37:33",
-      "definition": [
-        "render-json-metadata/attributes/terragrunt.hcl:37:33-37:33"
       ]
     }
   ],

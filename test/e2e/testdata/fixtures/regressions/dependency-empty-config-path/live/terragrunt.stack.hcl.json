@@ -1,15 +1,8 @@
 {
-  "diagnostics": [
-    "4:15-4:29 error [HCL] Error in function call: Call to function \"get_repo_root\" failed: go_repo_root: no enclosing git repository.",
-    "4:15-4:29 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "2:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:2:1-2:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "2:2",
@@ -18,46 +11,13 @@
       ]
     },
     {
-      "at": "2:7",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:2:7-2:7"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:3:13-3:13"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:4:3-4:3"
-      ]
-    },
-    {
       "at": "4:15",
-      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:4:15-4:15"
-      ]
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
     },
     {
-      "at": "4:31",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:4:31-4:31"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "regressions/dependency-empty-config-path/live/terragrunt.stack.hcl:6:3-6:3"
+      "at": "6:4",
+      "completion": [
+        "values"
       ]
     }
   ],

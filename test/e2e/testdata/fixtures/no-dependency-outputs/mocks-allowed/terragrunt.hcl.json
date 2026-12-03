@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
       "completion": [
         "dependency"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -32,76 +23,13 @@
       ]
     },
     {
-      "at": "4:3",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:10",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:5:10-5:10"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:47",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:7:47-7:47"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "10:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "11:7",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:11:7-11:7"
-      ]
-    },
-    {
-      "at": "11:18",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:11:18-11:18"
-      ]
-    },
-    {
-      "at": "11:22",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:11:22-11:22"
-      ]
-    },
-    {
-      "at": "11:30",
-      "definition": [
-        "no-dependency-outputs/mocks-allowed/terragrunt.hcl:11:30-11:30"
       ]
     }
   ],

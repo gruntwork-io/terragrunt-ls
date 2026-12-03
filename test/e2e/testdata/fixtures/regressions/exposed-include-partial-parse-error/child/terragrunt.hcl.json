@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -52,10 +43,7 @@
     },
     {
       "at": "6:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "6:2",
@@ -66,23 +54,8 @@
       ]
     },
     {
-      "at": "7:3",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:7:13-7:13"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "10:2",
@@ -99,44 +72,14 @@
         ]
       },
       "at": "11:3",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:3"
-      ],
       "references": [
         "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9",
         "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23"
       ]
     },
     {
-      "at": "11:12",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:12-11:12"
-      ]
-    },
-    {
-      "at": "11:20",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:20-11:20"
-      ]
-    },
-    {
-      "at": "11:25",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:25-11:25"
-      ]
-    },
-    {
-      "at": "11:32",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:32-11:32"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "14:2",
@@ -145,9 +88,9 @@
       ]
     },
     {
-      "at": "15:3",
-      "definition": [
-        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:3-15:3"
+      "at": "15:4",
+      "completion": [
+        "values"
       ]
     },
     {

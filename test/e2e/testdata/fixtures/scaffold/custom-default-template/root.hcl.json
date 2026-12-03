@@ -5,22 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)",
-      "definition": [
-        "scaffold/custom-default-template/root.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "scaffold/custom-default-template/root.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:23",
-      "definition": [
-        "scaffold/custom-default-template/root.hcl:2:23-2:23"
-      ]
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
     }
   ],
   "formats": false

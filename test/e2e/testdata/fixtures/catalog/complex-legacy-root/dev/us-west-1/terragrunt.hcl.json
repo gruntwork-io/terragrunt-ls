@@ -1,14 +1,8 @@
 {
-  "diagnostics": [
-    "17:10-17:33 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
-  ],
   "probes": [
     {
       "at": "16:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "catalog/complex-legacy-root/dev/us-west-1/terragrunt.hcl:16:1-16:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "16:2",
@@ -17,29 +11,8 @@
       ]
     },
     {
-      "at": "16:10",
-      "definition": [
-        "catalog/complex-legacy-root/dev/us-west-1/terragrunt.hcl:16:10-16:10"
-      ]
-    },
-    {
-      "at": "17:3",
-      "definition": [
-        "catalog/complex-legacy-root/dev/us-west-1/terragrunt.hcl:17:3-17:3"
-      ]
-    },
-    {
       "at": "17:10",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "catalog/complex-legacy-root/dev/us-west-1/terragrunt.hcl:17:10-17:10"
-      ]
-    },
-    {
-      "at": "17:34",
-      "definition": [
-        "catalog/complex-legacy-root/dev/us-west-1/terragrunt.hcl:17:34-17:34"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     }
   ],
   "formats": false

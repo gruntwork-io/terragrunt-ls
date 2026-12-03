@@ -18,6 +18,8 @@ If a configuration has a [`values`](https://docs.terragrunt.com/reference/hcl/bl
 
 A required value that nothing sets is not an error. A unit or stack in a catalog has no `terragrunt.values.hcl`, so the server cannot tell whether anything sets the value.
 
+The server does not report Terragrunt's `Unsuitable value: value must be known` error. A value is unknown either because the server cannot compute it, such as a dependency's outputs or a value that a stack supplies, or because of another error, which has a diagnostic of its own where it happens. A local that the file does not declare is such an error.
+
 Terragrunt rejects a `values` block in an included file. The server reports one in `terragrunt.autoinclude.hcl` as an error. It reports one in another included file, such as a `root.hcl`, once a unit that includes the file is open in the editor.
 
 ## HoverProvider
@@ -41,6 +43,8 @@ When a Language Server client requests to go to a definition, the server will pr
 At the moment, the only definition target that is supported is includes. When requesting to go to the definition of an include, the server will provide the location of the included file.
 
 Going to the definition of `values.<name>` jumps to the label of the `value` block that declares it.
+
+When there is no definition, the server answers `null`, and the editor reports that there is none.
 
 ## CompletionProvider
 

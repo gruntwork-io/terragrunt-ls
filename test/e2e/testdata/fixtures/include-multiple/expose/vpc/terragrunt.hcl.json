@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "include-multiple/expose/vpc/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,23 +13,8 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "include-multiple/expose/vpc/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "include-multiple/expose/vpc/terragrunt.hcl:2:15-2:15"
-      ]
-    },
-    {
-      "at": "2:36",
-      "definition": [
-        "include-multiple/expose/vpc/terragrunt.hcl:2:36-2:36"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

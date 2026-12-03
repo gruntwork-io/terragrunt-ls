@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:2:3-2:3"
       ]
     },
     {
@@ -26,29 +17,8 @@
       ]
     },
     {
-      "at": "2:12",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:2:12-2:12"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:19",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:3:19-3:19"
-      ]
-    },
-    {
       "at": "7:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:7:1-7:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "7:2",
@@ -56,18 +26,6 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
-      ]
-    },
-    {
-      "at": "8:3",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:8:3-8:3"
-      ]
-    },
-    {
-      "at": "8:13",
-      "definition": [
-        "validate-inputs/fail-unused-inputs/terragrunt.hcl:8:13-8:13"
       ]
     }
   ],

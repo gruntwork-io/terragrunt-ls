@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "partial-parse/partial-inheritance/root.hcl:1:1-1:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "1:2",
@@ -14,34 +11,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "partial-parse/partial-inheritance/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:13",
-      "definition": [
-        "partial-parse/partial-inheritance/root.hcl:3:13-3:13"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
-      "definition": [
-        "partial-parse/partial-inheritance/root.hcl:6:1-6:1"
-      ]
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
     },
     {
       "at": "6:2",
       "completion": [
         "prevent_destroy"
-      ]
-    },
-    {
-      "at": "6:19",
-      "definition": [
-        "partial-parse/partial-inheritance/root.hcl:6:19-6:19"
       ]
     }
   ],

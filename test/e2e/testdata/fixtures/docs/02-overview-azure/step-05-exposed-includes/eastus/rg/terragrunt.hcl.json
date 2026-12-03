@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
     {
       "at": "1:2",
       "completion": [
         "include"
-      ]
-    },
-    {
-      "at": "1:10",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:1:10-1:10"
       ]
     },
     {
@@ -52,10 +43,7 @@
     },
     {
       "at": "6:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "6:2",
@@ -73,9 +61,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:3-7:3"
-      ],
       "references": [
         "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:3-7:9",
         "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:15:60-15:66",
@@ -83,35 +68,8 @@
       ]
     },
     {
-      "at": "7:12",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:12-7:12"
-      ]
-    },
-    {
-      "at": "7:20",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:20-7:20"
-      ]
-    },
-    {
-      "at": "7:25",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:25-7:25"
-      ]
-    },
-    {
-      "at": "7:32",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:32-7:32"
-      ]
-    },
-    {
       "at": "10:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:10:1-10:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "10:2",
@@ -122,40 +80,13 @@
       ]
     },
     {
-      "at": "11:3",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:11:3-11:3"
-      ]
-    },
-    {
-      "at": "11:13",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:11:13-11:13"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:14:1-14:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "14:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:15",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:15:15-15:15"
       ]
     },
     {
@@ -199,12 +130,6 @@
       ]
     },
     {
-      "at": "16:3",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:16:3-16:3"
-      ]
-    },
-    {
       "rename": {
         "range": "16:20-16:26",
         "edits": [
@@ -242,36 +167,6 @@
         "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:7:3-7:9",
         "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:15:60-15:66",
         "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:16:20-16:26"
-      ]
-    },
-    {
-      "at": "18:3",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:18:3-18:3"
-      ]
-    },
-    {
-      "at": "19:5",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:19:5-19:5"
-      ]
-    },
-    {
-      "at": "19:12",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:19:12-19:12"
-      ]
-    },
-    {
-      "at": "20:5",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:20:5-20:5"
-      ]
-    },
-    {
-      "at": "20:20",
-      "definition": [
-        "docs/02-overview-azure/step-05-exposed-includes/eastus/rg/terragrunt.hcl:20:20-20:20"
       ]
     }
   ],

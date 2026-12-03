@@ -465,19 +465,6 @@ func TestState_Definition(t *testing.T) {
 					RPC: "2.0",
 					ID:  new(1),
 				},
-				Result: protocol.Location{
-					URI: unitURI,
-					Range: protocol.Range{
-						Start: protocol.Position{
-							Line:      0,
-							Character: 0,
-						},
-						End: protocol.Position{
-							Line:      0,
-							Character: 0,
-						},
-					},
-				},
 			},
 		},
 		{
@@ -494,7 +481,7 @@ func TestState_Definition(t *testing.T) {
 					RPC: "2.0",
 					ID:  new(1),
 				},
-				Result: protocol.Location{
+				Result: new(protocol.Location{
 					URI: rootURI,
 					Range: protocol.Range{
 						Start: protocol.Position{
@@ -506,7 +493,7 @@ func TestState_Definition(t *testing.T) {
 							Character: 0,
 						},
 					},
-				},
+				}),
 			},
 		},
 		{
@@ -523,7 +510,7 @@ func TestState_Definition(t *testing.T) {
 					RPC: "2.0",
 					ID:  new(1),
 				},
-				Result: protocol.Location{
+				Result: new(protocol.Location{
 					URI: rootURI,
 					Range: protocol.Range{
 						Start: protocol.Position{
@@ -535,7 +522,7 @@ func TestState_Definition(t *testing.T) {
 							Character: 0,
 						},
 					},
-				},
+				}),
 			},
 		},
 		{
@@ -552,7 +539,7 @@ func TestState_Definition(t *testing.T) {
 					RPC: "2.0",
 					ID:  new(1),
 				},
-				Result: protocol.Location{
+				Result: new(protocol.Location{
 					URI: vpcURI,
 					Range: protocol.Range{
 						Start: protocol.Position{
@@ -564,7 +551,7 @@ func TestState_Definition(t *testing.T) {
 							Character: 0,
 						},
 					},
-				},
+				}),
 			},
 		},
 	}
@@ -834,10 +821,8 @@ func TestState_Definition_StackFile(t *testing.T) {
 	path   = "vpc"
 }`)
 
-	pos := protocol.Position{Line: 0, Character: 0}
-	def := state.Definition(l, v, 1, stackURI, pos)
-	assert.Equal(t, stackURI, def.Result.URI)
-	assert.Equal(t, pos, def.Result.Range.Start)
+	def := state.Definition(l, v, 1, stackURI, protocol.Position{Line: 0, Character: 0})
+	assert.Nil(t, def.Result)
 }
 
 func TestState_TextDocumentFormatting(t *testing.T) {

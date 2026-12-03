@@ -2,49 +2,5 @@
   "diagnostics": [
     "1:1-1:6 error [HCL] Unsupported argument: An argument named \"units\" is not expected here."
   ],
-  "probes": [
-    {
-      "at": "1:1",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:13",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:4:13-4:13"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:6:3-6:3"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:13",
-      "definition": [
-        "hcl-filter/fmt/stacks/already-formatted/stack2/terragrunt.stack.hcl:7:13-7:13"
-      ]
-    }
-  ],
   "formats": false
 }

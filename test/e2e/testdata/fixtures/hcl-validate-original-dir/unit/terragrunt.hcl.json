@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "2:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "hcl-validate-original-dir/unit/terragrunt.hcl:3:3-3:9",
         "hcl-validate-original-dir/unit/terragrunt.hcl:7:17-7:23"
@@ -32,41 +26,20 @@
     },
     {
       "at": "3:12",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:3:12-3:12"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "3:38",
-      "hover": "Returns the absolute path of the directory of the unit or stack file that Terragrunt is parsing.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_original_terragrunt_dir/)",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:3:38-3:38"
-      ]
-    },
-    {
-      "at": "3:68",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:3:68-3:68"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file that Terragrunt is parsing.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_original_terragrunt_dir/)"
     },
     {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:7:3-7:3"
       ]
     },
     {
@@ -107,18 +80,6 @@
       "references": [
         "hcl-validate-original-dir/unit/terragrunt.hcl:3:3-3:9",
         "hcl-validate-original-dir/unit/terragrunt.hcl:7:17-7:23"
-      ]
-    },
-    {
-      "at": "7:24",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:7:24-7:24"
-      ]
-    },
-    {
-      "at": "7:31",
-      "definition": [
-        "hcl-validate-original-dir/unit/terragrunt.hcl:7:31-7:31"
       ]
     }
   ],

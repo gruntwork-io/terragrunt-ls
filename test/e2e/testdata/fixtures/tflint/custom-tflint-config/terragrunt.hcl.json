@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "1:2",
@@ -16,82 +13,13 @@
       ]
     },
     {
-      "at": "2:3",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:2:3-2:3"
-      ]
-    },
-    {
-      "at": "2:16",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:2:16-2:16"
-      ]
-    },
-    {
-      "at": "3:5",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:3:5-3:5"
-      ]
-    },
-    {
-      "at": "3:18",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:3:18-3:18"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:18",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:4:18-4:18"
-      ]
-    },
-    {
-      "at": "4:28",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:4:28-4:28"
-      ]
-    },
-    {
-      "at": "4:60",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:4:60-4:60"
-      ]
-    },
-    {
-      "at": "4:72",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:4:72-4:72"
-      ]
-    },
-    {
       "at": "8:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:8:1-8:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "8:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "9:18",
-      "definition": [
-        "tflint/custom-tflint-config/terragrunt.hcl:9:18-9:18"
       ]
     }
   ],

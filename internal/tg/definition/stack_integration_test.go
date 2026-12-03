@@ -218,17 +218,13 @@ stack "nested" {
 			position := protocol.Position{Line: tt.line, Character: tt.char}
 			got := state.Definition(l, v, 1, docURI, position).Result
 
-			// With no target, Definition answers with the cursor position.
 			if tt.target == "" {
-				assert.Equal(t, protocol.Location{
-					URI:   docURI,
-					Range: protocol.Range{Start: position, End: position},
-				}, got)
+				assert.Nil(t, got)
 
 				return
 			}
 
-			assert.Equal(t, protocol.Location{URI: uri.File(filepath.Join(tmpDir, tt.target))}, got)
+			assert.Equal(t, &protocol.Location{URI: uri.File(filepath.Join(tmpDir, tt.target))}, got)
 		})
 	}
 }

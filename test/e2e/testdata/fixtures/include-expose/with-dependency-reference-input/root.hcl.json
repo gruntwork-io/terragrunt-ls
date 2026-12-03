@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,25 +18,13 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:2:3-2:3"
-      ],
       "references": [
         "include-expose/with-dependency-reference-input/root.hcl:2:3-2:9"
       ]
     },
     {
-      "at": "2:13",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:2:13-2:13"
-      ]
-    },
-    {
       "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:5:1-5:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "5:2",
@@ -48,23 +33,8 @@
       ]
     },
     {
-      "at": "6:3",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:17",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:6:17-6:17"
-      ]
-    },
-    {
-      "at": "6:38",
-      "definition": [
-        "include-expose/with-dependency-reference-input/root.hcl:6:38-6:38"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

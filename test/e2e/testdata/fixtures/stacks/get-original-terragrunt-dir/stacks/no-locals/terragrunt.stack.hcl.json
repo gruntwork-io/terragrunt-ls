@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:1:1-1:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "1:2",
@@ -14,78 +11,18 @@
       ]
     },
     {
-      "at": "1:7",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:1:7-1:7"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:12",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:2:12-2:12"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
-      "at": "2:36",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:2:36-2:36"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:11",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:3:11-3:11"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:12",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:5:12-5:12"
-      ]
-    },
-    {
-      "at": "5:16",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:5:16-5:16"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:29",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:7:29-7:29"
+      "at": "5:4",
+      "completion": [
+        "values"
       ]
     },
     {
       "at": "10:1",
-      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:10:1-10:1"
-      ]
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
     },
     {
       "at": "10:2",
@@ -94,70 +31,13 @@
       ]
     },
     {
-      "at": "10:7",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:10:7-10:7"
-      ]
-    },
-    {
-      "at": "11:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:11:3-11:3"
-      ]
-    },
-    {
       "at": "11:12",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:11:12-11:12"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
-      "at": "11:36",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:11:36-11:36"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:11",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:12:11-12:11"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:14:3-14:3"
-      ]
-    },
-    {
-      "at": "14:12",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:14:12-14:12"
-      ]
-    },
-    {
-      "at": "14:16",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:14:16-14:16"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:16:3-16:3"
-      ]
-    },
-    {
-      "at": "16:29",
-      "definition": [
-        "stacks/get-original-terragrunt-dir/stacks/no-locals/terragrunt.stack.hcl:16:29-16:29"
+      "at": "14:4",
+      "completion": [
+        "values"
       ]
     }
   ],

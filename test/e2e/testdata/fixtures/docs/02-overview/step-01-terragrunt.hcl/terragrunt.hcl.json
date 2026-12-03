@@ -2,33 +2,12 @@
   "probes": [
     {
       "at": "2:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "2:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "3:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:14",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:3:14-3:14"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:5:3-5:3"
       ]
     },
     {
@@ -38,101 +17,8 @@
       ]
     },
     {
-      "at": "6:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:6:5-6:5"
-      ]
-    },
-    {
-      "at": "6:18",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:6:18-6:18"
-      ]
-    },
-    {
-      "at": "7:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:18",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:7:18-7:18"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:15",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:11:15-11:15"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:13:5-13:5"
-      ]
-    },
-    {
-      "at": "13:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:13:23-13:23"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:14:23-14:23"
-      ]
-    },
-    {
-      "at": "15:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:15:5-15:5"
-      ]
-    },
-    {
-      "at": "15:22",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:15:22-15:22"
-      ]
-    },
-    {
-      "at": "16:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:16:5-16:5"
-      ]
-    },
-    {
-      "at": "16:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:16:23-16:23"
-      ]
-    },
-    {
       "at": "21:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:21:1-21:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "21:2",
@@ -141,47 +27,8 @@
       ]
     },
     {
-      "at": "21:11",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:21:11-21:11"
-      ]
-    },
-    {
-      "at": "22:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:22:3-22:3"
-      ]
-    },
-    {
-      "at": "22:11",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:22:11-22:11"
-      ]
-    },
-    {
-      "at": "23:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:23:3-23:3"
-      ]
-    },
-    {
-      "at": "23:16",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:23:16-23:16"
-      ]
-    },
-    {
-      "at": "24:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:24:3-24:3"
-      ]
-    },
-    {
       "at": "41:1",
-      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:41:1-41:1"
-      ]
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
     {
       "at": "41:2",
@@ -192,178 +39,13 @@
       ]
     },
     {
-      "at": "42:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:42:3-42:3"
-      ]
-    },
-    {
-      "at": "42:13",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:42:13-42:13"
-      ]
-    },
-    {
       "at": "46:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:46:1-46:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "46:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "47:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:47:3-47:3"
-      ]
-    },
-    {
-      "at": "47:11",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:47:11-47:11"
-      ]
-    },
-    {
-      "at": "48:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:48:3-48:3"
-      ]
-    },
-    {
-      "at": "48:11",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:48:11-48:11"
-      ]
-    },
-    {
-      "at": "50:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:50:3-50:3"
-      ]
-    },
-    {
-      "at": "50:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:50:23-50:23"
-      ]
-    },
-    {
-      "at": "50:37",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:50:37-50:37"
-      ]
-    },
-    {
-      "at": "50:51",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:50:51-50:51"
-      ]
-    },
-    {
-      "at": "51:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:51:3-51:3"
-      ]
-    },
-    {
-      "at": "51:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:51:23-51:23"
-      ]
-    },
-    {
-      "at": "51:38",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:51:38-51:38"
-      ]
-    },
-    {
-      "at": "51:53",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:51:53-51:53"
-      ]
-    },
-    {
-      "at": "52:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:52:3-52:3"
-      ]
-    },
-    {
-      "at": "52:23",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:52:23-52:23"
-      ]
-    },
-    {
-      "at": "52:40",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:52:40-52:40"
-      ]
-    },
-    {
-      "at": "52:57",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:52:57-52:57"
-      ]
-    },
-    {
-      "at": "54:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:54:3-54:3"
-      ]
-    },
-    {
-      "at": "54:24",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:54:24-54:24"
-      ]
-    },
-    {
-      "at": "55:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:55:3-55:3"
-      ]
-    },
-    {
-      "at": "55:24",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:55:24-55:24"
-      ]
-    },
-    {
-      "at": "57:3",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:57:3-57:3"
-      ]
-    },
-    {
-      "at": "58:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:58:5-58:5"
-      ]
-    },
-    {
-      "at": "58:12",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:58:12-58:12"
-      ]
-    },
-    {
-      "at": "59:5",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:59:5-59:5"
-      ]
-    },
-    {
-      "at": "59:20",
-      "definition": [
-        "docs/02-overview/step-01-terragrunt.hcl/terragrunt.hcl:59:20-59:20"
       ]
     }
   ],

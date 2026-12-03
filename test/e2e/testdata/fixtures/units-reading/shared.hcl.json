@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "units-reading/shared.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -21,17 +18,8 @@
         ]
       },
       "at": "2:2",
-      "definition": [
-        "units-reading/shared.hcl:2:2-2:2"
-      ],
       "references": [
         "units-reading/shared.hcl:2:2-2:12"
-      ]
-    },
-    {
-      "at": "2:16",
-      "definition": [
-        "units-reading/shared.hcl:2:16-2:16"
       ]
     }
   ],

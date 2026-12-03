@@ -6,10 +6,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,9 +22,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:4"
       ]

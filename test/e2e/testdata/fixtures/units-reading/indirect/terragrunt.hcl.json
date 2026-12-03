@@ -5,10 +5,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -25,56 +22,14 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "units-reading/indirect/terragrunt.hcl:2:3-2:12",
         "units-reading/indirect/terragrunt.hcl:3:38-3:47"
       ]
     },
     {
-      "at": "2:22",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:22-2:22"
-      ]
-    },
-    {
-      "at": "2:29",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:29-2:29"
-      ]
-    },
-    {
       "at": "2:34",
-      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:34-2:34"
-      ]
-    },
-    {
-      "at": "2:43",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:43-2:43"
-      ]
-    },
-    {
-      "at": "2:65",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:65-2:65"
-      ]
-    },
-    {
-      "at": "2:71",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:71-2:71"
-      ]
-    },
-    {
-      "at": "2:77",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:2:77-2:77"
-      ]
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
     },
     {
       "rename": {
@@ -84,29 +39,8 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "units-reading/indirect/terragrunt.hcl:3:3-3:19"
-      ]
-    },
-    {
-      "at": "3:23",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:23-3:23"
-      ]
-    },
-    {
-      "at": "3:27",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:27-3:27"
-      ]
-    },
-    {
-      "at": "3:29",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:29-3:29"
       ]
     },
     {
@@ -147,22 +81,7 @@
     },
     {
       "at": "3:50",
-      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:50-3:50"
-      ]
-    },
-    {
-      "at": "3:64",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:64-3:64"
-      ]
-    },
-    {
-      "at": "3:70",
-      "definition": [
-        "units-reading/indirect/terragrunt.hcl:3:70-3:70"
-      ]
+      "hover": "Records a file as read by the unit and returns the path unchanged.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/mark_as_read/)"
     }
   ],
   "formats": false

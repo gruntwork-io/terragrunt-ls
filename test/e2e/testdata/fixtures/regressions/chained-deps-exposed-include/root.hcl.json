@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:1:1-1:1"
-      ]
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
     {
       "at": "1:2",
@@ -14,66 +11,12 @@
       ]
     },
     {
-      "at": "1:13",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:1:13-1:13"
-      ]
-    },
-    {
-      "at": "2:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:2:3-2:3"
-      ]
-    },
-    {
       "at": "2:20",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:2:20-2:20"
-      ]
-    },
-    {
-      "at": "2:41",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:2:41-2:41"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "5:5",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:15",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:5:15-5:15"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:35",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:7:35-7:35"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "10:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:10:1-10:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "10:2",
@@ -89,48 +32,18 @@
         ]
       },
       "at": "11:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:11:3-11:3"
-      ],
       "references": [
         "regressions/chained-deps-exposed-include/root.hcl:11:3-11:9"
       ]
     },
     {
-      "at": "11:13",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:11:13-11:13"
-      ]
-    },
-    {
       "at": "14:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:14:1-14:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "14:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "15:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:15:3-15:3"
-      ]
-    },
-    {
-      "at": "15:14",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:15:14-15:14"
-      ]
-    },
-    {
-      "at": "16:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:16:3-16:3"
       ]
     },
     {
@@ -140,83 +53,8 @@
       ]
     },
     {
-      "at": "17:5",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:17:5-17:5"
-      ]
-    },
-    {
-      "at": "17:18",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:17:18-17:18"
-      ]
-    },
-    {
-      "at": "18:5",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:18:5-18:5"
-      ]
-    },
-    {
-      "at": "18:18",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:18:18-18:18"
-      ]
-    },
-    {
-      "at": "20:3",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:20:3-20:3"
-      ]
-    },
-    {
-      "at": "21:5",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:5-21:5"
-      ]
-    },
-    {
       "at": "21:15",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:15-21:15"
-      ]
-    },
-    {
-      "at": "21:36",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:36-21:36"
-      ]
-    },
-    {
-      "at": "21:39",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:39-21:39"
-      ]
-    },
-    {
-      "at": "21:50",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:50-21:50"
-      ]
-    },
-    {
-      "at": "21:59",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:59-21:59"
-      ]
-    },
-    {
-      "at": "21:67",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:67-21:67"
-      ]
-    },
-    {
-      "at": "21:74",
-      "definition": [
-        "regressions/chained-deps-exposed-include/root.hcl:21:74-21:74"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     }
   ],
   "formats": false

@@ -1,15 +1,11 @@
 {
   "diagnostics": [
-    "4:15-4:38 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/get-path/path_relative_from_include/lives/tier.hcl\".",
-    "15:5-17:17 error [HCL] Unsuitable value type: Unsuitable value: value must be known"
+    "4:15-4:38 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: You attempted to run terragrunt in a folder that does not contain a terragrunt.hcl file. Please add a terragrunt.hcl file and try again.\n\nPath: \"<fixtures>/get-path/path_relative_from_include/lives/tier.hcl\"."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -27,9 +23,6 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:2:3-2:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11",
         "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
@@ -38,23 +31,11 @@
     },
     {
       "at": "2:14",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:2:14-2:14"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:40",
-      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:2:40-2:40"
-      ]
-    },
-    {
-      "at": "2:68",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:2:68-2:68"
-      ]
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -66,9 +47,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:3:3-3:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11",
         "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
@@ -77,23 +55,11 @@
     },
     {
       "at": "3:14",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:3:14-3:14"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "3:40",
-      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:3:40-3:40"
-      ]
-    },
-    {
-      "at": "3:68",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:3:68-3:68"
-      ]
+      "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -105,9 +71,6 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:4:3-4:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
         "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
@@ -116,16 +79,7 @@
     },
     {
       "at": "4:15",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:4:15-4:15"
-      ]
-    },
-    {
-      "at": "4:39",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:4:39-4:39"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "rename": {
@@ -135,9 +89,6 @@
         ]
       },
       "at": "6:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:6:3-6:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:6:3-6:20"
       ]
@@ -181,18 +132,6 @@
       ]
     },
     {
-      "at": "6:38",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:6:38-6:38"
-      ]
-    },
-    {
-      "at": "6:45",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:6:45-6:45"
-      ]
-    },
-    {
       "rename": {
         "range": "7:3-7:14",
         "edits": [
@@ -201,9 +140,6 @@
         ]
       },
       "at": "7:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:7:3-7:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:7:3-7:14",
         "get-path/path_relative_from_include/lives/root.hcl:17:25-17:36"
@@ -248,18 +184,6 @@
       ]
     },
     {
-      "at": "7:38",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:7:38-7:38"
-      ]
-    },
-    {
-      "at": "7:45",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:7:45-7:45"
-      ]
-    },
-    {
       "rename": {
         "range": "8:3-8:7",
         "edits": [
@@ -268,9 +192,6 @@
         ]
       },
       "at": "8:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:8:3-8:3"
-      ],
       "references": [
         "get-path/path_relative_from_include/lives/root.hcl:8:3-8:7",
         "get-path/path_relative_from_include/lives/root.hcl:17:46-17:50"
@@ -315,64 +236,13 @@
       ]
     },
     {
-      "at": "8:39",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:8:39-8:39"
-      ]
-    },
-    {
-      "at": "8:46",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:8:46-8:46"
-      ]
-    },
-    {
       "at": "11:1",
-      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:11:1-11:1"
-      ]
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
     {
       "at": "11:2",
       "completion": [
         "generate"
-      ]
-    },
-    {
-      "at": "11:11",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:11:11-11:11"
-      ]
-    },
-    {
-      "at": "12:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:12:3-12:3"
-      ]
-    },
-    {
-      "at": "12:16",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:12:16-12:16"
-      ]
-    },
-    {
-      "at": "13:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:13:3-13:3"
-      ]
-    },
-    {
-      "at": "13:16",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:13:16-13:16"
-      ]
-    },
-    {
-      "at": "14:3",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:14:3-14:3"
       ]
     },
     {
@@ -445,21 +315,12 @@
     },
     {
       "at": "23:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:23:1-23:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "23:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "23:10",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:23:10-23:10"
       ]
     },
     {
@@ -501,12 +362,6 @@
       ]
     },
     {
-      "at": "24:18",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:24:18-24:18"
-      ]
-    },
-    {
       "rename": {
         "range": "25:9-25:17",
         "edits": [
@@ -545,12 +400,6 @@
       ]
     },
     {
-      "at": "25:18",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:25:18-25:18"
-      ]
-    },
-    {
       "rename": {
         "range": "26:9-26:18",
         "edits": [
@@ -586,12 +435,6 @@
         "get-path/path_relative_from_include/lives/root.hcl:4:3-4:12",
         "get-path/path_relative_from_include/lives/root.hcl:8:29-8:38",
         "get-path/path_relative_from_include/lives/root.hcl:26:9-26:18"
-      ]
-    },
-    {
-      "at": "26:19",
-      "definition": [
-        "get-path/path_relative_from_include/lives/root.hcl:26:19-26:19"
       ]
     }
   ],

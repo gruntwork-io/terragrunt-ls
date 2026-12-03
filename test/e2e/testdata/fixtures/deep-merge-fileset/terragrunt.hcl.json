@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,38 +19,14 @@
         ]
       },
       "at": "2:3",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:2:3-2:3"
-      ],
       "references": [
         "deep-merge-fileset/terragrunt.hcl:2:3-2:20",
         "deep-merge-fileset/terragrunt.hcl:4:23-4:40"
       ]
     },
     {
-      "at": "2:23",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:2:23-2:23"
-      ]
-    },
-    {
-      "at": "2:28",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:2:28-2:28"
-      ]
-    },
-    {
       "at": "2:36",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:2:36-2:36"
-      ]
-    },
-    {
-      "at": "2:59",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:2:59-2:59"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "rename": {
@@ -64,9 +37,6 @@
         ]
       },
       "at": "3:3",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:3:3-3:3"
-      ],
       "references": [
         "deep-merge-fileset/terragrunt.hcl:3:3-3:16",
         "deep-merge-fileset/terragrunt.hcl:9:16-9:29"
@@ -74,28 +44,7 @@
     },
     {
       "at": "3:19",
-      "hover": "Merges maps and objects, including nested ones, into one object.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/deep_merge/)",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:3:19-3:19"
-      ]
-    },
-    {
-      "at": "4:5",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:4:5-4:5"
-      ]
-    },
-    {
-      "at": "4:9",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:4:9-4:9"
-      ]
-    },
-    {
-      "at": "4:14",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:4:14-4:14"
-      ]
+      "hover": "Merges maps and objects, including nested ones, into one object.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/deep_merge/)"
     },
     {
       "rename": {
@@ -134,42 +83,12 @@
       ]
     },
     {
-      "at": "5:5",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:5:5-5:5"
-      ]
-    },
-    {
-      "at": "5:16",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:5:16-5:16"
-      ]
-    },
-    {
       "at": "5:24",
-      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:5:24-5:24"
-      ]
-    },
-    {
-      "at": "5:45",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:5:45-5:45"
-      ]
-    },
-    {
-      "at": "5:48",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:5:48-5:48"
-      ]
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "9:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "deep-merge-fileset/terragrunt.hcl:9:1-9:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "9:2",

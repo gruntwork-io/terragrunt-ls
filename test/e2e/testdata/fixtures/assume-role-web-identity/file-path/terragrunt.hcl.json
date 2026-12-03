@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
     },
     {
       "at": "1:2",
@@ -14,17 +11,8 @@
       ]
     },
     {
-      "at": "1:27",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:1:27-1:27"
-      ]
-    },
-    {
       "at": "2:1",
-      "hover": "Sets the web identity token, or the path to it, for assuming iam_role with AssumeRoleWithWebIdentity.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_web_identity_token/)",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:2:1-2:1"
-      ]
+      "hover": "Sets the web identity token, or the path to it, for assuming iam_role with AssumeRoleWithWebIdentity.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_web_identity_token/)"
     },
     {
       "at": "2:2",
@@ -33,40 +21,13 @@
       ]
     },
     {
-      "at": "2:27",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:2:27-2:27"
-      ]
-    },
-    {
       "at": "4:1",
-      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:4:1-4:1"
-      ]
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
     {
       "at": "4:2",
       "completion": [
         "remote_state"
-      ]
-    },
-    {
-      "at": "5:3",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:5:3-5:3"
-      ]
-    },
-    {
-      "at": "5:14",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:5:14-5:14"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:6:3-6:3"
       ]
     },
     {
@@ -76,89 +37,8 @@
       ]
     },
     {
-      "at": "7:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:7:5-7:5"
-      ]
-    },
-    {
-      "at": "7:18",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:7:18-7:18"
-      ]
-    },
-    {
-      "at": "8:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:8:5-8:5"
-      ]
-    },
-    {
-      "at": "8:18",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:8:18-8:18"
-      ]
-    },
-    {
-      "at": "10:3",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:10:3-10:3"
-      ]
-    },
-    {
-      "at": "11:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:11:5-11:5"
-      ]
-    },
-    {
-      "at": "11:16",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:11:16-11:16"
-      ]
-    },
-    {
-      "at": "12:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:12:5-12:5"
-      ]
-    },
-    {
       "at": "12:18",
-      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:12:18-12:18"
-      ]
-    },
-    {
-      "at": "12:45",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:12:45-12:45"
-      ]
-    },
-    {
-      "at": "13:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:13:5-13:5"
-      ]
-    },
-    {
-      "at": "13:16",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:13:16-13:16"
-      ]
-    },
-    {
-      "at": "14:5",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:14:5-14:5"
-      ]
-    },
-    {
-      "at": "14:15",
-      "definition": [
-        "assume-role-web-identity/file-path/terragrunt.hcl:14:15-14:15"
-      ]
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
     }
   ],
   "formats": false

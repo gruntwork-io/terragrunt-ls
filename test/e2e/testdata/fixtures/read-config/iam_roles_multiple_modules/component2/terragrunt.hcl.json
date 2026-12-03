@@ -2,21 +2,12 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
     },
     {
       "at": "1:2",
       "completion": [
         "iam_role"
-      ]
-    },
-    {
-      "at": "1:13",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:13-1:13"
       ]
     },
     {
@@ -56,17 +47,8 @@
       ]
     },
     {
-      "at": "1:43",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:43-1:43"
-      ]
-    },
-    {
       "at": "3:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:3:1-3:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "3:2",
@@ -83,18 +65,9 @@
         ]
       },
       "at": "4:3",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:3"
-      ],
       "references": [
         "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42",
         "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
-      ]
-    },
-    {
-      "at": "4:15",
-      "definition": [
-        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:15-4:15"
       ]
     }
   ],

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "hclfmt-check/expected.hcl:1:1-1:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "1:2",
@@ -14,75 +11,9 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "hclfmt-check/expected.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:10",
-      "definition": [
-        "hclfmt-check/expected.hcl:3:10-3:10"
-      ]
-    },
-    {
-      "at": "4:3",
-      "definition": [
-        "hclfmt-check/expected.hcl:4:3-4:3"
-      ]
-    },
-    {
-      "at": "4:10",
-      "definition": [
-        "hclfmt-check/expected.hcl:4:10-4:10"
-      ]
-    },
-    {
-      "at": "6:3",
-      "definition": [
-        "hclfmt-check/expected.hcl:6:3-6:3"
-      ]
-    },
-    {
       "at": "6:4",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "6:15",
-      "definition": [
-        "hclfmt-check/expected.hcl:6:15-6:15"
-      ]
-    },
-    {
-      "at": "7:3",
-      "definition": [
-        "hclfmt-check/expected.hcl:7:3-7:3"
-      ]
-    },
-    {
-      "at": "7:14",
-      "definition": [
-        "hclfmt-check/expected.hcl:7:14-7:14"
-      ]
-    },
-    {
-      "at": "9:3",
-      "definition": [
-        "hclfmt-check/expected.hcl:9:3-9:3"
-      ]
-    },
-    {
-      "at": "10:6",
-      "definition": [
-        "hclfmt-check/expected.hcl:10:6-10:6"
-      ]
-    },
-    {
-      "at": "11:6",
-      "definition": [
-        "hclfmt-check/expected.hcl:11:6-11:6"
       ]
     }
   ],

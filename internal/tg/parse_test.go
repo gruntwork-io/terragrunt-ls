@@ -544,7 +544,6 @@ inputs = {
 `
 	messages := []string{
 		`Not enough function arguments: Function "upper" expects 1 argument(s). Missing value for "str".`,
-		"Unsuitable value type: Unsuitable value: value must be known",
 	}
 
 	tests := []struct {
@@ -731,7 +730,6 @@ download_dir = "${local.typo_dir}/cache"
 `,
 			messages: []string{
 				`Unsupported attribute: This object does not have an attribute named "unti".`,
-				"Unsuitable value type: Unsuitable value: value must be known",
 			},
 		},
 		{
@@ -750,7 +748,6 @@ download_dir = "${local.typo_dir}/cache"
 `,
 			messages: []string{
 				`Unsupported attribute: This object does not have an attribute named "unti".`,
-				"Unsuitable value type: Unsuitable value: value must be known",
 			},
 		},
 		{
@@ -917,9 +914,12 @@ locals {
 			}},
 		},
 		{
-			name:    "unresolvable local",
+			name:    "undeclared local",
 			content: include + "inputs = {\n  a = local.missing\n}\n",
-			want:    []protocol.Range{},
+			want: []protocol.Range{{
+				Start: protocol.Position{Line: 9, Character: 11},
+				End:   protocol.Position{Line: 9, Character: 19},
+			}},
 		},
 	}
 

@@ -7,7 +7,10 @@ type DefinitionRequest struct {
 	Request
 }
 
+// DefinitionResponse is the response to a textDocument/definition request.
+//
+// A nil Result is sent as a JSON null, which tells the client there is no definition.
 type DefinitionResponse struct {
+	Result *protocol.Location `json:"result"`
 	Response
-	Result protocol.Location `json:"result"`
 }

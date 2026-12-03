@@ -1,15 +1,11 @@
 {
   "diagnostics": [
-    "3:11-3:12 error [HCL] Unsuitable value type: Unsuitable value: value must be known",
     "3:18-3:49 error [HCL] Invalid function argument: Invalid value for \"path\" parameter: no file exists at \"i-am-a-file-that-does-not-exist\"; this function works only with files that are distributed as part of the configuration source code, so if this file will be created by a resource in this configuration you must instead obtain this result from an attribute of that resource."
   ],
   "probes": [
     {
       "at": "1:1",
-      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:1:1-1:1"
-      ]
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
     {
       "at": "1:2",
@@ -18,40 +14,13 @@
       ]
     },
     {
-      "at": "3:3",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:3:3-3:3"
-      ]
-    },
-    {
-      "at": "3:12",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:3:12-3:12"
-      ]
-    },
-    {
-      "at": "3:18",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:3:18-3:18"
-      ]
-    },
-    {
       "at": "6:1",
-      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:6:1-6:1"
-      ]
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
     },
     {
       "at": "6:2",
       "completion": [
         "prevent_destroy"
-      ]
-    },
-    {
-      "at": "6:19",
-      "definition": [
-        "partial-parse/ignore-bad-block-in-parent/root.hcl:6:19-6:19"
       ]
     }
   ],

@@ -2,10 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:1:1-1:1"
-      ]
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
     },
     {
       "at": "1:2",
@@ -22,9 +19,6 @@
         ]
       },
       "at": "2:2",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:2-2:2"
-      ],
       "references": [
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:2-2:12",
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:7:24-7:34"
@@ -32,29 +26,11 @@
     },
     {
       "at": "2:15",
-      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:15-2:15"
-      ]
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
     },
     {
       "at": "2:38",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:38-2:38"
-      ]
-    },
-    {
-      "at": "2:62",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:62-2:62"
-      ]
-    },
-    {
-      "at": "2:76",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:76-2:76"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "rename": {
@@ -65,9 +41,6 @@
         ]
       },
       "at": "3:2",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:3:2-3:2"
-      ],
       "references": [
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:3:2-3:15",
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:8:24-8:37"
@@ -75,41 +48,20 @@
     },
     {
       "at": "3:18",
-      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:3:18-3:18"
-      ]
+      "hover": "Returns the variables in a `.tfvars` or `.tfvars.json` file, encoded as JSON.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_tfvars_file/)"
     },
     {
       "at": "3:35",
-      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:3:35-3:35"
-      ]
-    },
-    {
-      "at": "3:59",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:3:59-3:59"
-      ]
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
     {
       "at": "6:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:6:1-6:1"
-      ]
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
       "at": "6:2",
       "completion": [
         "inputs"
-      ]
-    },
-    {
-      "at": "7:2",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:7:2-7:2"
       ]
     },
     {
@@ -146,12 +98,6 @@
       "references": [
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:2:2-2:12",
         "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:7:24-7:34"
-      ]
-    },
-    {
-      "at": "8:2",
-      "definition": [
-        "units-reading/reading-hcl-and-tfvars/terragrunt.hcl:8:2-8:2"
       ]
     },
     {
