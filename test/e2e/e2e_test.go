@@ -150,8 +150,14 @@ func setUp(t *testing.T) *sweep {
 		env:         isolatedEnv(t, dir),
 	}
 
-	module := goOutput(t, "list", "-m", "-f", "{{.Dir}}", "github.com/gruntwork-io/terragrunt")
-	require.NoError(t, os.CopyFS(s.root, os.DirFS(filepath.Join(module, "test", "fixtures"))))
+	// go list -m reports no directory for a module that is not in the module
+	// cache yet, as on a fresh CI runner.
+	var module struct {
+		Dir string `json:"Dir"`
+	}
+	require.NoError(t, json.Unmarshal(
+		[]byte(goOutput(t, "mod", "download", "-json", "github.com/gruntwork-io/terragrunt")), &module))
+	require.NoError(t, os.CopyFS(s.root, os.DirFS(filepath.Join(module.Dir, "test", "fixtures"))))
 
 	// Users keep their configuration in a git repository, and get_repo_root
 	// fails outside one. Terragrunt's own tests make a repository of the fixture
