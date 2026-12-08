@@ -73,9 +73,6 @@ var knownIssues = map[string]error{
 	"read-config/iam_roles_multiple_modules/terragrunt.hcl":               e2e.ErrNotFile,
 	"regressions/exclude-dependency/amazing-app/k8s/terragrunt.hcl":       e2e.ErrNotFile,
 	"regressions/exclude-dependency/testapp/k8s/terragrunt.hcl":           e2e.ErrNotFile,
-
-	// Go to definition on a dependency whose config_path is not a string stops the server.
-	"regressions/not-existing-dependency/invalid-path/terragrunt.hcl": e2e.ErrRequest,
 }
 
 // updating is set once an editor's test has claimed the goldens for -update.

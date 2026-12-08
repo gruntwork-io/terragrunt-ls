@@ -1,0 +1,71 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "commands-variable/stack-read/live/read.hcl:2:3-2:7 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "commands-variable/stack-read/live/read.hcl:2:3-2:7"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "2:19",
+      "hover": "The OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_vars/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:11",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "6:20",
+      "hover": "The OpenTofu/Terraform commands that accept `-input`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_input/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    }
+  ],
+  "formats": false
+}

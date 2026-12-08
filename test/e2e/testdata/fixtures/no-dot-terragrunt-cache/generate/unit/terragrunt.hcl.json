@@ -13,30 +13,20 @@
     {
       "at": "2:3",
       "definition": [
-        "tips/inputs-read/root.hcl:1:1-1:1"
+        "no-dot-terragrunt-cache/generate/root.hcl:1:1-1:1"
       ]
     },
     {
       "at": "2:10",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
       "definition": [
-        "tips/inputs-read/root.hcl:1:1-1:1"
+        "no-dot-terragrunt-cache/generate/root.hcl:1:1-1:1"
       ]
     },
     {
       "at": "2:34",
       "definition": [
-        "tips/inputs-read/root.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "5:1",
-      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
-    },
-    {
-      "at": "5:2",
-      "completion": [
-        "inputs"
+        "no-dot-terragrunt-cache/generate/root.hcl:1:1-1:1"
       ]
     }
   ],

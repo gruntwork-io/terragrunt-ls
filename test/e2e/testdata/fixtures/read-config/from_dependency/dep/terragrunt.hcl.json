@@ -47,6 +47,7 @@
         ]
       },
       "at": "6:9",
+      "hover": "```hcl\nvars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    foo = \"hello world\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7"
       ],
@@ -64,6 +65,7 @@
         ]
       },
       "at": "6:15",
+      "hover": "```hcl\nvars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    foo = \"hello world\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7"
       ],
@@ -71,6 +73,14 @@
         "read-config/from_dependency/dep/terragrunt.hcl:2:3-2:7",
         "read-config/from_dependency/dep/terragrunt.hcl:6:15-6:19"
       ]
+    },
+    {
+      "at": "6:20",
+      "hover": "```hcl\nvars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    foo = \"hello world\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "6:27",
+      "hover": "```hcl\nvars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    foo = \"hello world\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": false

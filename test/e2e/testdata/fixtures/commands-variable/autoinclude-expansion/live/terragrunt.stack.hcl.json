@@ -1,0 +1,63 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "commands-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:13",
+      "definition": [
+        "commands-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "commands-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "commands-variable/autoinclude/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "13:35",
+      "hover": "The OpenTofu/Terraform commands that accept `-parallelism`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_parallelism/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    }
+  ],
+  "formats": false
+}

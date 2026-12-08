@@ -1,0 +1,35 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "5:17",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "5:26",
+      "hover": "The OpenTofu/Terraform commands that accept `-parallelism`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_parallelism/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    }
+  ],
+  "formats": false
+}

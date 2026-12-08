@@ -103,6 +103,7 @@
         ]
       },
       "at": "6:23",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
       ],
@@ -122,6 +123,7 @@
         ]
       },
       "at": "6:29",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
       ],
@@ -130,6 +132,14 @@
         "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
         "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
       ]
+    },
+    {
+      "at": "6:38",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "6:45",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -155,6 +165,7 @@
         ]
       },
       "at": "7:23",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
       ],
@@ -174,6 +185,7 @@
         ]
       },
       "at": "7:29",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
       ],
@@ -182,6 +194,14 @@
         "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
         "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
       ]
+    },
+    {
+      "at": "7:38",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "7:45",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -333,6 +353,7 @@
         ]
       },
       "at": "24:3",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
       ],
@@ -352,6 +373,7 @@
         ]
       },
       "at": "24:9",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:2:3-2:11"
       ],
@@ -360,6 +382,10 @@
         "get-path/path_relative_from_include/lives/root.hcl:6:29-6:37",
         "get-path/path_relative_from_include/lives/root.hcl:24:9-24:17"
       ]
+    },
+    {
+      "at": "24:18",
+      "hover": "```hcl\norg_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    organization_unit = \"test\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -371,6 +397,7 @@
         ]
       },
       "at": "25:3",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
       ],
@@ -390,6 +417,7 @@
         ]
       },
       "at": "25:9",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "get-path/path_relative_from_include/lives/root.hcl:3:3-3:11"
       ],
@@ -398,6 +426,10 @@
         "get-path/path_relative_from_include/lives/root.hcl:7:29-7:37",
         "get-path/path_relative_from_include/lives/root.hcl:25:9-25:17"
       ]
+    },
+    {
+      "at": "25:18",
+      "hover": "```hcl\nenv_vars = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    environment = \"dev\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {

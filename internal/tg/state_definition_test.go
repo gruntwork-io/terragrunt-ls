@@ -110,11 +110,9 @@ func TestState_Definition_DependencyConfigPathNotKnownString(t *testing.T) {
 			s := tg.NewState(testutils.NewDocs(t))
 			s.OpenDocument(t.Context(), l, v, venv.Policy{}, docURI, content)
 
-			position := protocol.Position{Line: 1, Character: 16}
-			resp := s.Definition(l, v, 1, docURI, position)
+			resp := s.Definition(l, v, 1, docURI, protocol.Position{Line: 1, Character: 16})
 
-			assert.Equal(t, docURI, resp.Result.URI)
-			assert.Equal(t, protocol.Range{Start: position, End: position}, resp.Result.Range)
+			assert.Nil(t, resp.Result)
 		})
 	}
 }

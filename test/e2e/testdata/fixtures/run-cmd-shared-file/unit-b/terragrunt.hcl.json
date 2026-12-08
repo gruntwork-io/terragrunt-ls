@@ -61,6 +61,7 @@
         ]
       },
       "at": "6:13",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -82,6 +83,7 @@
         ]
       },
       "at": "6:19",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -91,6 +93,14 @@
         "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
         "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
       ]
+    },
+    {
+      "at": "6:26",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "6:33",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -103,6 +113,7 @@
         ]
       },
       "at": "7:13",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -124,6 +135,7 @@
         ]
       },
       "at": "7:19",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -133,6 +145,14 @@
         "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
         "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
       ]
+    },
+    {
+      "at": "7:26",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "7:33",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -145,6 +165,7 @@
         ]
       },
       "at": "8:13",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -166,6 +187,7 @@
         ]
       },
       "at": "8:19",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "run-cmd-shared-file/unit-b/terragrunt.hcl:2:3-2:9"
       ],
@@ -175,6 +197,14 @@
         "run-cmd-shared-file/unit-b/terragrunt.hcl:7:19-7:25",
         "run-cmd-shared-file/unit-b/terragrunt.hcl:8:19-8:25"
       ]
+    },
+    {
+      "at": "8:26",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "8:33",
+      "hover": "```hcl\ncommon = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    account = \"\"\n    joined  = \"\"\n    split   = \"\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": false
