@@ -235,3 +235,11 @@ To stop `terragrunt-ls` from fetching docs, pass `--no-docs-fetch`. It then show
 ```bash
 terragrunt-ls --no-docs-fetch
 ```
+
+In Visual Studio Code, turn off `terragrunt-ls.fetchDocs` in your user settings:
+
+```json
+{
+  "terragrunt-ls.fetchDocs": false
+}
+```

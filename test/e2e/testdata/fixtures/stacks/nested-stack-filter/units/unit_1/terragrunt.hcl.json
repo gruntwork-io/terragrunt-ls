@@ -1,0 +1,21 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:14",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    }
+  ],
+  "formats": true
+}

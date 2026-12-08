@@ -1,0 +1,19 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "4:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    }
+  ],
+  "formats": false
+}

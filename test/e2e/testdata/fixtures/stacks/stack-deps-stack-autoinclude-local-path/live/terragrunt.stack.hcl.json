@@ -1,0 +1,29 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "9:15",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    }
+  ],
+  "formats": false
+}

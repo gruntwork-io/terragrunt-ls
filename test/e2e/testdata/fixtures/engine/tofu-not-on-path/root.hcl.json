@@ -1,0 +1,35 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "engine"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "12:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    }
+  ],
+  "formats": false
+}

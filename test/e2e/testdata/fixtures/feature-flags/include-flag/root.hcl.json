@@ -1,0 +1,35 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "feature"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,9 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    }
+  ],
+  "formats": false
+}

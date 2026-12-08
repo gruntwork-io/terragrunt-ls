@@ -1,0 +1,39 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/units/echo/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:29",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-cas-source/units/echo/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

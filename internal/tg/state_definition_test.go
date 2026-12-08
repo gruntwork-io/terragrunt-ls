@@ -42,6 +42,7 @@ inputs = {
 	// Cursor on `foo` in `local.foo`.
 	resp := s.Definition(l, v, 1, docURI, protocol.Position{Line: 5, Character: 14})
 
+	require.NotNil(t, resp.Result)
 	assert.Equal(t, docURI, resp.Result.URI)
 	assert.Equal(t, uint32(1), resp.Result.Range.Start.Line)
 	assert.Equal(t, uint32(2), resp.Result.Range.Start.Character)
@@ -71,9 +72,7 @@ func TestState_Definition_LocalReference_NotFound(t *testing.T) {
 	// Cursor on `nonexistent` — no `locals` block defines it.
 	resp := s.Definition(l, v, 1, docURI, protocol.Position{Line: 1, Character: 18})
 
-	// Empty response points back at the cursor position.
-	assert.Equal(t, docURI, resp.Result.URI)
-	assert.Equal(t, protocol.Position{Line: 1, Character: 18}, resp.Result.Range.Start)
+	assert.Nil(t, resp.Result)
 }
 
 func TestState_Definition_DependencyConfigPathNotKnownString(t *testing.T) {

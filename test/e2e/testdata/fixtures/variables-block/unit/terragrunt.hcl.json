@@ -1,0 +1,64 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "variables-block/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "variables-block/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "variables-block/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

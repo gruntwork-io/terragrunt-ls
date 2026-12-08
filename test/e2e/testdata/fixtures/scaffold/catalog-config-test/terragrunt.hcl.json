@@ -1,0 +1,9 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
+    }
+  ],
+  "formats": true
+}

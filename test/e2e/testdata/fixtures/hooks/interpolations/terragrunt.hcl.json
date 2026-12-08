@@ -1,0 +1,21 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "5:24",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
+    }
+  ],
+  "formats": true
+}

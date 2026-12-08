@@ -1,0 +1,34 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:2",
+      "definition": [
+        "units-reading/shared.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:9",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "units-reading/shared.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:33",
+      "definition": [
+        "units-reading/shared.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": true
+}

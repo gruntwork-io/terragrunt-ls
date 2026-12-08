@@ -1,0 +1,47 @@
+{
+  "diagnostics": [
+    "10:47-10:55 error [HCL] Unsupported attribute: This object does not have an attribute named \"account\".",
+    "22:25-22:33 error [HCL] Unsupported attribute: This object does not have an attribute named \"account\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "generate"
+      ]
+    }
+  ],
+  "formats": false
+}

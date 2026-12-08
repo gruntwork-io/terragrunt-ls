@@ -1,0 +1,83 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:24",
+        "edits": [
+          "read-config/with_default/terragrunt.hcl:2:3-2:24 renamed",
+          "read-config/with_default/terragrunt.hcl:5:16-5:37 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "read-config/with_default/terragrunt.hcl:2:3-2:24",
+        "read-config/with_default/terragrunt.hcl:5:16-5:37"
+      ]
+    },
+    {
+      "at": "2:27",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:53",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:16-5:37",
+        "edits": [
+          "read-config/with_default/terragrunt.hcl:2:3-2:24 renamed",
+          "read-config/with_default/terragrunt.hcl:5:16-5:37 renamed"
+        ]
+      },
+      "at": "5:10",
+      "hover": "```hcl\nconfig_does_not_exist = {\n  data = \"default value\"\n}\n```",
+      "definition": [
+        "read-config/with_default/terragrunt.hcl:2:3-2:24"
+      ],
+      "references": [
+        "read-config/with_default/terragrunt.hcl:2:3-2:24",
+        "read-config/with_default/terragrunt.hcl:5:16-5:37"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:16-5:37",
+        "edits": [
+          "read-config/with_default/terragrunt.hcl:2:3-2:24 renamed",
+          "read-config/with_default/terragrunt.hcl:5:16-5:37 renamed"
+        ]
+      },
+      "at": "5:16",
+      "hover": "```hcl\nconfig_does_not_exist = {\n  data = \"default value\"\n}\n```",
+      "definition": [
+        "read-config/with_default/terragrunt.hcl:2:3-2:24"
+      ],
+      "references": [
+        "read-config/with_default/terragrunt.hcl:2:3-2:24",
+        "read-config/with_default/terragrunt.hcl:5:16-5:37"
+      ]
+    }
+  ],
+  "formats": true
+}

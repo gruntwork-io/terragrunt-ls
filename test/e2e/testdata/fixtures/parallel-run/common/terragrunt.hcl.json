@@ -1,0 +1,77 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "35:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "35:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "45:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "45:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "55:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "55:2",
+      "completion": [
+        "generate"
+      ]
+    }
+  ],
+  "formats": false
+}

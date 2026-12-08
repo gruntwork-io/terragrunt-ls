@@ -1,0 +1,83 @@
+{
+  "probes": [
+    {
+      "at": "6:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:13",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:10",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "31:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "31:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "32:3",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "32:13",
+      "definition": [
+        "stacks/stack-deps-chain/catalog/units/unit-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "41:10",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

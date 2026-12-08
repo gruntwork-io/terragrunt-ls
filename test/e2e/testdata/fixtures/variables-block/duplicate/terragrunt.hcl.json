@@ -1,0 +1,28 @@
+{
+  "diagnostics": [
+    "9:5-9:9 error [HCL] Duplicate input: The input \"name\" was already set at <fixtures>/variables-block/duplicate/terragrunt.hcl:3,14-18. A file may set each input only once."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": true
+}

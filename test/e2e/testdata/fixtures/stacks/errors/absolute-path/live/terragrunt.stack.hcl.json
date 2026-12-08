@@ -1,0 +1,97 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "3:2",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:14",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "5:3",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "11:2",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:12",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:14",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "13:3",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "18:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "18:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "19:2",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "19:12",
+      "definition": [
+        "stacks/errors/absolute-path/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:3",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": true
+}

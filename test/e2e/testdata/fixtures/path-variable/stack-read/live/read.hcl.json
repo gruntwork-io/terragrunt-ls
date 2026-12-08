@@ -1,0 +1,176 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:2:3-2:9 renamed",
+          "path-variable/stack-read/live/read.hcl:5:24-5:30 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "path-variable/stack-read/live/read.hcl:2:3-2:9",
+        "path-variable/stack-read/live/read.hcl:5:24-5:30"
+      ]
+    },
+    {
+      "at": "2:18",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:56",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "2:61",
+      "hover": "The absolute path of the file that `read_terragrunt_config` reads, e.g. `/path/to/env.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/read/)",
+      "completion": [
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:3-3:8",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:3:3-3:8 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "path-variable/stack-read/live/read.hcl:3:3-3:8"
+      ]
+    },
+    {
+      "at": "3:22",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "3:27",
+      "hover": "The absolute path of the directory of the `terragrunt.stack.hcl` that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/stack/)",
+      "completion": [
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:3-4:7",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:4:3-4:7 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "path-variable/stack-read/live/read.hcl:4:3-4:7"
+      ]
+    },
+    {
+      "at": "4:22",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "4:27",
+      "hover": "The absolute path of the directory of the unit, which holds its `terragrunt.hcl`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/unit/)",
+      "completion": [
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:3-5:15",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:5:3-5:15 renamed"
+        ]
+      },
+      "at": "5:3",
+      "references": [
+        "path-variable/stack-read/live/read.hcl:5:3-5:15"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:24-5:30",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:2:3-2:9 renamed",
+          "path-variable/stack-read/live/read.hcl:5:24-5:30 renamed"
+        ]
+      },
+      "at": "5:18",
+      "definition": [
+        "path-variable/stack-read/live/read.hcl:2:3-2:9"
+      ],
+      "references": [
+        "path-variable/stack-read/live/read.hcl:2:3-2:9",
+        "path-variable/stack-read/live/read.hcl:5:24-5:30"
+      ]
+    },
+    {
+      "rename": {
+        "range": "5:24-5:30",
+        "edits": [
+          "path-variable/stack-read/live/read.hcl:2:3-2:9 renamed",
+          "path-variable/stack-read/live/read.hcl:5:24-5:30 renamed"
+        ]
+      },
+      "at": "5:24",
+      "definition": [
+        "path-variable/stack-read/live/read.hcl:2:3-2:9"
+      ],
+      "references": [
+        "path-variable/stack-read/live/read.hcl:2:3-2:9",
+        "path-variable/stack-read/live/read.hcl:5:24-5:30"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "9:18",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "9:23",
+      "hover": "The absolute path of the directory in which Terragrunt runs OpenTofu/Terraform for the unit.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/download/)",
+      "completion": [
+        "path.download",
+        "path.include",
+        "path.read",
+        "path.stack",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -56,3 +56,11 @@ run = "git ls-files -z '*.sh' | xargs -0 -r shfmt -d"
 
 [tasks."check:zed-queries"]
 run = ".github/scripts/check-zed-queries.sh"
+
+# Arguments go to go test, so `mise run test:e2e:neovim -- -args -update` rewrites the goldens.
+# See "End-to-end tests" in docs/contributing.md.
+[tasks."test:e2e:neovim"]
+run = "go test -tags e2e ./test/e2e -run TestE2ENeovim -count=1 -timeout 60m"
+
+[tasks."test:e2e:vscode"]
+run = "go test -tags e2e ./test/e2e -run TestE2EVSCode -count=1 -timeout 60m"

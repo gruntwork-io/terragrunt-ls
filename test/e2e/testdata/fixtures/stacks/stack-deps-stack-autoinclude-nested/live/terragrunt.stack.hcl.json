@@ -1,0 +1,37 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "5:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-nested/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "10:19",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    }
+  ],
+  "formats": false
+}

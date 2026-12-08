@@ -1,0 +1,19 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "2:20",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    }
+  ],
+  "formats": false
+}

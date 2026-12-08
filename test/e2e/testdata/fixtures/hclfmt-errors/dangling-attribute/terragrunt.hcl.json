@@ -1,0 +1,19 @@
+{
+  "diagnostics": [
+    "2:9-3:1 error [HCL] Invalid expression: Expected the start of an expression, but found an invalid expression token.",
+    "2:9-3:1 error [HCL] Number out of range: number is outside the supported range of 1e-4096 to 1e4096"
+  ],
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,1275 @@
+{
+  "probes": [
+    {
+      "at": "6:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:3-7:14",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:7:3-7:14 renamed"
+        ]
+      },
+      "at": "7:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:7:3-7:14"
+      ]
+    },
+    {
+      "at": "7:26",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "8:3-8:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44 renamed"
+        ]
+      },
+      "at": "8:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11",
+        "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44"
+      ]
+    },
+    {
+      "at": "8:25",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "rename": {
+        "range": "10:3-10:18",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:10:3-10:18 renamed"
+        ]
+      },
+      "at": "10:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:10:3-10:18"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:23-11:27",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7 renamed"
+        ]
+      },
+      "at": "11:17",
+      "hover": "```hcl\ntags = {\n  abc02       = \"abc02\"\n  abc03       = \"abc03\"\n  abc04       = \"abc04\"\n  abc05       = \"abc05\"\n  abc06       = \"abc06\"\n  abc07       = \"abc07\"\n  abc08       = \"abc08\"\n  abc09       = \"abc09\"\n  abc1        = \"abc1\"\n  abc10       = \"abc10\"\n  abc11       = \"abc11\"\n  abc12       = \"abc12\"\n  abc13       = \"abc13\"\n  abc14       = \"abc14\"\n  abc15       = \"abc15\"\n  abc16       = \"abc16\"\n  abc17       = \"abc17\"\n  abc18       = \"abc18\"\n  abc19       = \"abc19\"\n  abc20       = \"abc20\"\n  abc21       = \"abc21\"\n  abc22       = \"abc22\"\n  abc23       = \"abc23\"\n  abc24       = \"abc24\"\n  abc25       = \"abc25\"\n  abc26       = \"abc26\"\n  abc27       = \"abc27\"\n  abc28       = \"abc28\"\n  abc29       = \"abc29\"\n  ad          = \"ad\"\n  adipisicing = \"adipisicing\"\n  et          = \"et\"\n  irure       = \"irure\"\n  labore      = \"labore\"\n  magna       = \"magna\"\n  sit         = \"sit\"\n  test-01     = \"test-01\"\n  test-02     = \"test-02\"\n  test-03     = \"test-03\"\n  test-04     = \"test-04\"\n  test-05     = \"test-05\"\n  test-06     = \"test-06\"\n  test-07     = \"test-07\"\n  test-08     = \"test-08\"\n  test-09     = \"test-09\"\n  test-10     = \"test-10\"\n  test-11     = \"test-11\"\n  test-12     = \"test-12\"\n  test-13     = \"test-13\"\n  test-14     = \"test-14\"\n  test-15     = \"test-15\"\n  test-16     = \"test-16\"\n  test-17     = \"test-17\"\n  test-18     = \"test-18\"\n  test-19     = \"test-19\"\n  test-20     = \"test-20\"\n}\n```",
+      "definition": [
+        "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7"
+      ],
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27",
+        "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:23-11:27",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7 renamed"
+        ]
+      },
+      "at": "11:23",
+      "hover": "```hcl\ntags = {\n  abc02       = \"abc02\"\n  abc03       = \"abc03\"\n  abc04       = \"abc04\"\n  abc05       = \"abc05\"\n  abc06       = \"abc06\"\n  abc07       = \"abc07\"\n  abc08       = \"abc08\"\n  abc09       = \"abc09\"\n  abc1        = \"abc1\"\n  abc10       = \"abc10\"\n  abc11       = \"abc11\"\n  abc12       = \"abc12\"\n  abc13       = \"abc13\"\n  abc14       = \"abc14\"\n  abc15       = \"abc15\"\n  abc16       = \"abc16\"\n  abc17       = \"abc17\"\n  abc18       = \"abc18\"\n  abc19       = \"abc19\"\n  abc20       = \"abc20\"\n  abc21       = \"abc21\"\n  abc22       = \"abc22\"\n  abc23       = \"abc23\"\n  abc24       = \"abc24\"\n  abc25       = \"abc25\"\n  abc26       = \"abc26\"\n  abc27       = \"abc27\"\n  abc28       = \"abc28\"\n  abc29       = \"abc29\"\n  ad          = \"ad\"\n  adipisicing = \"adipisicing\"\n  et          = \"et\"\n  irure       = \"irure\"\n  labore      = \"labore\"\n  magna       = \"magna\"\n  sit         = \"sit\"\n  test-01     = \"test-01\"\n  test-02     = \"test-02\"\n  test-03     = \"test-03\"\n  test-04     = \"test-04\"\n  test-05     = \"test-05\"\n  test-06     = \"test-06\"\n  test-07     = \"test-07\"\n  test-08     = \"test-08\"\n  test-09     = \"test-09\"\n  test-10     = \"test-10\"\n  test-11     = \"test-11\"\n  test-12     = \"test-12\"\n  test-13     = \"test-13\"\n  test-14     = \"test-14\"\n  test-15     = \"test-15\"\n  test-16     = \"test-16\"\n  test-17     = \"test-17\"\n  test-18     = \"test-18\"\n  test-19     = \"test-19\"\n  test-20     = \"test-20\"\n}\n```",
+      "definition": [
+        "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7"
+      ],
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27",
+        "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:36-12:44",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44 renamed"
+        ]
+      },
+      "at": "12:30",
+      "hover": "```hcl\nroot_dir = \"<fixtures>/regressions/benchmark-parsing\"\n```",
+      "definition": [
+        "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11"
+      ],
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11",
+        "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:36-12:44",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44 renamed"
+        ]
+      },
+      "at": "12:36",
+      "hover": "```hcl\nroot_dir = \"<fixtures>/regressions/benchmark-parsing\"\n```",
+      "definition": [
+        "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11"
+      ],
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:8:3-8:11",
+        "regressions/benchmark-parsing/production/environment.hcl:12:36-12:44"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:3-15:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:15:3-15:8 renamed"
+        ]
+      },
+      "at": "15:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:15:3-15:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "16:3-16:5",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:16:3-16:5 renamed"
+        ]
+      },
+      "at": "16:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:16:3-16:5"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:3-17:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:17:3-17:8 renamed"
+        ]
+      },
+      "at": "17:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:17:3-17:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:3-18:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:18:3-18:7 renamed"
+        ]
+      },
+      "at": "18:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:18:3-18:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:3-19:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:19:3-19:11 renamed"
+        ]
+      },
+      "at": "19:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:19:3-19:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "20:3-20:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:20:3-20:10 renamed"
+        ]
+      },
+      "at": "20:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:20:3-20:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "21:3-21:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:21:3-21:10 renamed"
+        ]
+      },
+      "at": "21:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:21:3-21:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "22:3-22:6",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:22:3-22:6 renamed"
+        ]
+      },
+      "at": "22:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:22:3-22:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "23:3-23:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:23:3-23:11 renamed"
+        ]
+      },
+      "at": "23:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:23:3-23:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "24:3-24:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:24:3-24:7 renamed"
+        ]
+      },
+      "at": "24:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:24:3-24:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "25:3-25:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:25:3-25:9 renamed"
+        ]
+      },
+      "at": "25:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:25:3-25:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "26:3-26:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:26:3-26:10 renamed"
+        ]
+      },
+      "at": "26:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:26:3-26:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "27:3-27:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:27:3-27:8 renamed"
+        ]
+      },
+      "at": "27:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:27:3-27:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "28:3-28:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:28:3-28:8 renamed"
+        ]
+      },
+      "at": "28:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:28:3-28:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "29:3-29:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:29:3-29:10 renamed"
+        ]
+      },
+      "at": "29:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:29:3-29:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "30:3-30:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:30:3-30:8 renamed"
+        ]
+      },
+      "at": "30:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:30:3-30:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "31:3-31:13",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:31:3-31:13 renamed"
+        ]
+      },
+      "at": "31:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:31:3-31:13"
+      ]
+    },
+    {
+      "rename": {
+        "range": "32:3-32:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:32:3-32:11 renamed"
+        ]
+      },
+      "at": "32:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:32:3-32:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "33:3-33:12",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:33:3-33:12 renamed"
+        ]
+      },
+      "at": "33:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:33:3-33:12"
+      ]
+    },
+    {
+      "rename": {
+        "range": "34:3-34:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27 renamed",
+          "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7 renamed"
+        ]
+      },
+      "at": "34:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:11:23-11:27",
+        "regressions/benchmark-parsing/production/environment.hcl:34:3-34:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "92:3-92:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:92:3-92:10 renamed"
+        ]
+      },
+      "at": "92:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:92:3-92:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "106:3-106:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:106:3-106:9 renamed"
+        ]
+      },
+      "at": "106:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:106:3-106:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "124:3-124:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:124:3-124:7 renamed"
+        ]
+      },
+      "at": "124:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:124:3-124:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "125:3-125:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:125:3-125:11 renamed"
+        ]
+      },
+      "at": "125:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:125:3-125:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "126:3-126:6",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:126:3-126:6 renamed"
+        ]
+      },
+      "at": "126:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:126:3-126:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "127:3-127:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:127:3-127:7 renamed"
+        ]
+      },
+      "at": "127:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:127:3-127:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "128:3-128:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:128:3-128:10 renamed"
+        ]
+      },
+      "at": "128:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:128:3-128:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "129:3-129:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:129:3-129:7 renamed"
+        ]
+      },
+      "at": "129:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:129:3-129:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "130:3-130:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:130:3-130:11 renamed"
+        ]
+      },
+      "at": "130:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:130:3-130:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "151:3-151:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:151:3-151:8 renamed"
+        ]
+      },
+      "at": "151:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:151:3-151:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "152:3-152:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:152:3-152:8 renamed"
+        ]
+      },
+      "at": "152:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:152:3-152:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "153:3-153:6",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:153:3-153:6 renamed"
+        ]
+      },
+      "at": "153:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:153:3-153:6"
+      ]
+    },
+    {
+      "rename": {
+        "range": "154:3-154:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:154:3-154:9 renamed"
+        ]
+      },
+      "at": "154:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:154:3-154:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "155:3-155:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:155:3-155:9 renamed"
+        ]
+      },
+      "at": "155:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:155:3-155:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "156:3-156:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:156:3-156:7 renamed"
+        ]
+      },
+      "at": "156:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:156:3-156:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "157:3-157:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:157:3-157:8 renamed"
+        ]
+      },
+      "at": "157:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:157:3-157:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "158:3-158:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:158:3-158:8 renamed"
+        ]
+      },
+      "at": "158:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:158:3-158:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "159:3-159:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:159:3-159:8 renamed"
+        ]
+      },
+      "at": "159:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:159:3-159:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "160:3-160:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:160:3-160:9 renamed"
+        ]
+      },
+      "at": "160:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:160:3-160:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "161:3-161:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:161:3-161:7 renamed"
+        ]
+      },
+      "at": "161:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:161:3-161:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "162:3-162:5",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:162:3-162:5 renamed"
+        ]
+      },
+      "at": "162:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:162:3-162:5"
+      ]
+    },
+    {
+      "rename": {
+        "range": "163:3-163:10",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:163:3-163:10 renamed"
+        ]
+      },
+      "at": "163:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:163:3-163:10"
+      ]
+    },
+    {
+      "rename": {
+        "range": "164:3-164:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:164:3-164:7 renamed"
+        ]
+      },
+      "at": "164:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:164:3-164:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "165:3-165:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:165:3-165:9 renamed"
+        ]
+      },
+      "at": "165:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:165:3-165:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "166:3-166:7",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:166:3-166:7 renamed"
+        ]
+      },
+      "at": "166:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:166:3-166:7"
+      ]
+    },
+    {
+      "rename": {
+        "range": "167:3-167:14",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:167:3-167:14 renamed"
+        ]
+      },
+      "at": "167:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:167:3-167:14"
+      ]
+    },
+    {
+      "rename": {
+        "range": "168:3-168:11",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:168:3-168:11 renamed"
+        ]
+      },
+      "at": "168:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:168:3-168:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "170:3-170:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:170:3-170:8 renamed"
+        ]
+      },
+      "at": "170:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:170:3-170:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "171:3-171:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:171:3-171:8 renamed"
+        ]
+      },
+      "at": "171:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:171:3-171:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "172:3-172:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:172:3-172:8 renamed"
+        ]
+      },
+      "at": "172:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:172:3-172:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "173:3-173:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:173:3-173:8 renamed"
+        ]
+      },
+      "at": "173:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:173:3-173:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "174:3-174:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:174:3-174:8 renamed"
+        ]
+      },
+      "at": "174:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:174:3-174:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "175:3-175:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:175:3-175:8 renamed"
+        ]
+      },
+      "at": "175:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:175:3-175:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "176:3-176:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:176:3-176:8 renamed"
+        ]
+      },
+      "at": "176:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:176:3-176:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "177:3-177:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:177:3-177:8 renamed"
+        ]
+      },
+      "at": "177:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:177:3-177:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "178:3-178:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:178:3-178:8 renamed"
+        ]
+      },
+      "at": "178:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:178:3-178:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "179:3-179:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:179:3-179:8 renamed"
+        ]
+      },
+      "at": "179:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:179:3-179:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "180:3-180:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:180:3-180:8 renamed"
+        ]
+      },
+      "at": "180:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:180:3-180:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "181:3-181:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:181:3-181:8 renamed"
+        ]
+      },
+      "at": "181:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:181:3-181:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "182:3-182:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:182:3-182:8 renamed"
+        ]
+      },
+      "at": "182:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:182:3-182:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "183:3-183:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:183:3-183:8 renamed"
+        ]
+      },
+      "at": "183:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:183:3-183:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "184:3-184:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:184:3-184:8 renamed"
+        ]
+      },
+      "at": "184:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:184:3-184:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "185:3-185:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:185:3-185:8 renamed"
+        ]
+      },
+      "at": "185:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:185:3-185:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "186:3-186:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:186:3-186:8 renamed"
+        ]
+      },
+      "at": "186:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:186:3-186:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "187:3-187:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:187:3-187:8 renamed"
+        ]
+      },
+      "at": "187:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:187:3-187:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "188:3-188:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:188:3-188:8 renamed"
+        ]
+      },
+      "at": "188:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:188:3-188:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "189:3-189:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:189:3-189:8 renamed"
+        ]
+      },
+      "at": "189:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:189:3-189:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "190:3-190:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:190:3-190:8 renamed"
+        ]
+      },
+      "at": "190:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:190:3-190:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "191:3-191:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:191:3-191:8 renamed"
+        ]
+      },
+      "at": "191:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:191:3-191:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "192:3-192:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:192:3-192:8 renamed"
+        ]
+      },
+      "at": "192:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:192:3-192:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "193:3-193:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:193:3-193:8 renamed"
+        ]
+      },
+      "at": "193:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:193:3-193:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "194:3-194:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:194:3-194:8 renamed"
+        ]
+      },
+      "at": "194:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:194:3-194:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "195:3-195:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:195:3-195:8 renamed"
+        ]
+      },
+      "at": "195:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:195:3-195:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "196:3-196:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:196:3-196:8 renamed"
+        ]
+      },
+      "at": "196:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:196:3-196:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "197:3-197:8",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:197:3-197:8 renamed"
+        ]
+      },
+      "at": "197:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:197:3-197:8"
+      ]
+    },
+    {
+      "rename": {
+        "range": "199:3-199:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:199:3-199:9 renamed"
+        ]
+      },
+      "at": "199:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:199:3-199:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "257:3-257:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:257:3-257:9 renamed"
+        ]
+      },
+      "at": "257:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:257:3-257:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "315:3-315:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:315:3-315:9 renamed"
+        ]
+      },
+      "at": "315:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:315:3-315:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "373:3-373:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:373:3-373:9 renamed"
+        ]
+      },
+      "at": "373:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:373:3-373:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "431:3-431:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:431:3-431:9 renamed"
+        ]
+      },
+      "at": "431:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:431:3-431:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "489:3-489:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:489:3-489:9 renamed"
+        ]
+      },
+      "at": "489:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:489:3-489:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "547:3-547:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:547:3-547:9 renamed"
+        ]
+      },
+      "at": "547:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:547:3-547:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "605:3-605:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:605:3-605:9 renamed"
+        ]
+      },
+      "at": "605:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:605:3-605:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "663:3-663:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:663:3-663:9 renamed"
+        ]
+      },
+      "at": "663:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:663:3-663:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "721:3-721:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:721:3-721:9 renamed"
+        ]
+      },
+      "at": "721:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:721:3-721:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "779:3-779:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:779:3-779:9 renamed"
+        ]
+      },
+      "at": "779:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:779:3-779:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "837:3-837:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:837:3-837:9 renamed"
+        ]
+      },
+      "at": "837:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:837:3-837:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "895:3-895:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:895:3-895:9 renamed"
+        ]
+      },
+      "at": "895:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:895:3-895:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "953:3-953:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:953:3-953:9 renamed"
+        ]
+      },
+      "at": "953:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:953:3-953:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1011:3-1011:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1011:3-1011:9 renamed"
+        ]
+      },
+      "at": "1011:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1011:3-1011:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1069:3-1069:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1069:3-1069:9 renamed"
+        ]
+      },
+      "at": "1069:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1069:3-1069:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1127:3-1127:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1127:3-1127:9 renamed"
+        ]
+      },
+      "at": "1127:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1127:3-1127:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1185:3-1185:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1185:3-1185:9 renamed"
+        ]
+      },
+      "at": "1185:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1185:3-1185:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1243:3-1243:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1243:3-1243:9 renamed"
+        ]
+      },
+      "at": "1243:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1243:3-1243:9"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1301:3-1301:9",
+        "edits": [
+          "regressions/benchmark-parsing/production/environment.hcl:1301:3-1301:9 renamed"
+        ]
+      },
+      "at": "1301:3",
+      "references": [
+        "regressions/benchmark-parsing/production/environment.hcl:1301:3-1301:9"
+      ]
+    }
+  ],
+  "formats": true
+}

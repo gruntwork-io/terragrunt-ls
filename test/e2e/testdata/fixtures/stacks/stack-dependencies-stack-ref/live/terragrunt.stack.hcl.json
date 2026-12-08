@@ -1,0 +1,59 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:13",
+      "definition": [
+        "stacks/stack-dependencies-stack-ref/catalog/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "13:3",
+      "definition": [
+        "stacks/stack-dependencies-stack-ref/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:13",
+      "definition": [
+        "stacks/stack-dependencies-stack-ref/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": false
+}

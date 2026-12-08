@@ -1,0 +1,29 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "20:17",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
+    }
+  ],
+  "formats": false
+}

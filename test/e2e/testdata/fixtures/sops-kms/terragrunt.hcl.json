@@ -1,0 +1,765 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-kms/secrets.env\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-kms/secrets.ini\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-kms/secrets.json\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-kms/secrets.txt\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not decrypt \"<fixtures>/sops-kms/secrets.yaml\". To decrypt it, start terragrunt-ls with --allow=sops.",
+    "2:21-2:39 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-kms/secrets.json.",
+    "3:21-3:39 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-kms/secrets.yaml.",
+    "4:10-4:28 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-kms/secrets.txt.",
+    "5:10-5:28 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-kms/secrets.env.",
+    "6:10-6:28 error [HCL] Error in function call: Call to function \"sops_decrypt_file\" failed: SOPS decryption denied: the sops capability is not granted: <fixtures>/sops-kms/secrets.ini."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:7",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "at": "2:21",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    },
+    {
+      "at": "2:42",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:7",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "at": "3:21",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    },
+    {
+      "at": "3:42",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "4:3-4:7",
+        "edits": [
+          "sops-kms/terragrunt.hcl:4:3-4:7 renamed",
+          "sops-kms/terragrunt.hcl:20:29-20:33 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "sops-kms/terragrunt.hcl:4:3-4:7",
+        "sops-kms/terragrunt.hcl:20:29-20:33"
+      ]
+    },
+    {
+      "at": "4:10",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    },
+    {
+      "at": "4:31",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "5:3-5:6",
+        "edits": [
+          "sops-kms/terragrunt.hcl:5:3-5:6 renamed",
+          "sops-kms/terragrunt.hcl:21:29-21:32 renamed"
+        ]
+      },
+      "at": "5:3",
+      "references": [
+        "sops-kms/terragrunt.hcl:5:3-5:6",
+        "sops-kms/terragrunt.hcl:21:29-21:32"
+      ]
+    },
+    {
+      "at": "5:10",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    },
+    {
+      "at": "5:31",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "rename": {
+        "range": "6:3-6:6",
+        "edits": [
+          "sops-kms/terragrunt.hcl:6:3-6:6 renamed",
+          "sops-kms/terragrunt.hcl:22:29-22:32 renamed"
+        ]
+      },
+      "at": "6:3",
+      "references": [
+        "sops-kms/terragrunt.hcl:6:3-6:6",
+        "sops-kms/terragrunt.hcl:22:29-22:32"
+      ]
+    },
+    {
+      "at": "6:10",
+      "hover": "Returns the decrypted content of a file encrypted with SOPS.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/sops_decrypt_file/)"
+    },
+    {
+      "at": "6:31",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:29-10:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "10:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "10:29-10:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "10:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:29-11:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "11:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:29-11:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "11:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:29-12:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "12:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:29-12:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "12:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:29-13:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "13:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "13:29-13:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "13:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:29-14:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "14:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:29-14:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:2:3-2:7 renamed",
+          "sops-kms/terragrunt.hcl:10:29-10:33 renamed",
+          "sops-kms/terragrunt.hcl:11:29-11:33 renamed",
+          "sops-kms/terragrunt.hcl:12:29-12:33 renamed",
+          "sops-kms/terragrunt.hcl:13:29-13:33 renamed",
+          "sops-kms/terragrunt.hcl:14:29-14:33 renamed"
+        ]
+      },
+      "at": "14:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:2:3-2:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:2:3-2:7",
+        "sops-kms/terragrunt.hcl:10:29-10:33",
+        "sops-kms/terragrunt.hcl:11:29-11:33",
+        "sops-kms/terragrunt.hcl:12:29-12:33",
+        "sops-kms/terragrunt.hcl:13:29-13:33",
+        "sops-kms/terragrunt.hcl:14:29-14:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:29-15:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "15:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:29-15:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "15:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "16:29-16:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "16:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "16:29-16:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "16:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:29-17:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "17:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "17:29-17:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "17:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:29-18:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "18:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:29-18:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "18:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:29-19:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "19:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:29-19:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:3:3-3:7 renamed",
+          "sops-kms/terragrunt.hcl:15:29-15:33 renamed",
+          "sops-kms/terragrunt.hcl:16:29-16:33 renamed",
+          "sops-kms/terragrunt.hcl:17:29-17:33 renamed",
+          "sops-kms/terragrunt.hcl:18:29-18:33 renamed",
+          "sops-kms/terragrunt.hcl:19:29-19:33 renamed"
+        ]
+      },
+      "at": "19:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:3:3-3:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:3:3-3:7",
+        "sops-kms/terragrunt.hcl:15:29-15:33",
+        "sops-kms/terragrunt.hcl:16:29-16:33",
+        "sops-kms/terragrunt.hcl:17:29-17:33",
+        "sops-kms/terragrunt.hcl:18:29-18:33",
+        "sops-kms/terragrunt.hcl:19:29-19:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "20:29-20:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:4:3-4:7 renamed",
+          "sops-kms/terragrunt.hcl:20:29-20:33 renamed"
+        ]
+      },
+      "at": "20:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:4:3-4:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:4:3-4:7",
+        "sops-kms/terragrunt.hcl:20:29-20:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "20:29-20:33",
+        "edits": [
+          "sops-kms/terragrunt.hcl:4:3-4:7 renamed",
+          "sops-kms/terragrunt.hcl:20:29-20:33 renamed"
+        ]
+      },
+      "at": "20:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:4:3-4:7"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:4:3-4:7",
+        "sops-kms/terragrunt.hcl:20:29-20:33"
+      ]
+    },
+    {
+      "rename": {
+        "range": "21:29-21:32",
+        "edits": [
+          "sops-kms/terragrunt.hcl:5:3-5:6 renamed",
+          "sops-kms/terragrunt.hcl:21:29-21:32 renamed"
+        ]
+      },
+      "at": "21:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:5:3-5:6"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:5:3-5:6",
+        "sops-kms/terragrunt.hcl:21:29-21:32"
+      ]
+    },
+    {
+      "rename": {
+        "range": "21:29-21:32",
+        "edits": [
+          "sops-kms/terragrunt.hcl:5:3-5:6 renamed",
+          "sops-kms/terragrunt.hcl:21:29-21:32 renamed"
+        ]
+      },
+      "at": "21:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:5:3-5:6"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:5:3-5:6",
+        "sops-kms/terragrunt.hcl:21:29-21:32"
+      ]
+    },
+    {
+      "rename": {
+        "range": "22:29-22:32",
+        "edits": [
+          "sops-kms/terragrunt.hcl:6:3-6:6 renamed",
+          "sops-kms/terragrunt.hcl:22:29-22:32 renamed"
+        ]
+      },
+      "at": "22:23",
+      "definition": [
+        "sops-kms/terragrunt.hcl:6:3-6:6"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:6:3-6:6",
+        "sops-kms/terragrunt.hcl:22:29-22:32"
+      ]
+    },
+    {
+      "rename": {
+        "range": "22:29-22:32",
+        "edits": [
+          "sops-kms/terragrunt.hcl:6:3-6:6 renamed",
+          "sops-kms/terragrunt.hcl:22:29-22:32 renamed"
+        ]
+      },
+      "at": "22:29",
+      "definition": [
+        "sops-kms/terragrunt.hcl:6:3-6:6"
+      ],
+      "references": [
+        "sops-kms/terragrunt.hcl:6:3-6:6",
+        "sops-kms/terragrunt.hcl:22:29-22:32"
+      ]
+    }
+  ],
+  "formats": false
+}

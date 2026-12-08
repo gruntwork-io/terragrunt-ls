@@ -1,0 +1,77 @@
+{
+  "probes": [
+    {
+      "at": "5:1",
+      "hover": "Defines a unit that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/units/producer/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/units/producer/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Defines a nested stack that Terragrunt generates from a stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "stack"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:13",
+      "definition": [
+        "stacks/stack-deps-stack-autoinclude-dep-values/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:10",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "24:6",
+      "completion": [
+        "unit"
+      ]
+    },
+    {
+      "at": "25:19",
+      "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "28:8",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "29:10",
+      "completion": [
+        "values"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,134 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:36",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:12",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:3-11:9",
+        "edits": [
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9 renamed",
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23 renamed"
+        ]
+      },
+      "at": "11:3",
+      "references": [
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9",
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:17-15:23",
+        "edits": [
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9 renamed",
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23 renamed"
+        ]
+      },
+      "at": "15:11",
+      "hover": "```hcl\ncommon = \"shared\"\n```",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9"
+      ],
+      "references": [
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9",
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23"
+      ]
+    },
+    {
+      "rename": {
+        "range": "15:17-15:23",
+        "edits": [
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9 renamed",
+          "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23 renamed"
+        ]
+      },
+      "at": "15:17",
+      "hover": "```hcl\ncommon = \"shared\"\n```",
+      "definition": [
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9"
+      ],
+      "references": [
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:11:3-11:9",
+        "regressions/exposed-include-partial-parse-error/child/terragrunt.hcl:15:17-15:23"
+      ]
+    }
+  ],
+  "formats": false
+}

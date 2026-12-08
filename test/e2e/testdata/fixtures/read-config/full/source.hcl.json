@@ -1,0 +1,155 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "read-config/full/source.hcl:2:3-2:13 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "read-config/full/source.hcl:2:3-2:13"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "29:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "29:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "57:1",
+      "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
+    },
+    {
+      "at": "57:2",
+      "completion": [
+        "dependencies"
+      ]
+    },
+    {
+      "at": "61:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
+    },
+    {
+      "at": "61:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "at": "62:1",
+      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)"
+    },
+    {
+      "at": "62:2",
+      "completion": [
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "63:1",
+      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)"
+    },
+    {
+      "at": "63:2",
+      "completion": [
+        "terragrunt_version_constraint"
+      ]
+    },
+    {
+      "at": "64:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)"
+    },
+    {
+      "at": "64:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "65:1",
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
+    },
+    {
+      "at": "65:2",
+      "completion": [
+        "prevent_destroy"
+      ]
+    },
+    {
+      "at": "66:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
+    },
+    {
+      "at": "66:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "68:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "68:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "74:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "74:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": true
+}

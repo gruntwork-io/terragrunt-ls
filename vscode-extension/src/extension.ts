@@ -16,7 +16,13 @@ import {
 
 let client: LanguageClient;
 
-export async function activate(context: ExtensionContext) {
+// documentSelector is the files the server attaches to. The terragrunt language covers only the
+// file names that package.json lists, which leaves out root.hcl and the files that units
+// include, so the selector matches the extension instead.
+const documentSelector = [{ scheme: 'file', pattern: '**/*.hcl' }];
+
+// activate starts the language client and returns it.
+export async function activate(context: ExtensionContext): Promise<LanguageClient> {
 	const isDevMode = context.extensionMode === vscode.ExtensionMode.Development;
 
 	const serverOptions: ServerOptions = {
@@ -25,8 +31,19 @@ export async function activate(context: ExtensionContext) {
 				? context.asAbsolutePath(path.join('node_modules', '.bin', 'nodemon'))
 				: context.asAbsolutePath(path.join('out', 'terragrunt-ls')),
 			args: isDevMode
-				? ['-q', '--watch', './**/*.go', '--signal', 'SIGTERM', '--exec', 'go', 'run', './main.go']
-				: allowArgs(),
+				? [
+						'-q',
+						'--watch',
+						'./**/*.go',
+						'--signal',
+						'SIGTERM',
+						'--exec',
+						'go',
+						'run',
+						'./main.go',
+						...serverArgs(),
+					]
+				: serverArgs(),
 			transport: TransportKind.stdio,
 			options: isDevMode
 				? {
@@ -47,6 +64,7 @@ export async function activate(context: ExtensionContext) {
 				'go',
 				'run',
 				'./main.go',
+				...serverArgs(),
 			],
 			transport: TransportKind.stdio,
 			options: {
@@ -58,8 +76,7 @@ export async function activate(context: ExtensionContext) {
 
 	// Options to control the language client
 	const clientOptions: LanguageClientOptions = {
-		// Register the server for Terragrunt files
-		documentSelector: [{ scheme: 'file', language: 'terragrunt' }],
+		documentSelector,
 		synchronize: {
 			// Notify the server about file changes to Terragrunt files
 			fileEvents: workspace.createFileSystemWatcher('**/*.hcl'),
@@ -80,13 +97,14 @@ export async function activate(context: ExtensionContext) {
 		workspace.onDidChangeConfiguration(async (event) => {
 			if (
 				!event.affectsConfiguration('terragrunt-ls.allow') &&
-				!event.affectsConfiguration('terragrunt-ls.allowCmds')
+				!event.affectsConfiguration('terragrunt-ls.allowCmds') &&
+				!event.affectsConfiguration('terragrunt-ls.fetchDocs')
 			) {
 				return;
 			}
 
 			const choice = await vscode.window.showInformationMessage(
-				'Reload the window to apply the new Terragrunt language server permissions.',
+				'Reload the window to apply the new Terragrunt language server settings.',
 				'Reload Window',
 			);
 			if (choice === 'Reload Window') {
@@ -98,19 +116,24 @@ export async function activate(context: ExtensionContext) {
 	// Starting the client launches the server. Awaiting it makes a failed start
 	// fail activation rather than leave an unhandled rejection.
 	await client.start();
+	// src/test/sweep.ts reads the client's document selector and watches it for server exits.
+	return client;
 }
 
-// allowArgs converts the terragrunt-ls.allow and terragrunt-ls.allowCmds
-// settings into server flags. package.json gives both settings machine scope,
-// which stops a repository's .vscode/settings.json from setting them.
-function allowArgs(): string[] {
+// serverArgs converts the terragrunt-ls.allow, terragrunt-ls.allowCmds and
+// terragrunt-ls.fetchDocs settings into server flags. package.json gives the
+// settings machine scope, which stops a repository's .vscode/settings.json from
+// setting them.
+function serverArgs(): string[] {
 	const config = workspace.getConfiguration('terragrunt-ls');
 	const allow = config.get<string[]>('allow', []);
 	const allowCmds = config.get<string[]>('allowCmds', []);
+	const fetchDocs = config.get<boolean>('fetchDocs', true);
 
 	return [
 		...allow.map((capability) => `--allow=${capability}`),
 		...allowCmds.flatMap((pattern) => ['--allow-cmd', pattern]),
+		...(fetchDocs ? [] : ['--no-docs-fetch']),
 	];
 }
 

@@ -1,0 +1,47 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "7:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "7:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "8:12",
+      "hover": "Holds the absolute paths of the unit, the stack and the files that Terragrunt evaluates.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/)"
+    },
+    {
+      "at": "8:17",
+      "hover": "The absolute path of the directory in which Terragrunt runs OpenTofu/Terraform for the unit.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment path-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/path/download/)",
+      "completion": [
+        "path.download",
+        "path.unit"
+      ]
+    }
+  ],
+  "formats": false
+}

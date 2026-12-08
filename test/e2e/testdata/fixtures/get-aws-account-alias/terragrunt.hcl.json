@@ -1,0 +1,22 @@
+{
+  "diagnostics": [
+    "2:19-2:41 error [HCL] Error in function call: Call to function \"get_aws_account_alias\" failed: operation error IAM: ListAccountAliases, exceeded maximum number of attempts, 3, get identity: get credentials: failed to refresh cached credentials, no EC2 IMDS role found, operation error ec2imds: GetMetadata, exceeded maximum number of attempts, 3, request send failed, Get \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": GET \"http://169.254.169.254/latest/meta-data/iam/security-credentials/\": vhttp: network access not permitted."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "2:19",
+      "hover": "Returns the alias of the AWS account that Terragrunt's credentials belong to.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_aws_account_alias/)"
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,42 @@
+{
+  "diagnostics": [
+    "2:15-2:29 error [HCL] Unsupported attribute: This object does not have an attribute named \"file_contents\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:16-2:29",
+        "edits": [
+          "locals-errors/undefined-local/terragrunt.hcl:2:16-2:29 renamed"
+        ]
+      },
+      "at": "2:10",
+      "references": [
+        "locals-errors/undefined-local/terragrunt.hcl:2:16-2:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:16-2:29",
+        "edits": [
+          "locals-errors/undefined-local/terragrunt.hcl:2:16-2:29 renamed"
+        ]
+      },
+      "at": "2:16",
+      "references": [
+        "locals-errors/undefined-local/terragrunt.hcl:2:16-2:29"
+      ]
+    }
+  ],
+  "formats": false
+}

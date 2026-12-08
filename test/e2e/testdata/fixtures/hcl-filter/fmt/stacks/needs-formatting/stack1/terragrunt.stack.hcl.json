@@ -1,0 +1,6 @@
+{
+  "diagnostics": [
+    "1:1-1:6 error [HCL] Unsupported argument: An argument named \"units\" is not expected here."
+  ],
+  "formats": true
+}

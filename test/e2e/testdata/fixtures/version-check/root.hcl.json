@@ -1,0 +1,25 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:1",
+      "hover": "Specifies which versions of the Terragrunt CLI can be used with your configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terragrunt_version_constraint/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "terragrunt_version_constraint"
+      ]
+    }
+  ],
+  "formats": false
+}

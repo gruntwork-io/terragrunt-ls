@@ -1,0 +1,138 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "18:12",
+      "hover": "```hcl\nvalue \"source\" {\n  type    = string\n  default = \".\"\n}\n```",
+      "definition": [
+        "values-block/dependency/app/terragrunt.hcl:2:9-2:17"
+      ]
+    },
+    {
+      "at": "18:19",
+      "hover": "```hcl\nvalue \"source\" {\n  type    = string\n  default = \".\"\n}\n```",
+      "definition": [
+        "values-block/dependency/app/terragrunt.hcl:2:9-2:17"
+      ],
+      "completion": [
+        "values.net_path",
+        "values.skip_destroy",
+        "values.source"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "values-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:18",
+      "hover": "```hcl\nvalue \"net_path\" {\n  type = string\n}\n```",
+      "definition": [
+        "values-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:25",
+      "hover": "```hcl\nvalue \"net_path\" {\n  type = string\n}\n```",
+      "definition": [
+        "values-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ],
+      "completion": [
+        "values.net_path",
+        "values.skip_destroy",
+        "values.source"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "26:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "27:13",
+      "hover": "```hcl\nvalue \"skip_destroy\" {\n  type    = bool\n  default = false\n}\n```",
+      "definition": [
+        "values-block/dependency/app/terragrunt.hcl:11:9-11:23"
+      ]
+    },
+    {
+      "at": "27:20",
+      "hover": "```hcl\nvalue \"skip_destroy\" {\n  type    = bool\n  default = false\n}\n```",
+      "definition": [
+        "values-block/dependency/app/terragrunt.hcl:11:9-11:23"
+      ],
+      "completion": [
+        "values.net_path",
+        "values.skip_destroy",
+        "values.source"
+      ]
+    },
+    {
+      "at": "31:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "31:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

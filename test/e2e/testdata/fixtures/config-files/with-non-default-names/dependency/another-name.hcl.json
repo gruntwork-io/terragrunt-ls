@@ -1,0 +1,57 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo common_hcl\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'.",
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo dependency_hcl\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:13",
+        "edits": [
+          "config-files/with-non-default-names/dependency/another-name.hcl:2:3-2:13 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "config-files/with-non-default-names/dependency/another-name.hcl:2:3-2:13"
+      ]
+    },
+    {
+      "at": "2:16",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "config-files/with-non-default-names/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:11",
+      "definition": [
+        "config-files/with-non-default-names/common.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": false
+}

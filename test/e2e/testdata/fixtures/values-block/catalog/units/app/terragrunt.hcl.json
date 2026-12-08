@@ -1,0 +1,100 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "values"
+      ]
+    },
+    {
+      "at": "18:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "18:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "19:20",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```\n\nName of the app.",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:2:9-2:15"
+      ]
+    },
+    {
+      "at": "19:27",
+      "hover": "```hcl\nvalue \"name\" {\n  type = string\n}\n```\n\nName of the app.",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:2:9-2:15"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
+      ]
+    },
+    {
+      "at": "20:20",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 1\n}\n```",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:7:9-7:25"
+      ]
+    },
+    {
+      "at": "20:27",
+      "hover": "```hcl\nvalue \"instance_count\" {\n  type    = number\n  default = 1\n}\n```",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:7:9-7:25"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
+      ]
+    },
+    {
+      "at": "21:20",
+      "hover": "```hcl\nvalue \"tags\" {\n  type    = map(string)\n  default = {}\n}\n```",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:12:9-12:15"
+      ]
+    },
+    {
+      "at": "21:27",
+      "hover": "```hcl\nvalue \"tags\" {\n  type    = map(string)\n  default = {}\n}\n```",
+      "definition": [
+        "values-block/catalog/units/app/terragrunt.hcl:12:9-12:15"
+      ],
+      "completion": [
+        "values.instance_count",
+        "values.name",
+        "values.tags"
+      ]
+    }
+  ],
+  "formats": false
+}

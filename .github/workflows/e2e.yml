@@ -1,0 +1,98 @@
+name: E2E
+
+# Opens every .hcl fixture of the Terragrunt module that go.mod pins in Neovim and VS Code with
+# terragrunt-ls attached, and checks what each editor shows against test/e2e/testdata.
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  neovim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+
+    - name: Set up mise
+      uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+      with:
+        version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Restore Go caches
+      uses: $/.github/actions/go-cache-restore
+      with:
+        gocache-name: e2e
+
+    # go test's timeout ends before the job's, so a hung editor fails the test with its output.
+    - name: E2E Test
+      run: mise run test:e2e:neovim -- -timeout 20m
+
+    - name: Save Go caches
+      if: ${{ !cancelled() }}
+      uses: $/.github/actions/go-cache-save
+
+  vscode:
+    name: vscode (shard ${{ matrix.shard }}/4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+
+    - name: Set up mise
+      uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+      with:
+        version: 2026.11.4
+        cache_save: ${{ github.ref == 'refs/heads/main' }}
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    - id: cache-paths
+      run: echo "npm=$(npm config get cache)" >> "$GITHUB_OUTPUT"
+
+    - name: Restore Go caches
+      uses: $/.github/actions/go-cache-restore
+      with:
+        gocache-name: e2e
+
+    - name: npm Cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ steps.cache-paths.outputs.npm }}
+        key: ${{ runner.os }}-npm-${{ hashFiles('vscode-extension/package-lock.json') }}
+
+    # runSweep.ts pins the VS Code release.
+    - name: VS Code Cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: vscode-extension/.vscode-test
+        key: ${{ runner.os }}-vscode-${{ hashFiles('vscode-extension/src/test/runSweep.ts') }}
+
+    - name: Install
+      run: npm ci
+      working-directory: vscode-extension
+
+    # The test runs VS Code under xvfb-run, which the runner image provides.
+    - name: E2E Test
+      run: mise run test:e2e:vscode -- -timeout 20m -args -shard ${{ matrix.shard }}/4
+
+    - name: Save Go caches
+      if: ${{ !cancelled() }}
+      uses: $/.github/actions/go-cache-save

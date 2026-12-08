@@ -1,0 +1,49 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:19",
+        "edits": [
+          "regressions/benchmark-parsing/root-terragrunt.hcl:2:3-2:19 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "regressions/benchmark-parsing/root-terragrunt.hcl:2:3-2:19"
+      ]
+    },
+    {
+      "at": "2:22",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:45",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "8:15",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
+    }
+  ],
+  "formats": false
+}

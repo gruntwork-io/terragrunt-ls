@@ -1,0 +1,34 @@
+{
+  "diagnostics": [
+    "1:1-1:1 information [terragrunt-ls] terragrunt-ls did not run \"echo foo\" and used empty output instead. To run it, start terragrunt-ls with --allow=exec and --allow-cmd 'echo **'."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:6",
+        "edits": [
+          "locals/run-once/terragrunt.hcl:2:3-2:6 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "locals/run-once/terragrunt.hcl:2:3-2:6"
+      ]
+    },
+    {
+      "at": "2:9",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    }
+  ],
+  "formats": false
+}

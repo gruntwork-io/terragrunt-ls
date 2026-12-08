@@ -1,0 +1,137 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:6",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:2:3-2:6 renamed",
+          "path-variable/cache/one/terragrunt.hcl:7:23-7:26 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:2:3-2:6",
+        "path-variable/cache/one/terragrunt.hcl:7:23-7:26"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "2:35",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "rename": {
+        "range": "3:3-3:9",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:3:3-3:9 renamed",
+          "path-variable/cache/one/terragrunt.hcl:8:23-8:29 renamed"
+        ]
+      },
+      "at": "3:3",
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:3:3-3:9",
+        "path-variable/cache/one/terragrunt.hcl:8:23-8:29"
+      ]
+    },
+    {
+      "at": "3:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "3:35",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "6:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:26",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:2:3-2:6 renamed",
+          "path-variable/cache/one/terragrunt.hcl:7:23-7:26 renamed"
+        ]
+      },
+      "at": "7:17",
+      "definition": [
+        "path-variable/cache/one/terragrunt.hcl:2:3-2:6"
+      ],
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:2:3-2:6",
+        "path-variable/cache/one/terragrunt.hcl:7:23-7:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:26",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:2:3-2:6 renamed",
+          "path-variable/cache/one/terragrunt.hcl:7:23-7:26 renamed"
+        ]
+      },
+      "at": "7:23",
+      "definition": [
+        "path-variable/cache/one/terragrunt.hcl:2:3-2:6"
+      ],
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:2:3-2:6",
+        "path-variable/cache/one/terragrunt.hcl:7:23-7:26"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:23-8:29",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:3:3-3:9 renamed",
+          "path-variable/cache/one/terragrunt.hcl:8:23-8:29 renamed"
+        ]
+      },
+      "at": "8:17",
+      "definition": [
+        "path-variable/cache/one/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:3:3-3:9",
+        "path-variable/cache/one/terragrunt.hcl:8:23-8:29"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:23-8:29",
+        "edits": [
+          "path-variable/cache/one/terragrunt.hcl:3:3-3:9 renamed",
+          "path-variable/cache/one/terragrunt.hcl:8:23-8:29 renamed"
+        ]
+      },
+      "at": "8:23",
+      "definition": [
+        "path-variable/cache/one/terragrunt.hcl:3:3-3:9"
+      ],
+      "references": [
+        "path-variable/cache/one/terragrunt.hcl:3:3-3:9",
+        "path-variable/cache/one/terragrunt.hcl:8:23-8:29"
+      ]
+    }
+  ],
+  "formats": false
+}

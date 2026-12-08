@@ -1,0 +1,27 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:18",
+      "definition": [
+        "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    }
+  ],
+  "formats": true
+}

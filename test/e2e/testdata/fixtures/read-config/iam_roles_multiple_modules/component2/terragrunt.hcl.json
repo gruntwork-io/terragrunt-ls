@@ -1,0 +1,75 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1:34-1:42",
+        "edits": [
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42 renamed",
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11 renamed"
+        ]
+      },
+      "at": "1:28",
+      "hover": "```hcl\naws_id_b = \"component2\"\n```",
+      "definition": [
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
+      ],
+      "references": [
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42",
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
+      ]
+    },
+    {
+      "rename": {
+        "range": "1:34-1:42",
+        "edits": [
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42 renamed",
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11 renamed"
+        ]
+      },
+      "at": "1:34",
+      "hover": "```hcl\naws_id_b = \"component2\"\n```",
+      "definition": [
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
+      ],
+      "references": [
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42",
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
+      ]
+    },
+    {
+      "at": "3:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "4:3-4:11",
+        "edits": [
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42 renamed",
+          "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11 renamed"
+        ]
+      },
+      "at": "4:3",
+      "references": [
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:34-1:42",
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:4:3-4:11"
+      ]
+    }
+  ],
+  "formats": false
+}

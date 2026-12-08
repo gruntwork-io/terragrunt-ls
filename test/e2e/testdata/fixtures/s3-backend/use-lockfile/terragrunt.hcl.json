@@ -1,0 +1,43 @@
+{
+  "probes": [
+    {
+      "at": "6:1",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "26:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,47 @@
+{
+  "probes": [
+    {
+      "at": "3:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
+    },
+    {
+      "at": "3:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "tf-path/dependency/dep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:18",
+      "definition": [
+        "tf-path/dependency/dep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

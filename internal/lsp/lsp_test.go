@@ -145,6 +145,51 @@ func TestHoverResponseEncoding(t *testing.T) {
 	}
 }
 
+func TestDefinitionResponseEncoding(t *testing.T) {
+	t.Parallel()
+
+	tc := []struct {
+		result   *protocol.Location
+		name     string
+		expected string
+	}{
+		{
+			name: "location",
+			result: &protocol.Location{
+				URI:   "file:///root.hcl",
+				Range: protocol.Range{End: protocol.Position{Line: 1}},
+			},
+			expected: `{
+				"id": 7,
+				"jsonrpc": "2.0",
+				"result": {
+					"uri": "file:///root.hcl",
+					"range": {"start": {"line": 0, "character": 0}, "end": {"line": 1, "character": 0}}
+				}
+			}`,
+		},
+		{
+			name:     "no definition",
+			result:   nil,
+			expected: `{"id": 7, "jsonrpc": "2.0", "result": null}`,
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			msg := lsp.DefinitionResponse{
+				RPC:    lsp.RPCVersion,
+				ID:     new(7),
+				Result: tt.result,
+			}
+
+			assert.JSONEq(t, tt.expected, encodedBody(t, msg))
+		})
+	}
+}
+
 func TestInitializeRequestDecoding(t *testing.T) {
 	t.Parallel()
 

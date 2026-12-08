@@ -1,0 +1,45 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "2:1",
+      "hover": "Sets the web identity token, or the path to it, for assuming iam_role with AssumeRoleWithWebIdentity.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_web_identity_token/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "iam_web_identity_token"
+      ]
+    },
+    {
+      "at": "4:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "12:18",
+      "hover": "Returns the path from an included file's directory to the unit's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/path_relative_to_include/)"
+    }
+  ],
+  "formats": false
+}

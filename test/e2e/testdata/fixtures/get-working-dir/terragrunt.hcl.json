@@ -1,0 +1,91 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:21-2:36",
+        "edits": [
+          "get-working-dir/terragrunt.hcl:2:21-2:36 renamed",
+          "get-working-dir/terragrunt.hcl:6:3-6:18 renamed"
+        ]
+      },
+      "at": "2:15",
+      "hover": "```hcl\nsource_base_url = \"modules\"\n```",
+      "definition": [
+        "get-working-dir/terragrunt.hcl:6:3-6:18"
+      ],
+      "references": [
+        "get-working-dir/terragrunt.hcl:2:21-2:36",
+        "get-working-dir/terragrunt.hcl:6:3-6:18"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:21-2:36",
+        "edits": [
+          "get-working-dir/terragrunt.hcl:2:21-2:36 renamed",
+          "get-working-dir/terragrunt.hcl:6:3-6:18 renamed"
+        ]
+      },
+      "at": "2:21",
+      "hover": "```hcl\nsource_base_url = \"modules\"\n```",
+      "definition": [
+        "get-working-dir/terragrunt.hcl:6:3-6:18"
+      ],
+      "references": [
+        "get-working-dir/terragrunt.hcl:2:21-2:36",
+        "get-working-dir/terragrunt.hcl:6:3-6:18"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:18",
+        "edits": [
+          "get-working-dir/terragrunt.hcl:2:21-2:36 renamed",
+          "get-working-dir/terragrunt.hcl:6:3-6:18 renamed"
+        ]
+      },
+      "at": "6:3",
+      "references": [
+        "get-working-dir/terragrunt.hcl:2:21-2:36",
+        "get-working-dir/terragrunt.hcl:6:3-6:18"
+      ]
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:17",
+      "hover": "Returns the absolute path of the directory where Terragrunt runs OpenTofu/Terraform for the unit.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_working_dir/)"
+    }
+  ],
+  "formats": false
+}

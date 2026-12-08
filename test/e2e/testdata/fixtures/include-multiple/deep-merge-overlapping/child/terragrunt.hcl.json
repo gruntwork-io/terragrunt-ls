@@ -1,0 +1,217 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "2:15",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "6:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:44",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:21",
+      "definition": [
+        "include-multiple/terragrunt_inputs.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:44",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:21",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "15:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "15:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "16:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_inputs_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "16:44",
+      "definition": [
+        "include-multiple/terragrunt_inputs_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:3",
+      "definition": [
+        "include-multiple/terragrunt_inputs_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:21",
+      "definition": [
+        "include-multiple/terragrunt_inputs_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "20:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "21:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:20",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "21:44",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:3",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:21",
+      "definition": [
+        "include-multiple/terragrunt_vpc_dep_override.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "25:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "25:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "26:3",
+      "definition": [
+        "include-multiple/deep-merge-overlapping/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "26:18",
+      "definition": [
+        "include-multiple/deep-merge-overlapping/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "33:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "33:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

@@ -1,0 +1,209 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:18-2:28",
+        "edits": [
+          "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13 renamed"
+        ]
+      },
+      "at": "2:12",
+      "hover": "```hcl\naws_region = \"us-east-1\"\n```",
+      "definition": [
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ],
+      "references": [
+        "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
+        "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:18-2:28",
+        "edits": [
+          "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13 renamed"
+        ]
+      },
+      "at": "2:18",
+      "hover": "```hcl\naws_region = \"us-east-1\"\n```",
+      "definition": [
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ],
+      "references": [
+        "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
+        "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:21-3:31",
+        "edits": [
+          "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13 renamed"
+        ]
+      },
+      "at": "3:15",
+      "hover": "```hcl\naws_region = \"us-east-1\"\n```",
+      "definition": [
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ],
+      "references": [
+        "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
+        "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ]
+    },
+    {
+      "rename": {
+        "range": "3:21-3:31",
+        "edits": [
+          "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13 renamed"
+        ]
+      },
+      "at": "3:21",
+      "hover": "```hcl\naws_region = \"us-east-1\"\n```",
+      "definition": [
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ],
+      "references": [
+        "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
+        "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:3-7:13",
+        "edits": [
+          "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31 renamed",
+          "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13 renamed"
+        ]
+      },
+      "at": "7:3",
+      "references": [
+        "render-json-metadata/attributes/terragrunt.hcl:2:18-2:28",
+        "render-json-metadata/attributes/terragrunt.hcl:3:21-3:31",
+        "render-json-metadata/attributes/terragrunt.hcl:7:3-7:13"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Overrides the directory Terragrunt downloads OpenTofu/Terraform modules into.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/download_dir/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "download_dir"
+      ]
+    },
+    {
+      "at": "12:1",
+      "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "prevent_destroy"
+      ]
+    },
+    {
+      "at": "14:1",
+      "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
+    },
+    {
+      "at": "14:2",
+      "completion": [
+        "exclude"
+      ]
+    },
+    {
+      "at": "20:1",
+      "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
+    },
+    {
+      "at": "20:2",
+      "completion": [
+        "iam_role"
+      ]
+    },
+    {
+      "at": "21:1",
+      "hover": "Sets the STS session duration, in seconds, for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_duration/)"
+    },
+    {
+      "at": "21:2",
+      "completion": [
+        "iam_assume_role_duration"
+      ]
+    },
+    {
+      "at": "23:1",
+      "hover": "Overrides the OpenTofu/Terraform binary Terragrunt calls.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_binary/)"
+    },
+    {
+      "at": "23:2",
+      "completion": [
+        "terraform_binary"
+      ]
+    },
+    {
+      "at": "23:20",
+      "hover": "Returns the value of an environment variable.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_env/)"
+    },
+    {
+      "at": "24:1",
+      "hover": "Sets the OpenTofu/Terraform versions a unit accepts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/terraform_version_constraint/)"
+    },
+    {
+      "at": "24:2",
+      "completion": [
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "26:1",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "37:1",
+      "hover": "Sets the STS session name for the IAM role Terragrunt assumes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_assume_role_session_name/)"
+    },
+    {
+      "at": "37:2",
+      "completion": [
+        "iam_assume_role_session_name"
+      ]
+    }
+  ],
+  "formats": true
+}

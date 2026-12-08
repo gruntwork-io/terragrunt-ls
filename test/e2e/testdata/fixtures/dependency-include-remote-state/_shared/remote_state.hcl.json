@@ -1,0 +1,25 @@
+{
+  "diagnostics": [
+    "8:25-8:29 error [HCL] Unsupported attribute: This object does not have an attribute named \"sub\".",
+    "8:54-8:58 error [HCL] Unsupported attribute: This object does not have an attribute named \"rgs\"."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "remote_state"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "generate"
+      ]
+    }
+  ],
+  "formats": false
+}

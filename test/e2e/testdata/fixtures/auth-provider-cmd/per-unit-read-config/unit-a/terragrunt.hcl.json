@@ -1,0 +1,80 @@
+{
+  "diagnostics": [
+    "2:12-2:35 error [HCL] Error in function call: Call to function \"read_terragrunt_config\" failed: <fixtures>/auth-provider-cmd/per-unit-read-config/common.hcl:2,12-20: Error in function call; Call to function \"get_env\" failed: EnvVarNotFoundError: Required environment variable UNIT_SECRET - not found.."
+  ],
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:9",
+        "edits": [
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9 renamed",
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9",
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "5:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:18-6:24",
+        "edits": [
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9 renamed",
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24 renamed"
+        ]
+      },
+      "at": "6:12",
+      "definition": [
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9",
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:18-6:24",
+        "edits": [
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9 renamed",
+          "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24 renamed"
+        ]
+      },
+      "at": "6:18",
+      "definition": [
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9"
+      ],
+      "references": [
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:2:3-2:9",
+        "auth-provider-cmd/per-unit-read-config/unit-a/terragrunt.hcl:6:18-6:24"
+      ]
+    }
+  ],
+  "formats": false
+}

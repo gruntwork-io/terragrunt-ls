@@ -1,0 +1,139 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:12",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "6:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:3-7:14",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64 renamed"
+        ]
+      },
+      "at": "7:3",
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14",
+        "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:3-8:16",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31 renamed"
+        ]
+      },
+      "at": "8:3",
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16",
+        "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:53-8:64",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64 renamed"
+        ]
+      },
+      "at": "8:47",
+      "hover": "```hcl\nenvironment = \"test\"\n```",
+      "definition": [
+        "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14"
+      ],
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14",
+        "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64"
+      ]
+    },
+    {
+      "rename": {
+        "range": "8:53-8:64",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64 renamed"
+        ]
+      },
+      "at": "8:53",
+      "hover": "```hcl\nenvironment = \"test\"\n```",
+      "definition": [
+        "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14"
+      ],
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:7:3-7:14",
+        "include-expose/single-bare/child/terragrunt.hcl:8:53-8:64"
+      ]
+    },
+    {
+      "at": "11:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "11:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:18-12:31",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31 renamed"
+        ]
+      },
+      "at": "12:12",
+      "hover": "```hcl\nparent_region = \"us-west-1-test\"\n```",
+      "definition": [
+        "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16"
+      ],
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16",
+        "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31"
+      ]
+    },
+    {
+      "rename": {
+        "range": "12:18-12:31",
+        "edits": [
+          "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16 renamed",
+          "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31 renamed"
+        ]
+      },
+      "at": "12:18",
+      "hover": "```hcl\nparent_region = \"us-west-1-test\"\n```",
+      "definition": [
+        "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16"
+      ],
+      "references": [
+        "include-expose/single-bare/child/terragrunt.hcl:8:3-8:16",
+        "include-expose/single-bare/child/terragrunt.hcl:12:18-12:31"
+      ]
+    }
+  ],
+  "formats": false
+}

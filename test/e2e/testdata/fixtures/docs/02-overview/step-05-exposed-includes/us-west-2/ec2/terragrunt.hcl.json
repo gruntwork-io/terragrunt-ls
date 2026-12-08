@@ -1,0 +1,78 @@
+{
+  "probes": [
+    {
+      "at": "2:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "2:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "3:3",
+      "definition": [
+        "docs/02-overview/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "docs/02-overview/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:34",
+      "definition": [
+        "docs/02-overview/step-05-exposed-includes/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "10:1",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "10:2",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "11:3",
+      "definition": [
+        "docs/02-overview/step-05-exposed-includes/us-west-2/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:18",
+      "definition": [
+        "docs/02-overview/step-05-exposed-includes/us-west-2/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "18:2",
+      "completion": [
+        "inputs"
+      ]
+    }
+  ],
+  "formats": false
+}

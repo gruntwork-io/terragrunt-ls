@@ -1,0 +1,141 @@
+{
+  "probes": [
+    {
+      "at": "4:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "4:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "8:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "8:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "11:3-11:11",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:11:3-11:11 renamed",
+          "regressions/run-cmd-include-output/root.hcl:14:58-14:66 renamed"
+        ]
+      },
+      "at": "11:3",
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:11:3-11:11",
+        "regressions/run-cmd-include-output/root.hcl:14:58-14:66"
+      ]
+    },
+    {
+      "at": "11:22",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "rename": {
+        "range": "14:3-14:9",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:14:3-14:9 renamed",
+          "regressions/run-cmd-include-output/root.hcl:18:18-18:24 renamed"
+        ]
+      },
+      "at": "14:3",
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:14:3-14:9",
+        "regressions/run-cmd-include-output/root.hcl:18:18-18:24"
+      ]
+    },
+    {
+      "at": "14:12",
+      "hover": "Runs a command and returns its stdout.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/run_cmd/)"
+    },
+    {
+      "rename": {
+        "range": "14:58-14:66",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:11:3-11:11 renamed",
+          "regressions/run-cmd-include-output/root.hcl:14:58-14:66 renamed"
+        ]
+      },
+      "at": "14:52",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:11:3-11:11"
+      ],
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:11:3-11:11",
+        "regressions/run-cmd-include-output/root.hcl:14:58-14:66"
+      ]
+    },
+    {
+      "rename": {
+        "range": "14:58-14:66",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:11:3-11:11 renamed",
+          "regressions/run-cmd-include-output/root.hcl:14:58-14:66 renamed"
+        ]
+      },
+      "at": "14:58",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:11:3-11:11"
+      ],
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:11:3-11:11",
+        "regressions/run-cmd-include-output/root.hcl:14:58-14:66"
+      ]
+    },
+    {
+      "at": "17:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:18-18:24",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:14:3-14:9 renamed",
+          "regressions/run-cmd-include-output/root.hcl:18:18-18:24 renamed"
+        ]
+      },
+      "at": "18:12",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:14:3-14:9"
+      ],
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:14:3-14:9",
+        "regressions/run-cmd-include-output/root.hcl:18:18-18:24"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:18-18:24",
+        "edits": [
+          "regressions/run-cmd-include-output/root.hcl:14:3-14:9 renamed",
+          "regressions/run-cmd-include-output/root.hcl:18:18-18:24 renamed"
+        ]
+      },
+      "at": "18:18",
+      "definition": [
+        "regressions/run-cmd-include-output/root.hcl:14:3-14:9"
+      ],
+      "references": [
+        "regressions/run-cmd-include-output/root.hcl:14:3-14:9",
+        "regressions/run-cmd-include-output/root.hcl:18:18-18:24"
+      ]
+    }
+  ],
+  "formats": false
+}

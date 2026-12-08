@@ -317,7 +317,7 @@ func (s *State) Definition(
 ) lsp.DefinitionResponse {
 	st, ok := s.Configs[docURI.FsPath()]
 	if !ok {
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	l.Debug(
@@ -328,7 +328,7 @@ func (s *State) Definition(
 	)
 
 	if st.AST == nil {
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	if st.FileType == store.FileTypeStack {
@@ -336,7 +336,7 @@ func (s *State) Definition(
 	}
 
 	if st.FileType == store.FileTypeValues {
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	return s.definitionUnit(l, v, id, st, docURI, position)
@@ -370,17 +370,10 @@ func (s *State) findLocalDefinition(
 	return protocol.Location{}, false
 }
 
-func newEmptyDefinitionResponse(id int, docURI uri.URI, position protocol.Position) lsp.DefinitionResponse {
+func newEmptyDefinitionResponse(id int) lsp.DefinitionResponse {
 	return lsp.DefinitionResponse{
 		RPC: lsp.RPCVersion,
 		ID:  &id,
-		Result: protocol.Location{
-			URI: docURI,
-			Range: protocol.Range{
-				Start: position,
-				End:   position,
-			},
-		},
 	}
 }
 
@@ -623,7 +616,7 @@ func (s *State) definitionUnit(
 ) lsp.DefinitionResponse {
 	target, context := definition.GetDefinitionTargetWithContext(l, st, position)
 	if target == "" {
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	var (
@@ -644,7 +637,7 @@ func (s *State) definitionUnit(
 
 	if !ok {
 		l.Debug("No definition found", "target", target, "context", context)
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	l.Debug("Definition discovered", "target", target, "context", context, "location", loc)
@@ -665,7 +658,7 @@ func (s *State) definitionStack(
 	if context == definition.DefinitionContextValue {
 		loc, ok := valueLocation(st, docURI, name)
 		if !ok {
-			return newEmptyDefinitionResponse(id, docURI, position)
+			return newEmptyDefinitionResponse(id)
 		}
 
 		return newDefinitionResponse(id, loc)
@@ -673,7 +666,7 @@ func (s *State) definitionStack(
 
 	target := definition.StackDefinitionTarget(l, v.FS, st, position, filepath.Dir(docURI.FsPath()))
 	if target == "" {
-		return newEmptyDefinitionResponse(id, docURI, position)
+		return newEmptyDefinitionResponse(id)
 	}
 
 	l.Debug("Stack definition discovered", "target", target)
@@ -758,6 +751,6 @@ func newDefinitionResponse(id int, loc protocol.Location) lsp.DefinitionResponse
 	return lsp.DefinitionResponse{
 		RPC:    lsp.RPCVersion,
 		ID:     &id,
-		Result: loc,
+		Result: &loc,
 	}
 }

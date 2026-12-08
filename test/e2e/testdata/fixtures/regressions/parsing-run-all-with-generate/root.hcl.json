@@ -1,0 +1,85 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:23",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23 renamed",
+          "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23",
+        "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46"
+      ]
+    },
+    {
+      "at": "6:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "16:1",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "rename": {
+        "range": "24:26-24:46",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23 renamed",
+          "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46 renamed"
+        ]
+      },
+      "at": "24:20",
+      "hover": "```hcl\naws_provider_version = \"6.56.0\"\n```",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23"
+      ],
+      "references": [
+        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23",
+        "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46"
+      ]
+    },
+    {
+      "rename": {
+        "range": "24:26-24:46",
+        "edits": [
+          "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23 renamed",
+          "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46 renamed"
+        ]
+      },
+      "at": "24:26",
+      "hover": "```hcl\naws_provider_version = \"6.56.0\"\n```",
+      "definition": [
+        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23"
+      ],
+      "references": [
+        "regressions/parsing-run-all-with-generate/root.hcl:2:3-2:23",
+        "regressions/parsing-run-all-with-generate/root.hcl:24:26-24:46"
+      ]
+    }
+  ],
+  "formats": false
+}
