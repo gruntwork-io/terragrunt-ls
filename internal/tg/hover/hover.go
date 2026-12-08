@@ -2,12 +2,10 @@
 package hover
 
 import (
-	"strings"
 	"terragrunt-ls/internal/ast"
 	"terragrunt-ls/internal/docs"
 	"terragrunt-ls/internal/logger"
 	"terragrunt-ls/internal/tg/store"
-	"terragrunt-ls/internal/tg/text"
 	"terragrunt-ls/internal/tg/valuesblock"
 
 	"github.com/hashicorp/hcl/v2"
@@ -25,45 +23,41 @@ const (
 	HoverContextNull = "null"
 )
 
-func GetHoverTargetWithContext(l logger.Logger, store *store.Store, position protocol.Position) (string, string) {
-	word := text.GetCursorWord(store.Document, position)
-	if len(word) == 0 {
-		l.Debug(
-			"No word found",
-			"line", position.Line,
-			"character", position.Character,
-		)
+// GetHoverTargetWithContext returns the name of the local that the `local.<name>` traversal under the cursor reads,
+// with [HoverContextLocal]. A cursor just past the end of the traversal is on it. A cursor on a step after the name,
+// such as `.region` in `local.common.region`, gets the same local.
+//
+// Returns an empty name with [HoverContextNull] when the cursor is on no such traversal.
+//
+// Panics when st has no AST. The state parses one for every document it opens, keeping a partial AST on errors.
+func GetHoverTargetWithContext(l logger.Logger, st *store.Store, position protocol.Position) (string, string) {
+	offset := ast.ByteOffset(st.Document, position)
 
-		return word, HoverContextNull
+	for _, n := range st.AST.Index[int(position.Line)+1] {
+		expr, ok := n.Node.(*hclsyntax.ScopeTraversalExpr)
+		if !ok || offset < expr.SrcRange.Start.Byte || offset > expr.SrcRange.End.Byte {
+			continue
+		}
+
+		if name, ok := localName(expr.Traversal); ok {
+			l.Debug(
+				"Found local variable",
+				"line", position.Line,
+				"character", position.Character,
+				"local", name,
+			)
+
+			return name, HoverContextLocal
+		}
 	}
 
-	splitExpression := strings.Split(word, ".")
+	l.Debug(
+		"No local variable found",
+		"line", position.Line,
+		"character", position.Character,
+	)
 
-	const localPartsLen = 2
-
-	if len(splitExpression) != localPartsLen {
-		l.Debug(
-			"Invalid word found",
-			"line", position.Line,
-			"character", position.Character,
-			"word", word,
-		)
-
-		return word, HoverContextNull
-	}
-
-	if splitExpression[0] == "local" {
-		l.Debug(
-			"Found local variable",
-			"line", position.Line,
-			"character", position.Character,
-			"local", splitExpression[1],
-		)
-
-		return splitExpression[1], HoverContextLocal
-	}
-
-	return word, HoverContextNull
+	return "", HoverContextNull
 }
 
 // GetDocsTarget returns the kind and name of the HCL reference item under the
@@ -152,6 +146,17 @@ func variableTarget(n *ast.IndexedNode, traversal hcl.Traversal, offset int) (st
 	}
 
 	return name + "." + field.Name, true
+}
+
+// localName returns the name of the local that traversal reads.
+func localName(traversal hcl.Traversal) (string, bool) {
+	if traversal.RootName() != "local" || len(traversal) < ast.MinReferenceTraversalLen {
+		return "", false
+	}
+
+	attr, ok := traversal[1].(hcl.TraverseAttr)
+
+	return attr.Name, ok
 }
 
 // declaredByFor reports whether a for expression around n declares name for the expressions at offset.
