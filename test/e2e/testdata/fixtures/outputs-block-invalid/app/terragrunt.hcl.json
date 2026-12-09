@@ -1,6 +1,6 @@
 {
   "diagnostics": [
-    "7:34-7:39 error [HCL] Unsupported attribute: This object does not have an attribute named \"nope\"."
+    "11:34-11:39 error [HCL] Unsupported attribute: This object does not have an attribute named \"nope\"."
   ],
   "probes": [
     {
@@ -14,11 +14,11 @@
       ]
     },
     {
-      "at": "5:1",
+      "at": "9:1",
       "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },
     {
-      "at": "5:2",
+      "at": "9:2",
       "completion": [
         "inputs"
       ]

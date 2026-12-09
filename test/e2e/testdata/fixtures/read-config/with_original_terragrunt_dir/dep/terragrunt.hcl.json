@@ -58,6 +58,7 @@
         ]
       },
       "at": "9:33",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:2:3-2:6"
       ],
@@ -77,6 +78,7 @@
         ]
       },
       "at": "9:39",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:2:3-2:6"
       ],
@@ -85,6 +87,14 @@
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:9:39-9:42",
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:10:39-10:42"
       ]
+    },
+    {
+      "at": "9:43",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "9:50",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -96,6 +106,7 @@
         ]
       },
       "at": "10:33",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:2:3-2:6"
       ],
@@ -115,6 +126,7 @@
         ]
       },
       "at": "10:39",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:2:3-2:6"
       ],
@@ -123,6 +135,14 @@
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:9:39-9:42",
         "read-config/with_original_terragrunt_dir/dep/terragrunt.hcl:10:39-10:42"
       ]
+    },
+    {
+      "at": "10:43",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "10:50",
+      "hover": "```hcl\nbar = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    original_terragrunt_dir = \"<fixtures>/read-config/with_original_terragrunt_dir/dep\"\n    terragrunt_dir          = \"<fixtures>/read-config/with_original_terragrunt_dir/foo\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": false

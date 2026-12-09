@@ -75,6 +75,7 @@
         ]
       },
       "at": "10:11",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
       ],
@@ -94,6 +95,7 @@
         ]
       },
       "at": "10:17",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
       ],
@@ -102,6 +104,22 @@
         "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
         "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
       ]
+    },
+    {
+      "at": "10:29",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "10:40",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "10:47",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "10:55",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -113,6 +131,7 @@
         ]
       },
       "at": "11:18",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
       ],
@@ -132,6 +151,7 @@
         ]
       },
       "at": "11:24",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "find/read-terragrunt-config/terragrunt.hcl:2:3-2:14"
       ],
@@ -140,6 +160,14 @@
         "find/read-terragrunt-config/terragrunt.hcl:10:17-10:28",
         "find/read-terragrunt-config/terragrunt.hcl:11:24-11:35"
       ]
+    },
+    {
+      "at": "11:36",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "11:43",
+      "hover": "```hcl\ncommon_deps = {\n  dependencies = null\n  dependency = {\n    module = {\n      config_path                             = \"./module\"\n      enabled                                 = null\n      inputs                                  = null\n      mock_outputs                            = null\n      mock_outputs_allowed_terraform_commands = null\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"module\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    module_value = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": true

@@ -1,7 +1,7 @@
 {
   "diagnostics": [
-    "10:9-10:31 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path. This expression references \"dependency\".",
-    "12:9-12:21 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path. This expression references \"dependency\".",
+    "10:9-10:31 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path, commands. This expression references \"dependency\".",
+    "12:9-12:21 error [HCL] Can't evaluate expression: Locals can only reference these variables: local, include, feature, values, path, commands. This expression references \"dependency\".",
     "16:16-16:16 error [HCL] Missing required argument: The argument \"config_path\" is required, but no definition was found."
   ],
   "probes": [

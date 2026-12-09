@@ -112,6 +112,7 @@
         ]
       },
       "at": "6:18",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -135,6 +136,7 @@
         ]
       },
       "at": "6:24",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -145,6 +147,10 @@
         "read-tf-vars/terragrunt.hcl:8:24-8:28",
         "read-tf-vars/terragrunt.hcl:9:24-9:28"
       ]
+    },
+    {
+      "at": "6:29",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```"
     },
     {
       "rename": {
@@ -170,6 +176,7 @@
         ]
       },
       "at": "7:18",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -193,6 +200,7 @@
         ]
       },
       "at": "7:24",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -203,6 +211,10 @@
         "read-tf-vars/terragrunt.hcl:8:24-8:28",
         "read-tf-vars/terragrunt.hcl:9:24-9:28"
       ]
+    },
+    {
+      "at": "7:29",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```"
     },
     {
       "rename": {
@@ -228,6 +240,7 @@
         ]
       },
       "at": "8:18",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -251,6 +264,7 @@
         ]
       },
       "at": "8:24",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -261,6 +275,10 @@
         "read-tf-vars/terragrunt.hcl:8:24-8:28",
         "read-tf-vars/terragrunt.hcl:9:24-9:28"
       ]
+    },
+    {
+      "at": "8:29",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```"
     },
     {
       "rename": {
@@ -286,6 +304,7 @@
         ]
       },
       "at": "9:18",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -309,6 +328,7 @@
         ]
       },
       "at": "9:24",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:2:3-2:7"
       ],
@@ -319,6 +339,10 @@
         "read-tf-vars/terragrunt.hcl:8:24-8:28",
         "read-tf-vars/terragrunt.hcl:9:24-9:28"
       ]
+    },
+    {
+      "at": "9:29",
+      "hover": "```hcl\nvars = {\n  bool_var   = true\n  list_var   = [\"hello\", \"world\"]\n  number_var = 42\n  string_var = \"string\"\n}\n```"
     },
     {
       "rename": {
@@ -343,6 +367,7 @@
         ]
       },
       "at": "11:21",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -364,6 +389,7 @@
         ]
       },
       "at": "11:27",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -373,6 +399,10 @@
         "read-tf-vars/terragrunt.hcl:12:27-12:36",
         "read-tf-vars/terragrunt.hcl:13:27-13:36"
       ]
+    },
+    {
+      "at": "11:37",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```"
     },
     {
       "rename": {
@@ -397,6 +427,7 @@
         ]
       },
       "at": "12:21",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -418,6 +449,7 @@
         ]
       },
       "at": "12:27",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -427,6 +459,10 @@
         "read-tf-vars/terragrunt.hcl:12:27-12:36",
         "read-tf-vars/terragrunt.hcl:13:27-13:36"
       ]
+    },
+    {
+      "at": "12:37",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```"
     },
     {
       "rename": {
@@ -451,6 +487,7 @@
         ]
       },
       "at": "13:21",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -472,6 +509,7 @@
         ]
       },
       "at": "13:27",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```",
       "definition": [
         "read-tf-vars/terragrunt.hcl:3:3-3:12"
       ],
@@ -481,6 +519,10 @@
         "read-tf-vars/terragrunt.hcl:12:27-12:36",
         "read-tf-vars/terragrunt.hcl:13:27-13:36"
       ]
+    },
+    {
+      "at": "13:37",
+      "hover": "```hcl\njson_vars = {\n  bool_var   = false\n  number_var = 24\n  string_var = \"another string\"\n}\n```"
     }
   ],
   "formats": false

@@ -1,0 +1,229 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "include"
+      ]
+    },
+    {
+      "at": "2:3",
+      "definition": [
+        "commands-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:10",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)",
+      "definition": [
+        "commands-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:34",
+      "definition": [
+        "commands-variable/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "6:3-6:6",
+        "edits": [
+          "commands-variable/live/app/terragrunt.hcl:6:3-6:6 renamed",
+          "commands-variable/live/app/terragrunt.hcl:19:32-19:35 renamed"
+        ]
+      },
+      "at": "6:3",
+      "references": [
+        "commands-variable/live/app/terragrunt.hcl:6:3-6:6",
+        "commands-variable/live/app/terragrunt.hcl:19:32-19:35"
+      ]
+    },
+    {
+      "at": "6:9",
+      "hover": "Parses a Terragrunt configuration file and returns its blocks and attributes.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/read_terragrunt_config/)"
+    },
+    {
+      "at": "6:32",
+      "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "9:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "9:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "10:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "10:35",
+      "hover": "The OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_vars/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "11:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "11:35",
+      "hover": "The OpenTofu/Terraform commands that accept `-lock-timeout`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_locking/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "at": "12:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "12:35",
+      "hover": "The OpenTofu/Terraform commands that accept `-input`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_input/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "13:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "13:35",
+      "hover": "The OpenTofu/Terraform commands that accept `-parallelism`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_parallelism/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "14:26",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "15:26",
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_vars/)"
+    },
+    {
+      "at": "16:26",
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-lock-timeout`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_locking/)"
+    },
+    {
+      "at": "17:26",
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-input`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_input/)"
+    },
+    {
+      "at": "18:26",
+      "hover": "Returns the OpenTofu/Terraform commands that accept `-parallelism`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_parallelism/)"
+    },
+    {
+      "rename": {
+        "range": "19:32-19:35",
+        "edits": [
+          "commands-variable/live/app/terragrunt.hcl:6:3-6:6 renamed",
+          "commands-variable/live/app/terragrunt.hcl:19:32-19:35 renamed"
+        ]
+      },
+      "at": "19:26",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    input = [\"apply\", \"import\", \"init\", \"plan\", \"refresh\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
+      "definition": [
+        "commands-variable/live/app/terragrunt.hcl:6:3-6:6"
+      ],
+      "references": [
+        "commands-variable/live/app/terragrunt.hcl:6:3-6:6",
+        "commands-variable/live/app/terragrunt.hcl:19:32-19:35"
+      ]
+    },
+    {
+      "rename": {
+        "range": "19:32-19:35",
+        "edits": [
+          "commands-variable/live/app/terragrunt.hcl:6:3-6:6 renamed",
+          "commands-variable/live/app/terragrunt.hcl:19:32-19:35 renamed"
+        ]
+      },
+      "at": "19:32",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    input = [\"apply\", \"import\", \"init\", \"plan\", \"refresh\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
+      "definition": [
+        "commands-variable/live/app/terragrunt.hcl:6:3-6:6"
+      ],
+      "references": [
+        "commands-variable/live/app/terragrunt.hcl:6:3-6:6",
+        "commands-variable/live/app/terragrunt.hcl:19:32-19:35"
+      ]
+    },
+    {
+      "at": "19:36",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    input = [\"apply\", \"import\", \"init\", \"plan\", \"refresh\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "19:43",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    input = [\"apply\", \"import\", \"init\", \"plan\", \"refresh\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "20:35",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "20:44",
+      "hover": "The OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_vars/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "21:30",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "21:39",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    }
+  ],
+  "formats": false
+}

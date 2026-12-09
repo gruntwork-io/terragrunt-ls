@@ -103,6 +103,7 @@
         ]
       },
       "at": "4:21",
+      "hover": "```hcl\ncommon_config = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    app_name = \"myapp\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:16"
       ],
@@ -120,6 +121,7 @@
         ]
       },
       "at": "4:27",
+      "hover": "```hcl\ncommon_config = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    app_name = \"myapp\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:16"
       ],
@@ -127,6 +129,14 @@
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:3:3-3:16",
         "regressions/dependency-original-terragrunt-dir/unit-b/common.hcl:4:27-4:40"
       ]
+    },
+    {
+      "at": "4:41",
+      "hover": "```hcl\ncommon_config = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    app_name = \"myapp\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "4:48",
+      "hover": "```hcl\ncommon_config = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    app_name = \"myapp\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": true

@@ -1,0 +1,9 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)"
+    }
+  ],
+  "formats": false
+}

@@ -73,6 +73,7 @@
         ]
       },
       "at": "7:17",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data         = \"env\\n\"\n    read_file    = \"<fixtures>/path-variable/env.hcl\"\n    read_include = \"not-included\"\n    read_unit    = \"<fixtures>/path-variable/cache/one\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "path-variable/cache/one/terragrunt.hcl:2:3-2:6"
       ],
@@ -90,6 +91,7 @@
         ]
       },
       "at": "7:23",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data         = \"env\\n\"\n    read_file    = \"<fixtures>/path-variable/env.hcl\"\n    read_include = \"not-included\"\n    read_unit    = \"<fixtures>/path-variable/cache/one\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "path-variable/cache/one/terragrunt.hcl:2:3-2:6"
       ],
@@ -97,6 +99,14 @@
         "path-variable/cache/one/terragrunt.hcl:2:3-2:6",
         "path-variable/cache/one/terragrunt.hcl:7:23-7:26"
       ]
+    },
+    {
+      "at": "7:27",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data         = \"env\\n\"\n    read_file    = \"<fixtures>/path-variable/env.hcl\"\n    read_include = \"not-included\"\n    read_unit    = \"<fixtures>/path-variable/cache/one\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "7:34",
+      "hover": "```hcl\nenv = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data         = \"env\\n\"\n    read_file    = \"<fixtures>/path-variable/env.hcl\"\n    read_include = \"not-included\"\n    read_unit    = \"<fixtures>/path-variable/cache/one\"\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     },
     {
       "rename": {
@@ -107,6 +117,7 @@
         ]
       },
       "at": "8:17",
+      "hover": "```hcl\nshared = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data      = \"shared\\n\"\n    read_file = \"<fixtures>/path-variable/shared.hcl\"\n    reads     = [\"iterator\"]\n    units     = [\"iterator\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "path-variable/cache/one/terragrunt.hcl:3:3-3:9"
       ],
@@ -124,6 +135,7 @@
         ]
       },
       "at": "8:23",
+      "hover": "```hcl\nshared = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data      = \"shared\\n\"\n    read_file = \"<fixtures>/path-variable/shared.hcl\"\n    reads     = [\"iterator\"]\n    units     = [\"iterator\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "path-variable/cache/one/terragrunt.hcl:3:3-3:9"
       ],
@@ -131,6 +143,14 @@
         "path-variable/cache/one/terragrunt.hcl:3:3-3:9",
         "path-variable/cache/one/terragrunt.hcl:8:23-8:29"
       ]
+    },
+    {
+      "at": "8:30",
+      "hover": "```hcl\nshared = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data      = \"shared\\n\"\n    read_file = \"<fixtures>/path-variable/shared.hcl\"\n    reads     = [\"iterator\"]\n    units     = [\"iterator\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "8:37",
+      "hover": "```hcl\nshared = {\n  dependencies                 = null\n  dependency                   = {}\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs                       = null\n  locals = {\n    data      = \"shared\\n\"\n    read_file = \"<fixtures>/path-variable/shared.hcl\"\n    reads     = [\"iterator\"]\n    units     = [\"iterator\"]\n  }\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": false

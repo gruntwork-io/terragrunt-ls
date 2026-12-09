@@ -51,6 +51,7 @@
         ]
       },
       "at": "6:14",
+      "hover": "```hcl\ncommon = {\n  dependencies = null\n  dependency = {\n    dep = {\n      config_path = \"../dep\"\n      enabled     = null\n      inputs      = null\n      mock_outputs = {\n        name = \"mock-dep-output\"\n      }\n      mock_outputs_allowed_terraform_commands = [\"validate\", \"plan\"]\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"dep\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    dep_name = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9"
       ],
@@ -68,6 +69,7 @@
         ]
       },
       "at": "6:20",
+      "hover": "```hcl\ncommon = {\n  dependencies = null\n  dependency = {\n    dep = {\n      config_path = \"../dep\"\n      enabled     = null\n      inputs      = null\n      mock_outputs = {\n        name = \"mock-dep-output\"\n      }\n      mock_outputs_allowed_terraform_commands = [\"validate\", \"plan\"]\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"dep\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    dep_name = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```",
       "definition": [
         "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9"
       ],
@@ -75,6 +77,14 @@
         "regressions/read-config-dependency-stack/app/terragrunt.hcl:2:3-2:9",
         "regressions/read-config-dependency-stack/app/terragrunt.hcl:6:20-6:26"
       ]
+    },
+    {
+      "at": "6:27",
+      "hover": "```hcl\ncommon = {\n  dependencies = null\n  dependency = {\n    dep = {\n      config_path = \"../dep\"\n      enabled     = null\n      inputs      = null\n      mock_outputs = {\n        name = \"mock-dep-output\"\n      }\n      mock_outputs_allowed_terraform_commands = [\"validate\", \"plan\"]\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"dep\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    dep_name = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
+    },
+    {
+      "at": "6:34",
+      "hover": "```hcl\ncommon = {\n  dependencies = null\n  dependency = {\n    dep = {\n      config_path = \"../dep\"\n      enabled     = null\n      inputs      = null\n      mock_outputs = {\n        name = \"mock-dep-output\"\n      }\n      mock_outputs_allowed_terraform_commands = [\"validate\", \"plan\"]\n      mock_outputs_merge_strategy_with_state  = null\n      mock_outputs_merge_with_state           = null\n      name                                    = \"dep\"\n      outputs                                 = null\n      skip                                    = null\n    }\n  }\n  download_dir                 = \"\"\n  feature                      = {}\n  generate                     = {}\n  iam_assume_role_duration     = null\n  iam_assume_role_session_name = \"\"\n  iam_role                     = \"\"\n  iam_web_identity_token       = \"\"\n  inputs = {\n    dep_name = \"\"\n  }\n  locals                        = null\n  terraform_binary              = \"\"\n  terraform_version_constraint  = \"\"\n  terragrunt_version_constraint = \"\"\n}\n```"
     }
   ],
   "formats": false

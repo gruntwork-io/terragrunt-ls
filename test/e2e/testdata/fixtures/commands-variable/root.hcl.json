@@ -1,0 +1,165 @@
+{
+  "probes": [
+    {
+      "at": "1:1",
+      "hover": "Names values that the rest of the file reads as local.<name>.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/locals/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "locals"
+      ]
+    },
+    {
+      "rename": {
+        "range": "2:3-2:10",
+        "edits": [
+          "commands-variable/root.hcl:2:3-2:10 renamed",
+          "commands-variable/root.hcl:7:23-7:30 renamed",
+          "commands-variable/root.hcl:18:24-18:31 renamed"
+        ]
+      },
+      "at": "2:3",
+      "references": [
+        "commands-variable/root.hcl:2:3-2:10",
+        "commands-variable/root.hcl:7:23-7:30",
+        "commands-variable/root.hcl:18:24-18:31"
+      ]
+    },
+    {
+      "at": "2:13",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "2:22",
+      "hover": "The OpenTofu/Terraform commands that accept `-lock-timeout`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_locking/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "5:1",
+      "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
+    },
+    {
+      "at": "5:2",
+      "completion": [
+        "terraform",
+        "terraform_binary",
+        "terraform_version_constraint"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:30",
+        "edits": [
+          "commands-variable/root.hcl:2:3-2:10 renamed",
+          "commands-variable/root.hcl:7:23-7:30 renamed",
+          "commands-variable/root.hcl:18:24-18:31 renamed"
+        ]
+      },
+      "at": "7:17",
+      "hover": "```hcl\nlocking = [\"apply\", \"destroy\", \"import\", \"plan\", \"refresh\", \"taint\", \"untaint\"]\n```",
+      "definition": [
+        "commands-variable/root.hcl:2:3-2:10"
+      ],
+      "references": [
+        "commands-variable/root.hcl:2:3-2:10",
+        "commands-variable/root.hcl:7:23-7:30",
+        "commands-variable/root.hcl:18:24-18:31"
+      ]
+    },
+    {
+      "rename": {
+        "range": "7:23-7:30",
+        "edits": [
+          "commands-variable/root.hcl:2:3-2:10 renamed",
+          "commands-variable/root.hcl:7:23-7:30 renamed",
+          "commands-variable/root.hcl:18:24-18:31 renamed"
+        ]
+      },
+      "at": "7:23",
+      "hover": "```hcl\nlocking = [\"apply\", \"destroy\", \"import\", \"plan\", \"refresh\", \"taint\", \"untaint\"]\n```",
+      "definition": [
+        "commands-variable/root.hcl:2:3-2:10"
+      ],
+      "references": [
+        "commands-variable/root.hcl:2:3-2:10",
+        "commands-variable/root.hcl:7:23-7:30",
+        "commands-variable/root.hcl:18:24-18:31"
+      ]
+    },
+    {
+      "at": "12:16",
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+    },
+    {
+      "at": "12:25",
+      "hover": "The OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_vars/)",
+      "completion": [
+        "commands.accept_input",
+        "commands.accept_locking",
+        "commands.accept_parallelism",
+        "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "13:29",
+      "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "17:1",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "17:2",
+      "completion": [
+        "inputs"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:24-18:31",
+        "edits": [
+          "commands-variable/root.hcl:2:3-2:10 renamed",
+          "commands-variable/root.hcl:7:23-7:30 renamed",
+          "commands-variable/root.hcl:18:24-18:31 renamed"
+        ]
+      },
+      "at": "18:18",
+      "hover": "```hcl\nlocking = [\"apply\", \"destroy\", \"import\", \"plan\", \"refresh\", \"taint\", \"untaint\"]\n```",
+      "definition": [
+        "commands-variable/root.hcl:2:3-2:10"
+      ],
+      "references": [
+        "commands-variable/root.hcl:2:3-2:10",
+        "commands-variable/root.hcl:7:23-7:30",
+        "commands-variable/root.hcl:18:24-18:31"
+      ]
+    },
+    {
+      "rename": {
+        "range": "18:24-18:31",
+        "edits": [
+          "commands-variable/root.hcl:2:3-2:10 renamed",
+          "commands-variable/root.hcl:7:23-7:30 renamed",
+          "commands-variable/root.hcl:18:24-18:31 renamed"
+        ]
+      },
+      "at": "18:24",
+      "hover": "```hcl\nlocking = [\"apply\", \"destroy\", \"import\", \"plan\", \"refresh\", \"taint\", \"untaint\"]\n```",
+      "definition": [
+        "commands-variable/root.hcl:2:3-2:10"
+      ],
+      "references": [
+        "commands-variable/root.hcl:2:3-2:10",
+        "commands-variable/root.hcl:7:23-7:30",
+        "commands-variable/root.hcl:18:24-18:31"
+      ]
+    }
+  ],
+  "formats": false
+}
