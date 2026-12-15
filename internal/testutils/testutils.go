@@ -8,6 +8,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
+	"sync"
 	"terragrunt-ls/internal/docs"
 	"terragrunt-ls/internal/logger"
 	"testing"
@@ -31,7 +32,8 @@ func NewTestLogger(t *testing.T) *testLogger {
 	t.Helper()
 
 	// Create a test logger that writes to the test log
-	testWriter := testWriter{t}
+	testWriter := &testWriter{t: t}
+	t.Cleanup(testWriter.stop)
 	handler := slog.NewJSONHandler(testWriter, &slog.HandlerOptions{
 		Level: slog.LevelDebug,
 	})
@@ -45,18 +47,34 @@ func NewTestLogger(t *testing.T) *testLogger {
 	}
 }
 
-// testWriter implements io.Writer and writes to the test log
+// testWriter writes to the test log until the test ends.
 type testWriter struct {
-	t *testing.T
+	t       *testing.T
+	mu      sync.Mutex
+	stopped bool
 }
 
-func (tw testWriter) Write(p []byte) (n int, err error) {
-	tw.t.Log(string(p))
+func (tw *testWriter) Write(p []byte) (n int, err error) {
+	tw.mu.Lock()
+	defer tw.mu.Unlock()
+
+	if !tw.stopped {
+		tw.t.Log(string(p))
+	}
+
 	return len(p), nil
 }
 
-func (tw testWriter) Close() error {
+func (tw *testWriter) Close() error {
 	return nil
+}
+
+// stop drops the writes that come after it, such as a Terragrunt goroutine that logs after the test ends.
+func (tw *testWriter) stop() {
+	tw.mu.Lock()
+	defer tw.mu.Unlock()
+
+	tw.stopped = true
 }
 
 // CreateFile writes content to the file name in dir on the filesystem of v. It
