@@ -15,7 +15,6 @@ import (
 	"terragrunt-ls/internal/tg"
 
 	"github.com/gruntwork-io/terragrunt/pkg/venv"
-	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
 
@@ -36,6 +35,7 @@ func TestParseTerragruntBufferLogsTerragruntEntriesAtTheLoggerLevel(t *testing.T
 		{name: "info", level: slog.LevelInfo, want: []string{"error", "warn"}},
 		{name: "warn", level: slog.LevelWarn, want: []string{"error", "warn"}},
 		{name: "error", level: slog.LevelError, want: []string{"error"}},
+		{name: "above error", level: slog.LevelError + 1, want: nil},
 	}
 
 	for _, tt := range tests {
@@ -48,7 +48,7 @@ func TestParseTerragruntBufferLogsTerragruntEntriesAtTheLoggerLevel(t *testing.T
 
 			tg.ParseTerragruntBuffer(t.Context(), l, v, venv.Policy{}, filename, unresolvedLocalUnit)
 
-			assert.Equal(t, tt.want, entryLevels(t, &l.entries))
+			require.Equal(t, tt.want, entryLevels(t, &l.entries))
 		})
 	}
 }
@@ -65,7 +65,7 @@ func TestParseTerragruntBufferWithAStderrLogger(t *testing.T) {
 			v := venv.MemVenv()
 			filename := filepath.Join(testutils.WorkDir(t, v), "terragrunt.hcl")
 
-			assert.NotPanics(t, func() {
+			require.NotPanics(t, func() {
 				tg.ParseTerragruntBuffer(t.Context(), l, v, venv.Policy{}, filename, unresolvedLocalUnit)
 			})
 		})

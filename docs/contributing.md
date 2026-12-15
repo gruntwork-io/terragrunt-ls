@@ -145,8 +145,8 @@ export TG_LS_LOG=/tmp/terragrunt-ls.log
 
 When `TG_LS_LOG` is not set:
 
-- **Format**: Human-readable text
-- **Level**: Info and above (Info, Warn, Error)
+- **Format**: Human-readable text, and JSON for the Terragrunt entries
+- **Level**: `TG_LS_LOG_LEVEL`, Info and above by default
 - **Output**: stderr
 
 ```bash
@@ -163,7 +163,7 @@ The log levels are the typical log levels you would expect.
 - **Warn**: Warning conditions that don't prevent operation.
 - **Error**: Error conditions that may affect functionality.
 
-Set the log level using the `TG_LS_LOG_LEVEL` environment variable. The level applies to file and console logging. Terragrunt writes its own log entries during a parse to the same output, at the same level.
+Set the log level using the `TG_LS_LOG_LEVEL` environment variable. The level applies to file and console logging. Terragrunt writes its own log entries during a parse to the same output, at the same level. A level above Error, such as `ERROR+4`, disables all logs.
 
 ### Development Usage
 

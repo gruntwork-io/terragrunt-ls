@@ -3,6 +3,7 @@ package tg
 import (
 	"context"
 	"errors"
+	"io"
 	"log/slog"
 	"path/filepath"
 	"slices"
@@ -28,8 +29,13 @@ import (
 const defaultMaxFoldersToCheck = 100
 
 func newTGLogger(l logger.Logger) tgLog.Logger {
+	var output io.Writer = l.Writer()
+	if l.Level() > slog.LevelError {
+		output = io.Discard
+	}
+
 	return tgLog.New(
-		tgLog.WithOutput(l.Writer()),
+		tgLog.WithOutput(output),
 		tgLog.WithLevel(terragruntLevel(l.Level())),
 		tgLog.WithFormatter(format.NewFormatter(format.NewJSONFormatPlaceholders())),
 	)
@@ -646,7 +652,7 @@ func rebaseDiags(file *hcl.File, diags hcl.Diagnostics, filename, text string) h
 	return rebased
 }
 
-// terragruntLevel returns the Terragrunt log level that logs the same entries as level.
+// terragruntLevel returns the Terragrunt log level that logs the same entries as level, up to Error.
 func terragruntLevel(level slog.Level) tgLog.Level {
 	switch {
 	case level <= slog.LevelDebug:
