@@ -132,7 +132,7 @@ Logging is configured using the `TG_LS_LOG` environment variable.
 When `TG_LS_LOG` is set to a file path:
 
 - **Format**: JSON structured logs
-- **Level**: Debug and above (Debug, Info, Warn, Error)
+- **Level**: `TG_LS_LOG_LEVEL`, Info and above by default
 - **Output**: Specified file
 
 ```bash
@@ -163,7 +163,7 @@ The log levels are the typical log levels you would expect.
 - **Warn**: Warning conditions that don't prevent operation.
 - **Error**: Error conditions that may affect functionality.
 
-Set the log level using the `TG_LS_LOG_LEVEL` environment variable.
+Set the log level using the `TG_LS_LOG_LEVEL` environment variable. The level applies to file and console logging. Terragrunt writes its own log entries during a parse to the same output, at the same level.
 
 ### Development Usage
 

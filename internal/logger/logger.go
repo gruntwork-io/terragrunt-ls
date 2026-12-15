@@ -72,8 +72,12 @@ func (l *slogLogger) Close() error {
 	return nil
 }
 
-// Writer returns the writer for the logger
+// Writer returns the log file, or stderr when there is no log file.
 func (l *slogLogger) Writer() io.WriteCloser {
+	if l.writer == nil {
+		return os.Stderr
+	}
+
 	return l.writer
 }
 

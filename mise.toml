@@ -3,7 +3,7 @@ min_version = "2026.11.4"
 
 [tools]
 actionlint = "1.7.12"
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = { version = "2.14.0", os = ["linux", "macos"] }
 "aqua:neovim/neovim" = { version = "0.12.6", os = ["linux", "macos"] }
 node = "26.13.0"
