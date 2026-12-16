@@ -9,9 +9,8 @@ import (
 	"go.lsp.dev/protocol"
 )
 
-// GetCursorWord returns the word under the cursor, or an empty string when the position is past the end of the
-// document.
-func GetCursorWord(document string, position protocol.Position) string {
+// GetCursorWord returns the word under the cursor and its range; the word is empty past the end of the document.
+func GetCursorWord(document string, position protocol.Position) (string, protocol.Range) {
 	_, line, cursor := cursorLine(document, position)
 
 	// Find the start of the word
@@ -23,7 +22,13 @@ func GetCursorWord(document string, position protocol.Position) string {
 		end++
 	}
 
-	return line[start:end]
+	word := line[start:end]
+	startUnits := utf16Len(line[:start])
+
+	return word, protocol.Range{
+		Start: protocol.Position{Line: position.Line, Character: startUnits},
+		End:   protocol.Position{Line: position.Line, Character: startUnits + utf16Len(word)},
+	}
 }
 
 // GetCursorWordPrefix returns the part of the word under the cursor that is before the cursor, and its range.

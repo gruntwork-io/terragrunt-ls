@@ -87,7 +87,7 @@ func TestGetCompletions(t *testing.T) {
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
 							Start: protocol.Position{Line: 0, Character: 0},
-							End:   protocol.Position{Line: 0, Character: 3},
+							End:   protocol.Position{Line: 0, Character: 10},
 						},
 						NewText: `dependency "${1}" {
 	config_path = "${2}"
@@ -115,7 +115,7 @@ func TestGetCompletions(t *testing.T) {
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
 							Start: protocol.Position{Line: 0, Character: 0},
-							End:   protocol.Position{Line: 0, Character: 1},
+							End:   protocol.Position{Line: 0, Character: 2},
 						},
 						NewText: `include "${1:root}" {
 	path = ${2:find_in_parent_folders("root.hcl")}
@@ -133,7 +133,7 @@ func TestGetCompletions(t *testing.T) {
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
 							Start: protocol.Position{Line: 0, Character: 0},
-							End:   protocol.Position{Line: 0, Character: 1},
+							End:   protocol.Position{Line: 0, Character: 2},
 						},
 						NewText: `inputs = {
 	${1} = ${2}
@@ -161,7 +161,7 @@ func TestGetCompletions(t *testing.T) {
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
 							Start: protocol.Position{Line: 0, Character: 0},
-							End:   protocol.Position{Line: 0, Character: 3},
+							End:   protocol.Position{Line: 0, Character: 7},
 						},
 						NewText: `include "${1:root}" {
 	path = ${2:find_in_parent_folders("root.hcl")}
@@ -189,7 +189,7 @@ func TestGetCompletions(t *testing.T) {
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
 							Start: protocol.Position{Line: 0, Character: 0},
-							End:   protocol.Position{Line: 0, Character: 3},
+							End:   protocol.Position{Line: 0, Character: 8},
 						},
 						NewText: `generate "provider" {
   path      = "${1:provider.tf}"
@@ -301,6 +301,7 @@ EOF
 				{
 					Label:            "values",
 					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
 					InsertTextFormat: protocol.InsertTextFormatSnippet,
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
@@ -315,6 +316,123 @@ EOF
 					},
 				},
 			},
+		},
+		{
+			name: "complete values",
+			store: store.Store{
+				Document: `val`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "values",
+					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `values {
+	value "${1}" {
+		type = ${2:string}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "complete outputs",
+			store: store.Store{
+				Document: `out`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "outputs",
+					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `outputs {
+	output "${1}" {
+		mock_value = ${2}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "complete outputs with the cursor inside the word",
+			store: store.Store{
+				Document: `outputs`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 1},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "outputs",
+					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 7},
+						},
+						NewText: `outputs {
+	output "${1}" {
+		mock_value = ${2}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "complete variables",
+			store: store.Store{
+				Document: `var`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "variables",
+					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `variables {
+	inputs = {
+		${1} = ${2}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "stack file - no outputs",
+			store: store.Store{
+				Document: `out`,
+				FileType: store.FileTypeStack,
+			},
+			position:    protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{},
 		},
 		{
 			name: "values file - no completions",
@@ -639,7 +757,7 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 				expected = append(expected, protocol.CompletionItem{
 					Label:  label,
 					Kind:   protocol.CompletionItemKindVariable,
-					Detail: protocol.NewOptional("Experimental"),
+					Detail: protocol.NewOptional("Experimental before v1.3.0"),
 					Documentation: &protocol.MarkupContent{
 						Kind: protocol.MarkupKindMarkdown,
 						Value: testutils.DocsExperimentBlurb(

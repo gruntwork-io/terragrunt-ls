@@ -21,9 +21,12 @@ func FuzzGetCursorWord(f *testing.F) {
 	f.Add("0", uint32(1), uint32(22))
 
 	f.Fuzz(func(t *testing.T, document string, line, character uint32) {
-		word := text.GetCursorWord(document, protocol.Position{Line: line, Character: character})
+		word, wordRange := text.GetCursorWord(document, protocol.Position{Line: line, Character: character})
 
 		require.Regexp(t, wordPattern, word)
 		require.Contains(t, document, word)
+		require.Equal(t, line, wordRange.Start.Line)
+		require.Equal(t, line, wordRange.End.Line)
+		require.Equal(t, uint32(len(word)), wordRange.End.Character-wordRange.Start.Character)
 	})
 }
