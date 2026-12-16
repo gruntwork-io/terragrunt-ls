@@ -13,6 +13,7 @@ import (
 	"terragrunt-ls/internal/docs"
 	"terragrunt-ls/internal/testutils"
 	"testing"
+	"testing/fstest"
 	"time"
 
 	"github.com/stretchr/testify/assert"
@@ -427,6 +428,84 @@ func TestDocsVariableBlurb(t *testing.T) {
 	assert.False(t, ok)
 }
 
+func TestDocsBlurbNotesTheExperimentOfAnIndexItem(t *testing.T) {
+	t.Parallel()
+
+	snapshot := testutils.DocsSnapshot()
+	snapshot["units.md"] = &fstest.MapFile{Data: []byte(experimentalUnitsIndex)}
+	snapshot["stacks.md"] = &fstest.MapFile{Data: []byte(experimentalStacksIndex)}
+
+	base, err := url.Parse(docs.DefaultBaseURL)
+	require.NoError(t, err)
+
+	d, err := docs.New(&docs.Options{Snapshot: snapshot, BaseURL: base, Logger: testutils.NewTestLogger(t)})
+	require.NoError(t, err)
+
+	tc := []struct {
+		name     string
+		cfg      docs.Config
+		kind     docs.Kind
+		expected string
+	}{
+		{
+			name:     "outputs",
+			cfg:      docs.ConfigUnit,
+			kind:     docs.KindBlock,
+			expected: testutils.DocsExperimentBlurb("Declares the outputs.", "blocks/outputs", "outputs-block"),
+		},
+		{
+			name:     "variables",
+			cfg:      docs.ConfigUnit,
+			kind:     docs.KindBlock,
+			expected: testutils.DocsExperimentBlurb("Sets the variables.", "blocks/variables", "variables-block"),
+		},
+		{
+			name:     "values",
+			cfg:      docs.ConfigUnit,
+			kind:     docs.KindBlock,
+			expected: testutils.DocsExperimentBlurb("Declares the values.", "blocks/values", "values-block"),
+		},
+		{
+			name:     "values",
+			cfg:      docs.ConfigStack,
+			kind:     docs.KindBlock,
+			expected: testutils.DocsExperimentBlurb("Declares the stack values.", "blocks/values", "values-block"),
+		},
+		{
+			name:     "to_slash",
+			cfg:      docs.ConfigUnit,
+			kind:     docs.KindFunction,
+			expected: testutils.DocsExperimentBlurb("Converts separators.", "functions/to_slash", "slash-fns"),
+		},
+		{
+			name:     "from_slash",
+			cfg:      docs.ConfigStack,
+			kind:     docs.KindFunction,
+			expected: testutils.DocsExperimentBlurb("Converts slashes.", "functions/from_slash", "slash-fns"),
+		},
+		{
+			name:     "locals",
+			cfg:      docs.ConfigUnit,
+			kind:     docs.KindBlock,
+			expected: testutils.DocsBlurb("Defines values to reuse in the file.", "blocks/locals"),
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(string(tt.cfg)+"/"+tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			blurb, ok := d.Blurb(tt.cfg, tt.kind, tt.name)
+			require.True(t, ok)
+			assert.Equal(t, tt.expected, blurb)
+
+			hover, ok := d.Hover(t.Context(), tt.cfg, tt.kind, tt.name)
+			require.True(t, ok)
+			assert.Equal(t, tt.expected, hover)
+		})
+	}
+}
+
 func TestExperimentNoteNamesTheReleaseThatCompletesTheExperiment(t *testing.T) {
 	t.Parallel()
 
@@ -501,3 +580,26 @@ func TestDocsRefreshVariable(t *testing.T) {
 	_, ok = offline.Lookup(docs.ConfigUnit, docs.KindVariable, "path.module")
 	assert.True(t, ok)
 }
+
+const experimentalUnitsIndex = "# Units\n\n" +
+	"## Blocks\n\n" +
+	"| Name | Description |\n" +
+	"| --- | --- |\n" +
+	"| [`locals`](/reference/hcl/blocks/locals/) | Defines values to reuse in the file. |\n" +
+	"| [`outputs`](/reference/hcl/blocks/outputs/) | Declares the outputs. |\n" +
+	"| [`values`](/reference/hcl/blocks/values/) | Declares the values. |\n" +
+	"| [`variables`](/reference/hcl/blocks/variables/) | Sets the variables. |\n\n" +
+	"## Functions\n\n" +
+	"| Name | Description |\n" +
+	"| --- | --- |\n" +
+	"| [`to_slash`](/reference/hcl/functions/to_slash/) | Converts separators. |\n"
+
+const experimentalStacksIndex = "# Stacks\n\n" +
+	"## Blocks\n\n" +
+	"| Name | Description |\n" +
+	"| --- | --- |\n" +
+	"| [`values`](/reference/hcl/blocks/values/) | Declares the stack values. |\n\n" +
+	"## Functions\n\n" +
+	"| Name | Description |\n" +
+	"| --- | --- |\n" +
+	"| [`from_slash`](/reference/hcl/functions/from_slash/) | Converts slashes. |\n"

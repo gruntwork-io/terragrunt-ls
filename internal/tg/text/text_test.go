@@ -8,7 +8,7 @@ import (
 	"go.lsp.dev/protocol"
 )
 
-// TestGetCursorWord tests the word found at a position, including positions past the end of a line or the document.
+// TestGetCursorWord tests the word and its range at a position, also past the end of a line or the document.
 func TestGetCursorWord(t *testing.T) {
 	t.Parallel()
 
@@ -17,90 +17,120 @@ func TestGetCursorWord(t *testing.T) {
 		document string
 		expected string
 		position protocol.Position
+		start    uint32
+		end      uint32
 	}{
 		{
 			name:     "simple word",
 			document: "hello",
 			position: protocol.Position{Line: 0, Character: 0},
 			expected: "hello",
+			start:    0,
+			end:      5,
 		},
 		{
 			name:     "local variable",
 			document: "local.var",
 			position: protocol.Position{Line: 0, Character: 0},
 			expected: "local.var",
+			start:    0,
+			end:      9,
 		},
 		{
 			name:     "two words",
 			document: "hello world",
 			position: protocol.Position{Line: 0, Character: 6},
 			expected: "world",
+			start:    6,
+			end:      11,
 		},
 		{
 			name:     "two words with cursor at the start",
 			document: "hello world",
 			position: protocol.Position{Line: 0, Character: 0},
 			expected: "hello",
+			start:    0,
+			end:      5,
 		},
 		{
 			name:     "two words with cursor in the middle",
 			document: "hello world",
 			position: protocol.Position{Line: 0, Character: 5},
 			expected: "hello",
+			start:    0,
+			end:      5,
 		},
 		{
 			name:     "two words with cursor at the end",
 			document: "hello world",
 			position: protocol.Position{Line: 0, Character: 11},
 			expected: "world",
+			start:    6,
+			end:      11,
 		},
 		{
 			name:     "cursor past the end of the line",
 			document: "hello world",
 			position: protocol.Position{Line: 0, Character: 40},
 			expected: "world",
+			start:    6,
+			end:      11,
 		},
 		{
 			name:     "cursor past the end of a shorter line",
 			document: "hello\nhi",
 			position: protocol.Position{Line: 1, Character: 4},
 			expected: "hi",
+			start:    0,
+			end:      2,
 		},
 		{
 			name:     "word after surrogate pairs",
 			document: `["🧪🧪", local.foo]`,
 			position: protocol.Position{Line: 0, Character: 10},
 			expected: "local.foo",
+			start:    9,
+			end:      18,
 		},
 		{
 			name:     "word between surrogate pairs",
 			document: "🧪🧪 hi 🧪🧪",
 			position: protocol.Position{Line: 0, Character: 6},
 			expected: "hi",
+			start:    5,
+			end:      7,
 		},
 		{
 			name:     "cursor inside a surrogate pair",
 			document: "🧪hi",
 			position: protocol.Position{Line: 0, Character: 1},
 			expected: "",
+			start:    0,
+			end:      0,
 		},
 		{
 			name:     "line past the end of the document",
 			document: "hello\nworld",
 			position: protocol.Position{Line: 5, Character: 2},
 			expected: "",
+			start:    0,
+			end:      0,
 		},
 		{
 			name:     "after characters of two and four bytes",
 			document: "\u00e9\U0001F600 local.x",
 			position: protocol.Position{Line: 0, Character: 5},
 			expected: "local.x",
+			start:    4,
+			end:      11,
 		},
 		{
 			name:     "line that ends with CRLF",
 			document: "a = local.x\r\nb",
 			position: protocol.Position{Line: 0, Character: 40},
 			expected: "local.x",
+			start:    4,
+			end:      11,
 		},
 	}
 
@@ -108,8 +138,12 @@ func TestGetCursorWord(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			t.Parallel()
 
-			actual := text.GetCursorWord(tt.document, tt.position)
+			actual, rng := text.GetCursorWord(tt.document, tt.position)
 			assert.Equal(t, tt.expected, actual)
+			assert.Equal(t, protocol.Range{
+				Start: protocol.Position{Line: tt.position.Line, Character: tt.start},
+				End:   protocol.Position{Line: tt.position.Line, Character: tt.end},
+			}, rng)
 		})
 	}
 }

@@ -2,7 +2,7 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
+      "hover": "Declares the values a unit or stack accepts, each with an optional type, default, description, and `nullable` setting.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment values-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/)"
     },
     {
       "at": "1:2",

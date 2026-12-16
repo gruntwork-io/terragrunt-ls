@@ -77,6 +77,20 @@ func LookupVariable(name string) (Variable, bool) {
 	return Variables[i], true
 }
 
+// itemExperiments are the Terragrunt experiments that the items of index pages need.
+var itemExperiments = map[itemKey]string{
+	{kind: KindBlock, name: "outputs"}:       "outputs-block",
+	{kind: KindBlock, name: "values"}:        "values-block",
+	{kind: KindBlock, name: "variables"}:     "variables-block",
+	{kind: KindFunction, name: "from_slash"}: "slash-fns",
+	{kind: KindFunction, name: "to_slash"}:   "slash-fns",
+}
+
+// ItemExperiment returns the Terragrunt experiment that the index item of kind with name needs, or empty.
+func ItemExperiment(kind Kind, name string) string {
+	return itemExperiments[itemKey{kind: kind, name: name}]
+}
+
 // Item is an entry of an index page.
 type Item struct {
 	Kind        Kind

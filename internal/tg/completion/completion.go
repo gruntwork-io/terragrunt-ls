@@ -20,10 +20,9 @@ import (
 // candidate is a block or attribute that completion offers, and the snippet it
 // inserts.
 type candidate struct {
-	label      string
-	snippet    string
-	kind       docs.Kind
-	experiment string
+	label   string
+	snippet string
+	kind    docs.Kind
 }
 
 // experimentalDetail is the detail of a completion for an item that needs an experiment.
@@ -81,12 +80,12 @@ EOF
 	actions = ["${2:all}"]
 }`},
 	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
-	{label: "outputs", kind: docs.KindBlock, experiment: "outputs-block", snippet: `outputs {
+	{label: "outputs", kind: docs.KindBlock, snippet: `outputs {
 	output "${1}" {
 		mock_value = ${2}
 	}
 }`},
-	{label: "variables", kind: docs.KindBlock, experiment: "variables-block", snippet: `variables {
+	{label: "variables", kind: docs.KindBlock, snippet: `variables {
 	inputs = {
 		${1} = ${2}
 	}
@@ -173,7 +172,7 @@ func GetCompletions(
 		return fieldCompletions(l, d, s, variable, prefix, prefixRange)
 	}
 
-	word := text.GetCursorWord(s.Document, position)
+	word, wordRange := text.GetCursorWord(s.Document, position)
 
 	var candidates []candidate
 
@@ -195,13 +194,13 @@ func GetCompletions(
 			continue
 		}
 
-		completions = append(completions, completionItem(d, cfg, c, position))
+		completions = append(completions, completionItem(d, cfg, c, wordRange))
 	}
 
 	return completions
 }
 
-func completionItem(d *docs.Docs, cfg docs.Config, c candidate, position protocol.Position) protocol.CompletionItem {
+func completionItem(d *docs.Docs, cfg docs.Config, c candidate, wordRange protocol.Range) protocol.CompletionItem {
 	kind := protocol.CompletionItemKindField
 	if c.kind == docs.KindBlock {
 		kind = protocol.CompletionItemKindClass
@@ -213,14 +212,14 @@ func completionItem(d *docs.Docs, cfg docs.Config, c candidate, position protoco
 		InsertTextFormat: protocol.InsertTextFormatSnippet,
 		TextEdit: &protocol.TextEdit{
 			Range: protocol.Range{
-				Start: protocol.Position{Line: position.Line, Character: 0},
-				End:   protocol.Position{Line: position.Line, Character: position.Character},
+				Start: protocol.Position{Line: wordRange.Start.Line, Character: 0},
+				End:   wordRange.End,
 			},
 			NewText: c.snippet,
 		},
 	}
 
-	if c.experiment != "" {
+	if docs.ItemExperiment(c.kind, c.label) != "" {
 		item.Detail = protocol.NewOptional(experimentalDetail)
 	}
 
