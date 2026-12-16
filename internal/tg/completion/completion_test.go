@@ -317,6 +317,67 @@ EOF
 			},
 		},
 		{
+			name: "complete outputs",
+			store: store.Store{
+				Document: `out`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "outputs",
+					Kind:             protocol.CompletionItemKindClass,
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `outputs {
+	output "${1}" {
+		mock_value = ${2}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "complete variables",
+			store: store.Store{
+				Document: `var`,
+				FileType: store.FileTypeUnit,
+			},
+			position: protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{
+				{
+					Label:            "variables",
+					Kind:             protocol.CompletionItemKindClass,
+					InsertTextFormat: protocol.InsertTextFormatSnippet,
+					TextEdit: &protocol.TextEdit{
+						Range: protocol.Range{
+							Start: protocol.Position{Line: 0, Character: 0},
+							End:   protocol.Position{Line: 0, Character: 3},
+						},
+						NewText: `variables {
+	inputs = {
+		${1} = ${2}
+	}
+}`,
+					},
+				},
+			},
+		},
+		{
+			name: "stack file - no outputs",
+			store: store.Store{
+				Document: `out`,
+				FileType: store.FileTypeStack,
+			},
+			position:    protocol.Position{Line: 0, Character: 3},
+			completions: []protocol.CompletionItem{},
+		},
+		{
 			name: "values file - no completions",
 			store: store.Store{
 				Document: `loc`,
@@ -639,7 +700,7 @@ func TestGetCompletionsVariableFields(t *testing.T) {
 				expected = append(expected, protocol.CompletionItem{
 					Label:  label,
 					Kind:   protocol.CompletionItemKindVariable,
-					Detail: protocol.NewOptional("Experimental"),
+					Detail: protocol.NewOptional("Experimental before v1.3.0"),
 					Documentation: &protocol.MarkupContent{
 						Kind: protocol.MarkupKindMarkdown,
 						Value: testutils.DocsExperimentBlurb(

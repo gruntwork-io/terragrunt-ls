@@ -25,7 +25,8 @@
     {
       "at": "13:6",
       "completion": [
-        "values"
+        "values",
+        "variables"
       ]
     },
     {

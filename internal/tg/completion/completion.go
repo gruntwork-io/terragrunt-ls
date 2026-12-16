@@ -77,6 +77,16 @@ EOF
 	actions = ["${2:all}"]
 }`},
 	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
+	{label: "outputs", kind: docs.KindBlock, snippet: `outputs {
+	output "${1}" {
+		mock_value = ${2}
+	}
+}`},
+	{label: "variables", kind: docs.KindBlock, snippet: `variables {
+	inputs = {
+		${1} = ${2}
+	}
+}`},
 	{label: "download_dir", kind: docs.KindAttribute, snippet: `download_dir = "${1}"`},
 	{label: "prevent_destroy", kind: docs.KindAttribute, snippet: `prevent_destroy = ${1:true}`},
 	{label: "iam_role", kind: docs.KindAttribute, snippet: `iam_role = "arn:aws:iam::${1}:role/${2}"`},
@@ -415,7 +425,7 @@ func fieldCompletions(
 		}
 
 		if variable.Experiment != "" {
-			item.Detail = protocol.NewOptional("Experimental")
+			item.Detail = protocol.NewOptional("Experimental before v1.3.0")
 		}
 
 		if blurb, ok := d.Blurb(cfg, docs.KindVariable, field); ok {

@@ -91,7 +91,7 @@ const FetchingNote = "_Fetching more from the docs…_"
 
 // ExperimentNote returns the note that hover and completion show for an item that needs experiment.
 func ExperimentNote(experiment string) string {
-	return "**Experimental:** The Terragrunt CLI reads this only with `--experiment " + experiment + "`."
+	return "**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment " + experiment + "`."
 }
 
 // DefaultBaseURL is the docs site.

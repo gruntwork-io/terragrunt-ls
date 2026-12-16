@@ -427,6 +427,16 @@ func TestDocsVariableBlurb(t *testing.T) {
 	assert.False(t, ok)
 }
 
+func TestExperimentNoteNamesTheReleaseThatCompletesTheExperiment(t *testing.T) {
+	t.Parallel()
+
+	assert.Equal(
+		t,
+		"**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment path-variable`.",
+		docs.ExperimentNote("path-variable"),
+	)
+}
+
 func TestDocsHoverFetchesAVariableFieldPage(t *testing.T) {
 	t.Parallel()
 

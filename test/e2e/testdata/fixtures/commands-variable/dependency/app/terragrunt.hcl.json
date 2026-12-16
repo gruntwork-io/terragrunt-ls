@@ -30,11 +30,11 @@
     },
     {
       "at": "6:13",
-      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
+      "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
     },
     {
       "at": "6:22",
-      "hover": "The OpenTofu/Terraform commands that accept `-input`.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_input/)",
+      "hover": "The OpenTofu/Terraform commands that accept `-input`.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/accept_input/)",
       "completion": [
         "commands.accept_input",
         "commands.accept_locking",
