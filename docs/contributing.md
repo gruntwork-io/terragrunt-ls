@@ -72,7 +72,7 @@ mise run test:e2e:vscode
 The tests check each file in two ways:
 
 - Against its golden in `test/e2e/testdata/fixtures`, which records what the server told the user: diagnostics, and every response at every position that got one. Both editors share the goldens, so they must show the same thing.
-- Against rules that hold for every file: no request fails, diagnostics arrive within 10 seconds except in the files listed in `slowToPublish`, no definition is the empty range at the cursor, every range fits the file it points into, a rename replaces the name it started from and only that name, and formatting gives what `hclwrite.Format` gives.
+- Against rules that hold for every file: no request fails, diagnostics arrive within 10 seconds, no definition is the empty range at the cursor, every range fits the file it points into, a rename replaces the name it started from and only that name, and formatting gives what `hclwrite.Format` gives.
 
 Bugs the tests find that are not fixed yet are listed in `knownIssues` in `test/e2e/e2e_test.go`. A listed file must still fail with its listed error, so the fix for a bug removes its entries.
 

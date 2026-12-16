@@ -49,16 +49,6 @@ const publishBudget = 10 * time.Second
 // errSlowPublish is a file whose diagnostics took longer than publishBudget to arrive.
 var errSlowPublish = errors.New("diagnostics published late")
 
-// slowToPublish are fixtures whose diagnostics may arrive after publishBudget.
-// They call AWS functions, and their diagnostics take 16 to 24 seconds to
-// arrive although the server is denied http. The time varies from run to run,
-// so they are not known issues that must keep failing.
-var slowToPublish = map[string]struct{}{
-	"auth-provider-cmd/remote-state/terragrunt.hcl": {},
-	"get-aws-caller-identity/terragrunt.hcl":        {},
-	"read-config/iam_role_in_file/terragrunt.hcl":   {},
-}
-
 // knownIssues are server bugs that the sweep finds, by fixture path, with the
 // error each one causes. A listed fixture must still fail with only that error,
 // so fixing a bug fails the test until its entries go.
@@ -229,7 +219,7 @@ func (s *sweep) verify(t *testing.T) {
 
 			errs := e2e.Check(file, rec, string(uri.File(fsPath)), string(src), readURI)
 
-			if _, slow := slowToPublish[rec.Path]; !slow && rec.PublishMillis > publishBudget.Milliseconds() {
+			if rec.PublishMillis > publishBudget.Milliseconds() {
 				errs = append(errs, fmt.Errorf("%w: after %dms", errSlowPublish, rec.PublishMillis))
 			}
 

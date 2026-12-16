@@ -7,6 +7,7 @@ import (
 	"terragrunt-ls/internal/tg"
 	"terragrunt-ls/internal/tg/store"
 	"testing"
+	"time"
 
 	"github.com/gruntwork-io/terragrunt/pkg/venv"
 
@@ -365,6 +366,47 @@ func TestParseTerragruntBufferReadsTheBuffer(t *testing.T) {
 			assert.Empty(t, diags)
 			require.NotNil(t, cfg)
 			assert.Equal(t, map[string]any{"source": "buffer"}, cfg.Inputs)
+		})
+	}
+}
+
+func TestParseTerragruntBufferDoesNotRetryADeniedRequest(t *testing.T) {
+	t.Parallel()
+
+	const budget = 2 * time.Second
+
+	tests := []struct {
+		name     string
+		function string
+	}{
+		{name: "account id", function: "get_aws_account_id"},
+		{name: "caller identity arn", function: "get_aws_caller_identity_arn"},
+		{name: "caller identity user id", function: "get_aws_caller_identity_user_id"},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			v := venv.MemVenv()
+			filename := filepath.Join(testutils.WorkDir(t, v), "terragrunt.hcl")
+
+			start := time.Now()
+			_, diags := tg.ParseTerragruntBuffer(
+				t.Context(),
+				testutils.NewTestLogger(t),
+				v,
+				venv.Policy{},
+				filename,
+				"locals {\n  id = "+tt.function+"()\n}\n",
+			)
+			elapsed := time.Since(start)
+
+			require.Len(t, diags, 1)
+			assert.Equal(t, protocol.DiagnosticSeverityError, diags[0].Severity)
+			assert.Contains(t, diags[0].Message, tt.function)
+			assert.NotContains(t, diags[0].Message, "exceeded maximum number of attempts")
+			assert.Less(t, elapsed, budget)
 		})
 	}
 }

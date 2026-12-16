@@ -3,6 +3,7 @@ package tg
 import (
 	"context"
 	"errors"
+	"net/http"
 	"path/filepath"
 	"slices"
 	"strings"
@@ -43,7 +44,15 @@ func restrict(v *venv.Venv, p venv.Policy) (*venv.Venv, *denialRecorder) {
 
 	// When p grants env, venv.Restrict shares v's environment map with the
 	// copy. v is reused for every parse, so each parse gets its own clone.
-	return venv.Restrict(v.WithEnvCloned(), p), rec
+	r := venv.Restrict(v.WithEnvCloned(), p)
+	if p.Granted.Has(venv.CapabilityHTTP) {
+		return r, rec
+	}
+
+	c := *r.HTTP
+	c.Transport = noRetryTransport{next: c.Transport}
+
+	return r.WithHTTP(&c), rec
 }
 
 // newParsingContext builds a terragrunt ParsingContext for filename, whose
@@ -644,4 +653,36 @@ func rebaseDiags(file *hcl.File, diags hcl.Diagnostics, filename, text string) h
 	}
 
 	return rebased
+}
+
+// noRetryTransport sends each request through next and marks each error of next as one the AWS SDK does not retry.
+type noRetryTransport struct {
+	next http.RoundTripper
+}
+
+func (t noRetryTransport) RoundTrip(req *http.Request) (*http.Response, error) {
+	resp, err := t.next.RoundTrip(req)
+	if err != nil {
+		return nil, noRetryError{err: err}
+	}
+
+	return resp, nil
+}
+
+// noRetryError is a request error that the AWS SDK does not retry.
+type noRetryError struct {
+	err error
+}
+
+func (e noRetryError) Error() string {
+	return e.err.Error()
+}
+
+func (e noRetryError) Unwrap() error {
+	return e.err
+}
+
+// RetryableError tells the AWS SDK not to retry the request.
+func (noRetryError) RetryableError() bool {
+	return false
 }
