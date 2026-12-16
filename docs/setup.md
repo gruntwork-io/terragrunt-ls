@@ -224,7 +224,7 @@ terragrunt-ls --allow=exec,fs-rw
 
 `terragrunt-ls` turns on every [Terragrunt experiment](https://docs.terragrunt.com/reference/experiments/active/) when it parses your configuration. The editor accepts experimental syntax, such as the [`path`](https://docs.terragrunt.com/reference/hcl/variables/path/) and [`commands`](https://docs.terragrunt.com/reference/hcl/variables/commands/) variables, without a flag.
 
-The Terragrunt CLI accepts that syntax only when you turn on the experiment. Terragrunt v1.3.0 completes the `path-variable` and `commands-variable` experiments, so only an older CLI needs `--experiment path-variable` or `--experiment commands-variable`. Hover and completion mark the `path` and `commands` variables and their fields as experimental before v1.3.0.
+A Terragrunt CLI before v1.3.0 accepts that syntax only with the experiment flag, such as `--experiment path-variable` or `--experiment outputs-block`. Terragrunt v1.3.0 completes the `path-variable`, `commands-variable`, `outputs-block` and `variables-block` experiments. Hover and completion mark the `path` and `commands` variables and their fields as experimental before v1.3.0. Completion also marks the `outputs` and `variables` blocks.
 
 ## Docs
 

@@ -52,7 +52,7 @@ The server provides completion suggestions.
 
 When a Language Server client requests completions for a token, the server will provide a list of suggestions.
 
-At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs.
+At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs. The suggestions for the `outputs` and `variables` blocks have the detail `Experimental before v1.3.0`.
 
 After `path.`, the server suggests the fields of the `path` variable that the file can read:
 
@@ -61,9 +61,9 @@ After `path.`, the server suggests the fields of the `path` variable that the fi
 - All fields in a file that a unit can include, such as a `root.hcl`.
 - No fields in `terragrunt.values.hcl`, or in an `.hcl` file that is not a Terragrunt configuration.
 
-Terragrunt rejects `path.download` in `locals`, so the server does not suggest it in a `locals` block. The server suggests no fields in a string, a heredoc or a comment. Each suggestion is marked as experimental before v1.3.0. A `.` starts a completion request.
+Terragrunt rejects `path.download` in `locals`, so the server does not suggest it in a `locals` block. The server suggests no fields in a string, a heredoc or a comment. Each suggestion has the detail `Experimental before v1.3.0`. A `.` starts a completion request.
 
-After `commands.`, the server suggests the 4 fields of the `commands` variable, such as `commands.accept_vars`, in the same files and places as the fields of `path`. Each field has the same value in every file, so the server suggests all of them, also in a `locals` block. Each suggestion is marked as experimental before v1.3.0.
+After `commands.`, the server suggests the 4 fields of the `commands` variable, such as `commands.accept_vars`, in the same files and places as the fields of `path`. Each field has the same value in every file, so the server suggests all of them, also in a `locals` block. Each suggestion has the detail `Experimental before v1.3.0`.
 
 After `values.`, the server suggests each value that the file's `values` block declares, with the declaration as its documentation. In a file without a `values` block, it suggests nothing.
 
