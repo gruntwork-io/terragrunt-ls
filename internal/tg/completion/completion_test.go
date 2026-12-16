@@ -327,6 +327,7 @@ EOF
 				{
 					Label:            "outputs",
 					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
 					InsertTextFormat: protocol.InsertTextFormatSnippet,
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{
@@ -353,6 +354,7 @@ EOF
 				{
 					Label:            "variables",
 					Kind:             protocol.CompletionItemKindClass,
+					Detail:           protocol.NewOptional("Experimental before v1.3.0"),
 					InsertTextFormat: protocol.InsertTextFormatSnippet,
 					TextEdit: &protocol.TextEdit{
 						Range: protocol.Range{

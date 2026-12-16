@@ -20,10 +20,14 @@ import (
 // candidate is a block or attribute that completion offers, and the snippet it
 // inserts.
 type candidate struct {
-	label   string
-	snippet string
-	kind    docs.Kind
+	label      string
+	snippet    string
+	kind       docs.Kind
+	experiment string
 }
+
+// experimentalDetail is the detail of a completion for an item that needs an experiment.
+const experimentalDetail = "Experimental before v1.3.0"
 
 // unitCandidates are the completions for terragrunt.hcl files.
 //
@@ -77,12 +81,12 @@ EOF
 	actions = ["${2:all}"]
 }`},
 	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
-	{label: "outputs", kind: docs.KindBlock, snippet: `outputs {
+	{label: "outputs", kind: docs.KindBlock, experiment: "outputs-block", snippet: `outputs {
 	output "${1}" {
 		mock_value = ${2}
 	}
 }`},
-	{label: "variables", kind: docs.KindBlock, snippet: `variables {
+	{label: "variables", kind: docs.KindBlock, experiment: "variables-block", snippet: `variables {
 	inputs = {
 		${1} = ${2}
 	}
@@ -214,6 +218,10 @@ func completionItem(d *docs.Docs, cfg docs.Config, c candidate, position protoco
 			},
 			NewText: c.snippet,
 		},
+	}
+
+	if c.experiment != "" {
+		item.Detail = protocol.NewOptional(experimentalDetail)
 	}
 
 	if blurb, ok := d.Blurb(cfg, c.kind, c.label); ok {
@@ -425,7 +433,7 @@ func fieldCompletions(
 		}
 
 		if variable.Experiment != "" {
-			item.Detail = protocol.NewOptional("Experimental before v1.3.0")
+			item.Detail = protocol.NewOptional(experimentalDetail)
 		}
 
 		if blurb, ok := d.Blurb(cfg, docs.KindVariable, field); ok {
