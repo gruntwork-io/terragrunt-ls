@@ -19,6 +19,7 @@ import (
 
 	"github.com/gruntwork-io/terragrunt/pkg/venv"
 	"go.lsp.dev/protocol"
+	"go.lsp.dev/uri"
 )
 
 // exitCodeUsage is the exit code for invalid flags. The flag package uses the
@@ -157,14 +158,7 @@ func handleMessage(
 			notification.Params.TextDocument.URI,
 			notification.Params.TextDocument.Text,
 		)
-		writeResponse(l, writer, lsp.PublishDiagnosticsNotification{
-			RPC:    lsp.RPCVersion,
-			Method: protocol.MethodTextDocumentPublishDiagnostics,
-			Params: protocol.PublishDiagnosticsParams{
-				URI:         notification.Params.TextDocument.URI,
-				Diagnostics: diagnostics,
-			},
-		})
+		writeDiagnostics(l, writer, state, notification.Params.TextDocument.URI, diagnostics)
 
 		l.Debug(
 			"Document opened",
@@ -204,14 +198,7 @@ func handleMessage(
 			)
 
 			diagnostics := state.UpdateDocument(ctx, l, v, p, notification.Params.TextDocument.URI, text)
-			writeResponse(l, writer, lsp.PublishDiagnosticsNotification{
-				RPC:    lsp.RPCVersion,
-				Method: protocol.MethodTextDocumentPublishDiagnostics,
-				Params: protocol.PublishDiagnosticsParams{
-					URI:         notification.Params.TextDocument.URI,
-					Diagnostics: diagnostics,
-				},
-			})
+			writeDiagnostics(l, writer, state, notification.Params.TextDocument.URI, diagnostics)
 		}
 
 		l.Debug(
@@ -403,6 +390,31 @@ func newDocs(l logger.Logger, cfg *config.Config) (*docs.Docs, error) {
 	opts.CacheDir = filepath.Join(cacheDir, "terragrunt-ls", "docs")
 
 	return docs.New(opts)
+}
+
+func writeDiagnostics(
+	l logger.Logger,
+	writer io.Writer,
+	state tg.State,
+	docURI uri.URI,
+	diagnostics []protocol.Diagnostic,
+) {
+	writeResponse(l, writer, lsp.PublishDiagnosticsNotification{
+		RPC:    lsp.RPCVersion,
+		Method: protocol.MethodTextDocumentPublishDiagnostics,
+		Params: protocol.PublishDiagnosticsParams{
+			URI:         docURI,
+			Diagnostics: diagnostics,
+		},
+	})
+
+	for _, params := range state.IncludedDiagnostics() {
+		writeResponse(l, writer, lsp.PublishDiagnosticsNotification{
+			RPC:    lsp.RPCVersion,
+			Method: protocol.MethodTextDocumentPublishDiagnostics,
+			Params: params,
+		})
+	}
 }
 
 func writeResponse(l logger.Logger, writer io.Writer, msg any) {

@@ -239,6 +239,123 @@ func TestState_ValuesBlock_IncludedFile(t *testing.T) {
 	}}, diags)
 }
 
+func TestState_ValuesBlock_IncludedFileOnDisk(t *testing.T) {
+	t.Parallel()
+
+	v := venv.MemVenv()
+	rootDir := testutils.WorkDir(t, v)
+	rootURI := uri.File(filepath.Join(rootDir, "root.hcl"))
+	rootDocument := "values {\n  value \"name\" {}\n}\n"
+
+	_, err := testutils.CreateFile(v, rootDir, "root.hcl", rootDocument)
+	require.NoError(t, err)
+
+	state := tg.NewState(testutils.NewDocs(t))
+	l := testutils.NewTestLogger(t)
+
+	state.OpenDocument(
+		t.Context(),
+		l,
+		v,
+		venv.Policy{},
+		uri.File(filepath.Join(rootDir, "app", "terragrunt.hcl")),
+		unitIncludingRoot,
+	)
+
+	diags := state.OpenDocument(t.Context(), l, v, venv.Policy{}, rootURI, rootDocument)
+
+	assert.Equal(t, []protocol.Diagnostic{{
+		Range: protocol.Range{
+			Start: protocol.Position{Line: 0, Character: 0},
+			End:   protocol.Position{Line: 0, Character: 6},
+		},
+		Severity: protocol.DiagnosticSeverityError,
+		Source:   protocol.NewOptional("terragrunt-ls"),
+		Message:  protocol.String(config.ValuesBlockInIncludeError{ConfigPath: rootURI.FsPath()}.Error()),
+	}}, diags)
+}
+
+func TestState_ValuesBlock_OpenIncludedFileFirst(t *testing.T) {
+	t.Parallel()
+
+	v := venv.MemVenv()
+	rootDir := testutils.WorkDir(t, v)
+	rootURI := uri.File(filepath.Join(rootDir, "root.hcl"))
+	rootDocument := "values {\n  value \"name\" {}\n}\n"
+
+	_, err := testutils.CreateFile(v, rootDir, "root.hcl", rootDocument)
+	require.NoError(t, err)
+
+	state := tg.NewState(testutils.NewDocs(t))
+	l := testutils.NewTestLogger(t)
+
+	diags := state.OpenDocument(t.Context(), l, v, venv.Policy{}, rootURI, rootDocument)
+	assert.Empty(t, diags)
+
+	state.OpenDocument(
+		t.Context(),
+		l,
+		v,
+		venv.Policy{},
+		uri.File(filepath.Join(rootDir, "app", "terragrunt.hcl")),
+		unitIncludingRoot,
+	)
+
+	assert.Equal(t, []protocol.PublishDiagnosticsParams{{
+		URI: rootURI,
+		Diagnostics: []protocol.Diagnostic{{
+			Range: protocol.Range{
+				Start: protocol.Position{Line: 0, Character: 0},
+				End:   protocol.Position{Line: 0, Character: 6},
+			},
+			Severity: protocol.DiagnosticSeverityError,
+			Source:   protocol.NewOptional("terragrunt-ls"),
+			Message:  protocol.String(config.ValuesBlockInIncludeError{ConfigPath: rootURI.FsPath()}.Error()),
+		}},
+	}}, state.IncludedDiagnostics())
+}
+
+func TestState_ValuesBlock_AutoIncludeOpenFirst(t *testing.T) {
+	t.Parallel()
+
+	v := venv.MemVenv()
+	rootDir := testutils.WorkDir(t, v)
+	appDir := filepath.Join(rootDir, "app")
+	autoURI := uri.File(filepath.Join(appDir, "terragrunt.autoinclude.hcl"))
+	autoDocument := "values {\n  value \"name\" {}\n}\n"
+
+	_, err := testutils.CreateFile(v, appDir, "terragrunt.autoinclude.hcl", autoDocument)
+	require.NoError(t, err)
+
+	state := tg.NewState(testutils.NewDocs(t))
+	l := testutils.NewTestLogger(t)
+
+	diags := state.OpenDocument(t.Context(), l, v, venv.Policy{}, autoURI, autoDocument)
+	require.Len(t, diags, 1)
+
+	state.OpenDocument(
+		t.Context(),
+		l,
+		v,
+		venv.Policy{},
+		uri.File(filepath.Join(appDir, "terragrunt.hcl")),
+		"terraform {\n  source = \".\"\n}\n",
+	)
+
+	assert.Equal(t, []protocol.PublishDiagnosticsParams{{
+		URI: autoURI,
+		Diagnostics: []protocol.Diagnostic{{
+			Range: protocol.Range{
+				Start: protocol.Position{Line: 0, Character: 0},
+				End:   protocol.Position{Line: 0, Character: 6},
+			},
+			Severity: protocol.DiagnosticSeverityError,
+			Source:   protocol.NewOptional("terragrunt-ls"),
+			Message:  protocol.String(config.ValuesBlockInIncludeError{ConfigPath: autoURI.FsPath()}.Error()),
+		}},
+	}}, state.IncludedDiagnostics())
+}
+
 func TestState_ValuesBlock_FileThatIsNotIncluded(t *testing.T) {
 	t.Parallel()
 

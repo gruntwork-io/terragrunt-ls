@@ -2,6 +2,7 @@ package tg
 
 import (
 	"context"
+	"errors"
 	"path/filepath"
 	"slices"
 	"strings"
@@ -36,6 +37,8 @@ type State struct {
 	includes map[string][]string
 	// The attributes and blocks that mark a file with another name as a Terragrunt configuration
 	unitSchema unitSchema
+	// Diagnostics for open included files from the last document update
+	includedDiags []protocol.PublishDiagnosticsParams
 }
 
 func NewState(d *docs.Docs) State {
@@ -89,6 +92,28 @@ func (s *State) updateState(
 	docURI uri.URI,
 	text string,
 ) []protocol.Diagnostic {
+	s.includedDiags = nil
+
+	filename := docURI.FsPath()
+	before := slices.Clone(s.includes[filename])
+	diags := s.applyDocument(ctx, l, v, p, docURI, text)
+	s.publishOpenIncludes(ctx, l, v, p, filename, before)
+
+	return diags
+}
+
+func (s *State) IncludedDiagnostics() []protocol.PublishDiagnosticsParams {
+	return s.includedDiags
+}
+
+func (s *State) applyDocument(
+	ctx context.Context,
+	l logger.Logger,
+	v *venv.Venv,
+	p venv.Policy,
+	docURI uri.URI,
+	text string,
+) []protocol.Diagnostic {
 	filename := docURI.FsPath()
 
 	// Keep the partial AST on errors, since the Terragrunt parser just below reports the same errors as diagnostics.
@@ -119,7 +144,10 @@ func (s *State) updateState(
 
 	switch fileType {
 	case store.FileTypeUnit, store.FileTypeShared:
-		cfg, unitDiags := ParseTerragruntBuffer(ctx, l, v, p, filename, text)
+		cfg, unitDiags, parseErr := parseTerragruntBuffer(ctx, l, v, p, filename, text)
+		if parseErr != nil {
+			l.Error("Error parsing Terragrunt config", "error", parseErr)
+		}
 
 		l.Debug(
 			"Config",
@@ -130,18 +158,18 @@ func (s *State) updateState(
 		cfgAsCty := cty.NilVal
 
 		if cfg != nil {
-			s.includes[filename] = includePaths(filename, cfg)
-
-			if converted, err := config.TerragruntConfigAsCty(cfg); err == nil {
+			if converted, convErr := config.TerragruntConfigAsCty(cfg); convErr == nil {
 				cfgAsCty = converted
 			}
 		}
+
+		s.recordIncludes(filename, cfg, parseErr)
 
 		st.Cfg = cfg
 		st.CfgAsCty = cfgAsCty
 		diags = unitDiags
 
-		if fileType == store.FileTypeShared && included {
+		if fileType == store.FileTypeShared && included && !valuesBlockReported(parseErr, filename) {
 			inInclude := config.ValuesBlockInIncludeError{ConfigPath: filename}
 			diags = append(diags, valuesBlockDiagnostics(indexedAST, inInclude)...)
 		}
@@ -560,6 +588,77 @@ func includePaths(filename string, cfg *config.TerragruntConfig) []string {
 	}
 
 	return paths
+}
+
+func (s *State) recordIncludes(filename string, cfg *config.TerragruntConfig, err error) {
+	var paths []string
+	if cfg != nil {
+		paths = includePaths(filename, cfg)
+	}
+
+	if path := includedValuesPath(filename, err); path != "" && !slices.Contains(paths, path) {
+		paths = append(paths, path)
+	}
+
+	if cfg != nil || len(paths) > 0 {
+		s.includes[filename] = paths
+	}
+}
+
+func valuesBlockReported(err error, filename string) bool {
+	var inInclude config.ValuesBlockInIncludeError
+	if !errors.As(err, &inInclude) {
+		return false
+	}
+
+	return uri.File(inInclude.ConfigPath).FsPath() == filename
+}
+
+func includedValuesPath(filename string, err error) string {
+	var inInclude config.ValuesBlockInIncludeError
+	if !errors.As(err, &inInclude) {
+		return ""
+	}
+
+	path := uri.File(inInclude.ConfigPath).FsPath()
+	if path == "" || path == filename {
+		return ""
+	}
+
+	return path
+}
+
+func (s *State) publishOpenIncludes(
+	ctx context.Context,
+	l logger.Logger,
+	v *venv.Venv,
+	p venv.Policy,
+	filename string,
+	before []string,
+) {
+	seen := map[string]struct{}{}
+
+	for _, path := range append(slices.Clone(before), s.includes[filename]...) {
+		if path == "" || path == filename {
+			continue
+		}
+
+		if _, ok := seen[path]; ok {
+			continue
+		}
+
+		seen[path] = struct{}{}
+
+		st, open := s.Configs[path]
+		if !open {
+			continue
+		}
+
+		s.includedDiags = append(s.includedDiags, protocol.PublishDiagnosticsParams{
+			URI:         uri.File(path),
+			Diagnostics: s.applyDocument(ctx, l, v, p, uri.File(path), st.Document),
+		})
+	}
 }
 
 func (s *State) TextDocumentReferences(
