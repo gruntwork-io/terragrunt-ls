@@ -729,16 +729,35 @@ func dependencyLocation(
 	}
 
 	configPath := cfg.TerragruntDependencies[idx].ConfigPath
-	if configPath.IsNull() || !configPath.IsWhollyKnown() || !configPath.Type().Equals(cty.String) {
+	if !config.IsValidConfigPath(configPath) {
 		return protocol.Location{}, false
 	}
 
-	path := configPath.AsString()
+	raw := configPath.AsString()
+
+	path := raw
 	if !filepath.IsAbs(path) {
-		path = filepath.Join(filepath.Dir(docURI.FsPath()), path, "terragrunt.hcl")
+		path = filepath.Join(filepath.Dir(docURI.FsPath()), path)
 	}
 
-	if _, err := v.FS.Stat(path); err != nil {
+	path = filepath.Clean(path)
+	base := filepath.Base(filepath.Clean(raw))
+	namedUnit := base == config.DefaultTerragruntConfigPath || base == config.DefaultTerragruntJSONConfigPath
+
+	if info, err := v.FS.Stat(path); err == nil && info.IsDir() {
+		dir := path
+		path = config.GetDefaultConfigPath(v.FS, dir)
+		stackPath := filepath.Join(dir, config.DefaultStackFile)
+
+		if !namedUnit {
+			if _, err := v.FS.Stat(stackPath); err == nil {
+				path = stackPath
+			}
+		}
+	}
+
+	info, err := v.FS.Stat(path)
+	if err != nil || !info.Mode().IsRegular() {
 		l.Warn("Dependency does not exist", "dependency", name, "error", err)
 		return protocol.Location{}, false
 	}

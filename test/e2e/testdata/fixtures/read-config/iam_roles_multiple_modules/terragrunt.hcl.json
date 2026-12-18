@@ -13,20 +13,20 @@
     {
       "at": "3:3",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component1:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component1/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "3:20",
       "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component1:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component1/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "3:48",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component1:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component1/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
@@ -42,20 +42,20 @@
     {
       "at": "7:3",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component2:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:20",
       "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component2:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:48",
       "definition": [
-        "read-config/iam_roles_multiple_modules/component2:1:1-1:1"
+        "read-config/iam_roles_multiple_modules/component2/terragrunt.hcl:1:1-1:1"
       ]
     }
   ],
