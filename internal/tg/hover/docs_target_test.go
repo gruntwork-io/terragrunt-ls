@@ -43,7 +43,13 @@ locals {
 			found:    true,
 		},
 		{name: "block brace", position: protocol.Position{Line: 0, Character: 10}},
-		{name: "attribute in a block", position: protocol.Position{Line: 1, Character: 4}},
+		{
+			name:     "attribute in a block",
+			position: protocol.Position{Line: 1, Character: 4},
+			kind:     docs.KindAttribute,
+			target:   "terraform.source",
+			found:    true,
+		},
 		{
 			name:     "top-level attribute",
 			position: protocol.Position{Line: 4, Character: 0},
@@ -59,7 +65,13 @@ locals {
 			found:    true,
 		},
 		{name: "function argument", position: protocol.Position{Line: 5, Character: 18}},
-		{name: "local named like an attribute", position: protocol.Position{Line: 9, Character: 3}},
+		{
+			name:     "local named like an attribute",
+			position: protocol.Position{Line: 9, Character: 3},
+			kind:     docs.KindAttribute,
+			target:   "locals.inputs",
+			found:    true,
+		},
 	}
 
 	indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(document))
@@ -106,6 +118,7 @@ unit "vpc" {
 	tc := []struct {
 		name     string
 		target   string
+		kind     docs.Kind
 		position protocol.Position
 		found    bool
 	}{
@@ -121,7 +134,13 @@ unit "vpc" {
 		{name: "for collection", position: protocol.Position{Line: 4, Character: 32}, target: "path.read", found: true},
 		{name: "for value", position: protocol.Position{Line: 4, Character: 39}},
 		{name: "variable alone", position: protocol.Position{Line: 5, Character: 14}, target: "path", found: true},
-		{name: "attribute named path", position: protocol.Position{Line: 9, Character: 3}},
+		{
+			name:     "attribute named path",
+			position: protocol.Position{Line: 9, Character: 3},
+			kind:     docs.KindAttribute,
+			target:   "unit.path",
+			found:    true,
+		},
 		{name: "commands variable", position: protocol.Position{Line: 10, Character: 22}, target: "commands", found: true},
 		{
 			name:     "commands field",
@@ -145,8 +164,34 @@ unit "vpc" {
 			assert.Equal(t, tt.target, target)
 
 			if tt.found {
-				assert.Equal(t, docs.KindVariable, kind)
+				wantKind := tt.kind
+				if wantKind == "" {
+					wantKind = docs.KindVariable
+				}
+
+				assert.Equal(t, wantKind, kind)
 			}
 		})
 	}
+}
+
+func TestGetDocsTargetNestedBlock(t *testing.T) {
+	t.Parallel()
+
+	const document = `terraform {
+  extra_arguments "plugin" {
+    arguments = []
+  }
+}
+`
+
+	indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(document))
+	require.NoError(t, err)
+
+	st := &store.Store{AST: indexed, Document: document, FileType: store.FileTypeUnit}
+
+	kind, target, found := hover.GetDocsTarget(st, protocol.Position{Line: 1, Character: 4})
+	require.True(t, found)
+	assert.Equal(t, docs.KindBlock, kind)
+	assert.Equal(t, "terraform.extra_arguments", target)
 }

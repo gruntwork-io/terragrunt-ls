@@ -1,8 +1,10 @@
 package completion_test
 
 import (
+	"net/url"
 	"strings"
 	"terragrunt-ls/internal/ast"
+	"terragrunt-ls/internal/docs"
 	"terragrunt-ls/internal/testutils"
 	"terragrunt-ls/internal/tg/completion"
 	"terragrunt-ls/internal/tg/store"
@@ -336,6 +338,112 @@ EOF
 			completions := completion.GetCompletions(l, testutils.NewDocs(t), &tt.store, tt.position)
 
 			assert.ElementsMatch(t, tt.completions, completions)
+		})
+	}
+}
+
+func TestSnapshotCoversCompletionCandidates(t *testing.T) {
+	t.Parallel()
+
+	base, err := url.Parse(docs.DefaultBaseURL)
+	require.NoError(t, err)
+
+	reference, err := docs.New(&docs.Options{
+		Snapshot: docs.SnapshotFS(),
+		BaseURL:  base,
+		Logger:   testutils.NewTestLogger(t),
+	})
+	require.NoError(t, err)
+
+	tc := []struct {
+		name     string
+		fileType store.FileType
+	}{
+		{name: "unit", fileType: store.FileTypeUnit},
+		{name: "stack", fileType: store.FileTypeStack},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			items := completion.GetCompletions(
+				testutils.NewTestLogger(t),
+				reference,
+				&store.Store{Document: "", FileType: tt.fileType},
+				protocol.Position{},
+			)
+			require.NotEmpty(t, items)
+
+			for _, item := range items {
+				require.NotNil(t, item.Documentation, item.Label)
+			}
+		})
+	}
+}
+
+func TestGetCompletionsBlockMembers(t *testing.T) {
+	t.Parallel()
+
+	tc := []struct {
+		name     string
+		document string
+		labels   []string
+		position protocol.Position
+	}{
+		{
+			name:     "attribute prefix",
+			document: "dependency \"vpc\" {\n  config_path = \"../vpc\"\n}\n",
+			position: protocol.Position{Line: 1, Character: 13},
+			labels:   []string{"config_path"},
+		},
+		{
+			name:     "body of the block",
+			document: "dependency \"vpc\" {\n  config_path = \"../vpc\"\n\n}\n",
+			position: protocol.Position{Line: 2, Character: 0},
+			labels:   []string{"enabled", "mock_outputs", "expansion"},
+		},
+		{
+			name:     "locals block",
+			document: "locals {\n  \n}\n",
+			position: protocol.Position{Line: 1, Character: 2},
+		},
+		{
+			name:     "attribute value",
+			document: "dependency \"vpc\" {\n  config_path = \"../\"\n}\n",
+			position: protocol.Position{Line: 1, Character: 18},
+		},
+	}
+
+	for _, tt := range tc {
+		t.Run(tt.name, func(t *testing.T) {
+			t.Parallel()
+
+			indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(tt.document))
+			require.NoError(t, err)
+
+			st := &store.Store{AST: indexed, Document: tt.document, FileType: store.FileTypeUnit}
+			completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, tt.position)
+
+			var labels []string
+
+			for i := range completions {
+				labels = append(labels, completions[i].Label)
+			}
+
+			if len(tt.labels) == 0 {
+				require.Empty(t, completions)
+
+				return
+			}
+
+			require.NotEmpty(t, completions)
+			assert.Equal(t, tt.labels, labels)
+
+			doc, ok := completions[0].Documentation.(*protocol.MarkupContent)
+			require.True(t, ok)
+			assert.Contains(t, doc.Value, "/reference/hcl/blocks/dependency/#")
+			assert.NotContains(t, labels, "dependency")
 		})
 	}
 }

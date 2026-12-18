@@ -2,6 +2,7 @@
 package completion
 
 import (
+	"bytes"
 	"slices"
 	"strings"
 	"terragrunt-ls/internal/ast"
@@ -26,9 +27,6 @@ type candidate struct {
 }
 
 // unitCandidates are the completions for terragrunt.hcl files.
-//
-// TODO: Add detection via the AST index to determine
-// whether the cursor is in the context of a block or expression.
 var unitCandidates = []candidate{
 	{label: "dependency", kind: docs.KindBlock, snippet: `dependency "${1}" {
 	config_path = "${2}"
@@ -112,6 +110,8 @@ var stackCandidates = []candidate{
 	{label: "values", kind: docs.KindBlock, snippet: valuesSnippet},
 }
 
+const generateBlock = "generate"
+
 // valuesSnippet inserts a values block that declares one value.
 const valuesSnippet = `values {
 	value "${1}" {
@@ -173,6 +173,29 @@ func GetCompletions(
 	}
 
 	cfg, _ := s.FileType.DocsConfig()
+
+	if block, offer, inBlock := blockContext(s, position); inBlock {
+		if !offer || block == nil {
+			return []protocol.CompletionItem{}
+		}
+
+		hclBlock := block.Node.(*hclsyntax.Block)
+		cfg = schemaConfig(cfg, block)
+
+		if hclBlock.Type == "autoinclude" {
+			return catalogCompletions(d, cfg, hclBlock, s.Document, autoincludeCatalog(cfg), prefix, position)
+		}
+
+		return memberCompletions(
+			d,
+			cfg,
+			block,
+			s.Document,
+			prefix,
+			identifierRange(s.Document, position),
+			position,
+		)
+	}
 
 	completions := []protocol.CompletionItem{}
 
@@ -426,4 +449,618 @@ func fieldCompletions(
 	}
 
 	return completions
+}
+
+func blockContext(s *store.Store, position protocol.Position) (block *ast.IndexedNode, offer, inBlock bool) {
+	node := nodeCovering(s.AST, s.Document, position)
+	if node == nil {
+		return nil, false, false
+	}
+
+	offset := ast.ByteOffset(s.Document, position)
+
+	if inComment(s.Document, offset) {
+		parent := ast.FindFirstParentMatch(node, ast.IsBlock)
+		if parent == nil {
+			return nil, false, false
+		}
+
+		return parent, false, true
+	}
+
+	for n := node; n != nil; n = n.Parent {
+		if attr, ok := n.Node.(*hclsyntax.Attribute); ok && !onAttributeName(attr, offset) {
+			parent := ast.FindFirstParentMatch(n.Parent, ast.IsBlock)
+			if parent == nil {
+				return nil, false, false
+			}
+
+			return parent, false, true
+		}
+
+		blockNode, ok := n.Node.(*hclsyntax.Block)
+		if !ok {
+			continue
+		}
+
+		if blockNode.TypeRange.ContainsOffset(offset) || offset == blockNode.TypeRange.End.Byte {
+			parent := ast.FindFirstParentMatch(n.Parent, ast.IsBlock)
+			if parent == nil {
+				return nil, false, false
+			}
+
+			return parent, true, true
+		}
+
+		for _, label := range blockNode.LabelRanges {
+			if label.ContainsOffset(offset) {
+				return nil, false, true
+			}
+		}
+
+		if offset < blockNode.OpenBraceRange.End.Byte {
+			return nil, false, true
+		}
+
+		if blockClosed(s.Document, blockNode) && offset >= blockNode.CloseBraceRange.End.Byte {
+			continue
+		}
+
+		return n, true, true
+	}
+
+	return nil, false, false
+}
+
+func schemaConfig(cfg docs.Config, block *ast.IndexedNode) docs.Config {
+	for p := block.Parent; p != nil; p = p.Parent {
+		node, ok := p.Node.(*hclsyntax.Block)
+		if ok && node.Type == "unit" {
+			return docs.ConfigUnit
+		}
+	}
+
+	return cfg
+}
+
+func inComment(document string, offset int) bool {
+	tokens, diags := hclsyntax.LexConfig([]byte(document), "", hcl.InitialPos)
+	if diags.HasErrors() && len(tokens) == 0 {
+		return false
+	}
+
+	for _, token := range tokens {
+		if token.Type != hclsyntax.TokenComment {
+			continue
+		}
+
+		if token.Range.Start.Byte <= offset && offset < token.Range.End.Byte {
+			return true
+		}
+
+		if offset == token.Range.End.Byte && openLineComment(token.Bytes) {
+			return true
+		}
+	}
+
+	return false
+}
+
+func onAttributeName(attr *hclsyntax.Attribute, offset int) bool {
+	return attr.NameRange.ContainsOffset(offset) || offset == attr.NameRange.End.Byte
+}
+
+func nodeCovering(indexed *ast.IndexedAST, document string, position protocol.Position) *ast.IndexedNode {
+	if indexed == nil {
+		return nil
+	}
+
+	offset := ast.ByteOffset(document, position)
+	line := int(position.Line) + 1
+	lastLine := strings.Count(document, "\n") + 1
+
+	if line > lastLine {
+		line = lastLine
+	}
+
+	var start *ast.IndexedNode
+
+	for l := line; l >= 1 && start == nil; l-- {
+		for _, node := range indexed.Index[l] {
+			if node.Range().Start.Byte <= offset {
+				start = node
+			}
+		}
+	}
+
+	for node := start; node != nil; node = node.Parent {
+		if covers(node, document, offset) {
+			return node
+		}
+	}
+
+	return nil
+}
+
+func covers(node *ast.IndexedNode, document string, offset int) bool {
+	rng := node.Range()
+	if rng.Start.Byte <= offset && offset < rng.End.Byte {
+		return true
+	}
+
+	if _, isBlock := node.Node.(*hclsyntax.Block); !isBlock {
+		return offset == rng.End.Byte
+	}
+
+	if offset != rng.End.Byte || rng.End.Byte == 0 || rng.End.Byte > len(document) {
+		return false
+	}
+
+	return document[rng.End.Byte-1] != '}'
+}
+
+func identifierRange(document string, position protocol.Position) protocol.Range {
+	offset := ast.ByteOffset(document, position)
+	tokens, diags := hclsyntax.LexConfig([]byte(document), "", hcl.InitialPos)
+
+	if diags.HasErrors() && len(tokens) == 0 {
+		return wordRange(document, position)
+	}
+
+	for _, token := range tokens {
+		if token.Type != hclsyntax.TokenIdent {
+			continue
+		}
+
+		if token.Range.Start.Byte <= offset && offset <= token.Range.End.Byte {
+			return protocol.Range{
+				Start: ast.FromHCLPos(document, token.Range.Start),
+				End:   ast.FromHCLPos(document, token.Range.End),
+			}
+		}
+	}
+
+	return wordRange(document, position)
+}
+
+func wordRange(document string, position protocol.Position) protocol.Range {
+	prefix, rng := text.GetCursorWordPrefix(document, position)
+	rest := strings.TrimPrefix(text.GetCursorWord(document, position), prefix)
+	rng.End.Character += uint32(len(utf16.Encode([]rune(rest))))
+
+	return rng
+}
+
+func memberCompletions(
+	d *docs.Docs,
+	cfg docs.Config,
+	block *ast.IndexedNode,
+	document, prefix string,
+	editRange protocol.Range,
+	position protocol.Position,
+) []protocol.CompletionItem {
+	completions := []protocol.CompletionItem{}
+	hclBlock := block.Node.(*hclsyntax.Block)
+	offset := ast.ByteOffset(document, position)
+	current, existing := currentAttribute(hclBlock, document, offset)
+	editingType := blockTypeAt(hclBlock, offset)
+	declared := map[string]struct{}{}
+
+	if hclBlock.Body != nil {
+		for name := range hclBlock.Body.Attributes {
+			declared[name] = struct{}{}
+		}
+	}
+
+	for _, item := range d.BlockMembers(cfg, hclBlock.Type) {
+		_, label, ok := strings.Cut(item.Name, ".")
+		if !ok || !strings.HasPrefix(label, prefix) {
+			continue
+		}
+
+		if _, ok := declared[label]; ok && label != current {
+			continue
+		}
+
+		if other, ok := exclusiveAttr[label]; ok {
+			if _, has := declared[other]; has {
+				continue
+			}
+		}
+
+		if existing && item.Kind != docs.KindAttribute {
+			continue
+		}
+
+		if editingType != "" && item.Kind != docs.KindBlock {
+			continue
+		}
+
+		closed := blockClosed(document, hclBlock)
+		sameLine := closed && hclBlock.TypeRange.Start.Line == hclBlock.CloseBraceRange.Start.Line
+
+		if sameLine && len(declared) > 0 && !existing && editingType == "" && item.Kind == docs.KindAttribute {
+			continue
+		}
+
+		if item.Kind == docs.KindBlock && sameLine {
+			continue
+		}
+
+		openLine := uint32(hclBlock.OpenBraceRange.Start.Line - 1)
+
+		if item.Kind == docs.KindBlock && position.Line == openLine {
+			continue
+		}
+
+		if item.Kind == docs.KindBlock && closed && position.Line == uint32(hclBlock.CloseBraceRange.Start.Line-1) {
+			continue
+		}
+
+		if item.Kind == docs.KindBlock && editingType != "" {
+			hasLabel := labeledBlock(childBlock(hclBlock, editingType))
+			if hasLabel != blockNeedsLabel(label) {
+				continue
+			}
+		}
+
+		if item.Kind == docs.KindBlock && singletonBlock(label) && label != editingType && hasBlock(hclBlock, label) {
+			continue
+		}
+
+		kind := protocol.CompletionItemKindField
+		snippet := label + " = ${1}"
+		format := protocol.InsertTextFormatSnippet
+
+		if item.Kind == docs.KindBlock {
+			kind = protocol.CompletionItemKindClass
+			snippet = label + " {\n\t${1}\n}"
+
+			if blockNeedsLabel(label) {
+				snippet = label + " \"${1}\" {\n\t${2}\n}"
+			}
+		}
+
+		if existing || editingType != "" {
+			format = protocol.InsertTextFormatPlainText
+			snippet = label
+		}
+
+		needsBreak := !existing && editingType == "" && item.Kind == docs.KindAttribute
+
+		if needsBreak && attributeNeedsBreak(hclBlock, document, position) {
+			snippet = "\n\t" + snippet
+
+			if onCloseLine(hclBlock, position) {
+				snippet += "\n"
+			}
+		}
+
+		if !needsBreak && !existing && editingType == "" && afterNestedClose(document, offset) {
+			snippet = "\n" + snippet
+		}
+
+		completion := protocol.CompletionItem{
+			Label:            label,
+			Kind:             kind,
+			InsertTextFormat: format,
+			TextEdit:         &protocol.TextEdit{Range: editRange, NewText: snippet},
+		}
+
+		if blurb, ok := d.Blurb(cfg, item.Kind, item.Name); ok {
+			completion.Documentation = &protocol.MarkupContent{Kind: protocol.MarkupKindMarkdown, Value: blurb}
+		}
+
+		completions = append(completions, completion)
+	}
+
+	return completions
+}
+
+var exclusiveAttr = map[string]string{
+	"count":    "for_each",
+	"for_each": "count",
+}
+
+func blockTypeAt(block *hclsyntax.Block, offset int) string {
+	if block.Body == nil {
+		return ""
+	}
+
+	for _, child := range block.Body.Blocks {
+		if child.TypeRange.ContainsOffset(offset) || offset == child.TypeRange.End.Byte {
+			return child.Type
+		}
+	}
+
+	return ""
+}
+
+func hasBlock(block *hclsyntax.Block, name string) bool {
+	if block.Body == nil {
+		return false
+	}
+
+	for _, child := range block.Body.Blocks {
+		if child.Type == name {
+			return true
+		}
+	}
+
+	return false
+}
+
+func singletonBlock(name string) bool {
+	return name == "expansion" || name == "mock_strategy" || name == "autoinclude"
+}
+
+func onceBlock(name string) bool {
+	switch name {
+	case "catalog", "dependencies", "engine", "errors", "exclude", "outputs", "remote_state", "terraform":
+		return true
+	default:
+		return singletonBlock(name)
+	}
+}
+
+func blockClosed(document string, block *hclsyntax.Block) bool {
+	start := block.CloseBraceRange.Start.Byte
+	end := block.CloseBraceRange.End.Byte
+
+	if start < 0 || end <= start || end > len(document) {
+		return false
+	}
+
+	return document[start:end] == "}"
+}
+
+func braceLine(block *hclsyntax.Block, document string, position protocol.Position) bool {
+	if position.Line == uint32(block.OpenBraceRange.Start.Line-1) {
+		return true
+	}
+
+	if !blockClosed(document, block) {
+		return false
+	}
+
+	return position.Line == uint32(block.CloseBraceRange.Start.Line-1)
+}
+
+func attributeNeedsBreak(block *hclsyntax.Block, document string, position protocol.Position) bool {
+	if !blockClosed(document, block) {
+		return false
+	}
+
+	if block.OpenBraceRange.Start.Line == block.CloseBraceRange.Start.Line {
+		return false
+	}
+
+	return braceLine(block, document, position)
+}
+
+func openLineComment(raw []byte) bool {
+	if bytes.Contains(raw, []byte("\n")) {
+		return false
+	}
+
+	return bytes.HasPrefix(raw, []byte("//")) || bytes.HasPrefix(raw, []byte("#"))
+}
+
+func childBlock(block *hclsyntax.Block, name string) *hclsyntax.Block {
+	if block.Body == nil {
+		return nil
+	}
+
+	for _, child := range block.Body.Blocks {
+		if child.Type == name {
+			return child
+		}
+	}
+
+	return nil
+}
+
+func labeledBlock(block *hclsyntax.Block) bool {
+	return block != nil && len(block.LabelRanges) > 0
+}
+
+func catalogCompletions(
+	d *docs.Docs,
+	cfg docs.Config,
+	block *hclsyntax.Block,
+	document string,
+	list []candidate,
+	prefix string,
+	position protocol.Position,
+) []protocol.CompletionItem {
+	completions := []protocol.CompletionItem{}
+	edit := identifierRange(document, position)
+	offset := ast.ByteOffset(document, position)
+	current, existing := currentAttribute(block, document, offset)
+	editingType := blockTypeAt(block, offset)
+	declared := map[string]struct{}{}
+	blocks := map[string]struct{}{}
+
+	if block.Body != nil {
+		for name := range block.Body.Attributes {
+			declared[name] = struct{}{}
+		}
+
+		for _, child := range block.Body.Blocks {
+			blocks[child.Type] = struct{}{}
+		}
+	}
+
+	for _, candidate := range list {
+		if !strings.HasPrefix(candidate.label, prefix) {
+			continue
+		}
+
+		if _, ok := declared[candidate.label]; ok && candidate.label != current {
+			continue
+		}
+
+		if existing && candidate.kind != docs.KindAttribute && !blockAttributeForm(candidate.label) {
+			continue
+		}
+
+		if editingType != "" && candidate.kind != docs.KindBlock {
+			continue
+		}
+
+		if editingType != "" && labeledBlock(childBlock(block, editingType)) != blockNeedsLabel(candidate.label) {
+			continue
+		}
+
+		if candidate.kind == docs.KindBlock && onceBlock(candidate.label) && candidate.label != editingType {
+			if _, ok := blocks[candidate.label]; ok {
+				continue
+			}
+		}
+
+		item := completionItem(d, cfg, candidate, position)
+		textEdit := item.TextEdit.(*protocol.TextEdit)
+		textEdit.Range = edit
+
+		if existing || editingType != "" {
+			item.InsertTextFormat = protocol.InsertTextFormatPlainText
+			textEdit.NewText = candidate.label
+
+			completions = append(completions, item)
+
+			continue
+		}
+
+		text := candidate.snippet
+
+		if candidate.label == generateBlock {
+			text = strings.Replace(text, `"provider"`, `"${1:`+freeGenerateLabel(block)+`}"`, 1)
+		}
+
+		if candidate.kind == docs.KindBlock && braceLine(block, document, position) {
+			text = "\n\t" + text + "\n"
+		}
+
+		if candidate.kind == docs.KindAttribute && attributeNeedsBreak(block, document, position) {
+			text = "\n\t" + text
+
+			if onCloseLine(block, position) {
+				text += "\n"
+			}
+		}
+
+		textEdit.NewText = text
+
+		completions = append(completions, item)
+	}
+
+	return completions
+}
+
+func autoincludeCatalog(cfg docs.Config) []candidate {
+	if cfg == docs.ConfigStack {
+		return []candidate{
+			{label: "unit", kind: docs.KindBlock, snippet: stackCandidates[0].snippet},
+			{label: "stack", kind: docs.KindBlock, snippet: stackCandidates[1].snippet},
+		}
+	}
+
+	var out []candidate
+
+	seen := map[string]struct{}{}
+
+	for _, candidate := range unitCandidates {
+		if candidate.label == "locals" || candidate.label == "values" {
+			continue
+		}
+
+		out = append(out, candidate)
+		seen[candidate.label] = struct{}{}
+	}
+
+	for _, label := range []string{"catalog", "errors", "outputs", "variables"} {
+		if _, ok := seen[label]; ok {
+			continue
+		}
+
+		out = append(out, candidate{
+			label:   label,
+			kind:    docs.KindBlock,
+			snippet: label + " {\n\t${1}\n}",
+		})
+	}
+
+	return out
+}
+
+func currentAttribute(block *hclsyntax.Block, document string, offset int) (string, bool) {
+	if block.Body == nil {
+		return "", false
+	}
+
+	for name, attr := range block.Body.Attributes {
+		if !onAttributeName(attr, offset) {
+			continue
+		}
+
+		start := attr.NameRange.End.Byte
+		end := attr.Range().End.Byte
+
+		if start > end || end > len(document) {
+			return name, false
+		}
+
+		return name, strings.Contains(document[start:end], "=")
+	}
+
+	return "", false
+}
+
+func blockNeedsLabel(name string) bool {
+	switch name {
+	case "after_hook", "before_hook", "dependency", "error_hook", "extra_arguments", "feature":
+		return true
+	case generateBlock, "ignore", "include", "output", "retry", "stack", "unit", "value":
+		return true
+	default:
+		return false
+	}
+}
+
+func blockAttributeForm(name string) bool {
+	return name == "remote_state" || name == generateBlock
+}
+
+func onCloseLine(block *hclsyntax.Block, position protocol.Position) bool {
+	if block.CloseBraceRange.Start.Line <= 0 {
+		return false
+	}
+
+	return position.Line == uint32(block.CloseBraceRange.Start.Line-1)
+}
+
+func afterNestedClose(document string, offset int) bool {
+	return offset > 0 && offset <= len(document) && document[offset-1] == '}'
+}
+
+func freeGenerateLabel(block *hclsyntax.Block) string {
+	used := map[string]struct{}{}
+
+	if block.Body != nil {
+		for _, child := range block.Body.Blocks {
+			if child.Type != generateBlock || len(child.Labels) == 0 {
+				continue
+			}
+
+			used[child.Labels[0]] = struct{}{}
+		}
+	}
+
+	for _, label := range []string{"providers", "provider", "backend"} {
+		if _, ok := used[label]; !ok {
+			return label
+		}
+	}
+
+	return "providers2"
 }

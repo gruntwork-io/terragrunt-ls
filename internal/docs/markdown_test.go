@@ -39,6 +39,103 @@ func TestParseIndexEmpty(t *testing.T) {
 	require.ErrorIs(t, err, docs.ErrEmptyIndex)
 }
 
+func TestParseListing(t *testing.T) {
+	t.Parallel()
+
+	page := "## Unit blocks\n\n" +
+		"[dependency](/reference/hcl/blocks/dependency/)Reads outputs.\n\n" +
+		"## Stack blocks\n\n" +
+		"[unit](/reference/hcl/blocks/unit/)Defines a unit.\n\n" +
+		"## Terragrunt functions\n\n" +
+		"[from_slash](/reference/hcl/functions/from_slash/)Replaces slashes.\n\n" +
+		"## Other\n\n" +
+		"[nope](/reference/hcl/blocks/nope/)Skipped.\n"
+
+	parsed, err := docs.ParseListing([]byte(page))
+	require.NoError(t, err)
+	assert.Equal(t, []docs.Item{
+		{Kind: docs.KindBlock, Name: "dependency", Description: "Reads outputs."},
+		{Kind: docs.KindFunction, Name: "from_slash", Description: "Replaces slashes."},
+	}, parsed[docs.ConfigUnit])
+	assert.Equal(t, []docs.Item{
+		{Kind: docs.KindBlock, Name: "unit", Description: "Defines a unit."},
+		{Kind: docs.KindFunction, Name: "from_slash", Description: "Replaces slashes."},
+	}, parsed[docs.ConfigStack])
+
+	_, err = docs.ParseListing([]byte("# Blocks\n\nNo items.\n"))
+	require.ErrorIs(t, err, docs.ErrEmptyIndex)
+}
+
+func TestParseBlockMembersNested(t *testing.T) {
+	t.Parallel()
+
+	page := "## Blocks\n\n" +
+		"### `value`\n\n" +
+		"Declares one value.\n\n" +
+		"Attributes:\n\n" +
+		"- `type` (`type`, optional): The type of the value.\n\n" +
+		"### `validation`\n\n" +
+		"Goes inside a `value` block and rejects a value.\n\n" +
+		"Attributes:\n\n" +
+		"- `condition` (`bool`, required): Returns true for a valid value.\n"
+
+	items, err := docs.ParseBlockMembers("values", []byte(page))
+	require.NoError(t, err)
+	assert.Equal(t, []docs.Item{
+		{Kind: docs.KindBlock, Name: "values.value", Description: "Declares one value."},
+		{Kind: docs.KindAttribute, Name: "value.type", Description: "The type of the value."},
+		{Kind: docs.KindBlock, Name: "value.validation", Description: "Goes inside a `value` block and rejects a value."},
+		{Kind: docs.KindAttribute, Name: "validation.condition", Description: "Returns true for a valid value."},
+	}, items)
+}
+
+func TestParseBlockMembers(t *testing.T) {
+	t.Parallel()
+
+	items, err := docs.ParseBlockMembers("dependency", []byte(testBlockPage))
+	require.NoError(t, err)
+	assert.Equal(t, []docs.Item{
+		{
+			Kind:        docs.KindAttribute,
+			Name:        "dependency.config_path",
+			Description: "The directory of the unit to read.\n- **Type:** `string`",
+		},
+		{
+			Kind:        docs.KindBlock,
+			Name:        "dependency.expansion",
+			Description: "Repeats the block once per element.",
+		},
+	}, items)
+
+	none, err := docs.ParseBlockMembers("locals", []byte("# locals\n\n## Usage\n\n```\n### `not_an_item`\n```\n"))
+	require.NoError(t, err)
+	assert.Empty(t, none)
+
+	invalid, err := docs.ParseBlockMembers("Dependency", []byte(testBlockPage))
+	require.NoError(t, err)
+	assert.Empty(t, invalid)
+}
+
+func TestParseBlockMembersTooMany(t *testing.T) {
+	t.Parallel()
+
+	page := "## Attributes\n" + strings.Repeat("### `config_path`\n\nThe directory.\n\n", docs.MaxIndexItems+1)
+	_, err := docs.ParseBlockMembers("dependency", []byte(page))
+	require.ErrorIs(t, err, docs.ErrTooManyItems)
+}
+
+const testBlockPage = "# dependency\n\n" +
+	"## Usage\n\n" +
+	"```hcl\n### `skipped`\n```\n\n" +
+	"## Attributes\n\n" +
+	"### `config_path`\n\n" +
+	"The directory of the unit to read.\n\n" +
+	"- **Type:** `string`\n\n" +
+	"```hcl\nconfig_path = \"../vpc\"\n```\n\n" +
+	"## Blocks\n\n" +
+	"### `expansion`\n\n" +
+	"Repeats the block once per element.\n"
+
 func TestParseIndexTooManyItems(t *testing.T) {
 	t.Parallel()
 
@@ -296,6 +393,17 @@ func TestSnapshotFS(t *testing.T) {
 
 	for _, name := range names {
 		_, ok := d.Lookup(docs.ConfigUnit, docs.KindVariable, name)
+		assert.True(t, ok, name)
+	}
+
+	_, ok := d.Lookup(docs.ConfigUnit, docs.KindAttribute, "dependency.config_path")
+	assert.True(t, ok)
+
+	for _, name := range []string{"from_slash", "to_slash"} {
+		_, ok := d.Lookup(docs.ConfigUnit, docs.KindFunction, name)
+		assert.True(t, ok, name)
+
+		_, ok = d.Lookup(docs.ConfigStack, docs.KindFunction, name)
 		assert.True(t, ok, name)
 	}
 }
