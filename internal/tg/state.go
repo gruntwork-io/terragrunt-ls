@@ -3,6 +3,7 @@ package tg
 import (
 	"context"
 	"errors"
+	"os"
 	"path/filepath"
 	"slices"
 	"strings"
@@ -21,7 +22,9 @@ import (
 	"unicode/utf16"
 
 	"github.com/gruntwork-io/terragrunt/pkg/config"
+	"github.com/gruntwork-io/terragrunt/pkg/config/hclparse"
 	"github.com/gruntwork-io/terragrunt/pkg/venv"
+	"github.com/hashicorp/hcl/v2/hclsyntax"
 	"github.com/hashicorp/hcl/v2/hclwrite"
 	"github.com/zclconf/go-cty/cty"
 	"go.lsp.dev/protocol"
@@ -163,13 +166,13 @@ func (s *State) applyDocument(
 			}
 		}
 
-		s.recordIncludes(filename, cfg, parseErr)
+		s.recordIncludes(ctx, l, v, p, filename, indexedAST, cfg, parseErr)
 
 		st.Cfg = cfg
 		st.CfgAsCty = cfgAsCty
 		diags = unitDiags
 
-		if fileType == store.FileTypeShared && included && !valuesBlockReported(parseErr, filename) {
+		if included && !valuesBlockReported(parseErr, filename) {
 			inInclude := config.ValuesBlockInIncludeError{ConfigPath: filename}
 			diags = append(diags, valuesBlockDiagnostics(indexedAST, inInclude)...)
 		}
@@ -590,19 +593,164 @@ func includePaths(filename string, cfg *config.TerragruntConfig) []string {
 	return paths
 }
 
-func (s *State) recordIncludes(filename string, cfg *config.TerragruntConfig, err error) {
+func (s *State) recordIncludes(
+	ctx context.Context,
+	l logger.Logger,
+	v *venv.Venv,
+	p venv.Policy,
+	filename string,
+	indexed *ast.IndexedAST,
+	cfg *config.TerragruntConfig,
+	err error,
+) {
 	var paths []string
 	if cfg != nil {
 		paths = includePaths(filename, cfg)
 	}
 
-	if path := includedValuesPath(filename, err); path != "" && !slices.Contains(paths, path) {
-		paths = append(paths, path)
+	if hasValuesIncludeErr(err) {
+		for _, path := range includePathsFromSource(ctx, l, v, p, filename, indexed) {
+			paths = addIncludePath(paths, filename, path)
+		}
+
+		paths = addIncludePath(paths, filename, siblingAutoInclude(l, v, filename))
 	}
+
+	paths = addIncludePath(paths, filename, includedValuesPath(filename, err))
 
 	if cfg != nil || len(paths) > 0 {
 		s.includes[filename] = paths
 	}
+}
+
+// addIncludePath appends path when it names a file other than filename and paths does not already contain it.
+func addIncludePath(paths []string, filename, path string) []string {
+	if path == "" {
+		return paths
+	}
+
+	path = filepath.Clean(uri.File(path).FsPath())
+	if path == filepath.Clean(filename) || slices.Contains(paths, path) {
+		return paths
+	}
+
+	return append(paths, path)
+}
+
+// includePathsFromSource returns the files the include blocks of indexed name.
+func includePathsFromSource(
+	ctx context.Context,
+	l logger.Logger,
+	v *venv.Venv,
+	p venv.Policy,
+	filename string,
+	indexed *ast.IndexedAST,
+) []string {
+	if indexed == nil || indexed.HCLFile == nil {
+		return nil
+	}
+
+	body, ok := indexed.HCLFile.Body.(*hclsyntax.Body)
+	if !ok {
+		return nil
+	}
+
+	parseCtx, pctx, diags, err := newParsingContext(ctx, filename, string(indexed.HCLFile.Bytes))
+	if err != nil {
+		l.Debug("Include paths were not evaluated", "error", err)
+
+		return nil
+	}
+
+	if diags.HasErrors() {
+		l.Debug("Include path parse reported diagnostics", "count", len(*diags))
+	}
+
+	limited, _ := restrict(v, p)
+	store := new(config.Store)
+	tgLogger := newTGLogger(l)
+
+	file, err := pctx.NewParser(tgLogger, limited).ParseFromBytes(indexed.HCLFile.Bytes, filename)
+	if err != nil {
+		l.Debug("Include paths were not evaluated", "error", err)
+
+		return nil
+	}
+
+	pathValue, pathErr := config.PathVariable(parseCtx, tgLogger, limited, store, pctx, file, nil)
+	if pathErr != nil {
+		l.Debug("Include paths were not evaluated", "error", pathErr)
+
+		return nil
+	}
+
+	if pathValue != nil {
+		pctx.Path = pathValue
+	}
+
+	evalCtx, err := config.CreateTerragruntEvalContext(
+		parseCtx,
+		tgLogger,
+		limited,
+		store,
+		pctx,
+		filename,
+		hclparse.AnyFunctionCalls(),
+		nil,
+	)
+	if err != nil {
+		l.Debug("Include paths were not evaluated", "error", err)
+
+		return nil
+	}
+
+	var paths []string
+
+	for _, block := range body.Blocks {
+		if block.Type != "include" {
+			continue
+		}
+
+		attr, found := block.Body.Attributes["path"]
+		if !found {
+			continue
+		}
+
+		value, diags := attr.Expr.Value(evalCtx)
+		if diags.HasErrors() || !value.Type().Equals(cty.String) || !value.IsWhollyKnown() {
+			continue
+		}
+
+		path := value.AsString()
+		if !filepath.IsAbs(path) {
+			path = filepath.Join(filepath.Dir(filename), path)
+		}
+
+		paths = addIncludePath(paths, filename, uri.File(path).FsPath())
+	}
+
+	return paths
+}
+
+// siblingAutoInclude returns the terragrunt.autoinclude.hcl file beside filename when that file exists.
+func siblingAutoInclude(l logger.Logger, v *venv.Venv, filename string) string {
+	path := filepath.Join(filepath.Dir(filename), "terragrunt.autoinclude.hcl")
+
+	if _, err := v.FS.Stat(path); err != nil {
+		if !os.IsNotExist(err) {
+			l.Debug("Autoinclude file was not read", "error", err)
+		}
+
+		return ""
+	}
+
+	return uri.File(path).FsPath()
+}
+
+func hasValuesIncludeErr(err error) bool {
+	var inInclude config.ValuesBlockInIncludeError
+
+	return errors.As(err, &inInclude)
 }
 
 func valuesBlockReported(err error, filename string) bool {
