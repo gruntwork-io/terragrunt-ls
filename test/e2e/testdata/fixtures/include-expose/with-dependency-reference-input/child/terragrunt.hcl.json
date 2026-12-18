@@ -54,31 +54,31 @@
     {
       "at": "7:3",
       "definition": [
-        "include-expose/with-dependency-reference-input/dep:1:1-1:1"
+        "include-expose/with-dependency-reference-input/dep/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:17",
       "definition": [
-        "include-expose/with-dependency-reference-input/dep:1:1-1:1"
+        "include-expose/with-dependency-reference-input/dep/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:25",
       "definition": [
-        "include-expose/with-dependency-reference-input/dep:1:1-1:1"
+        "include-expose/with-dependency-reference-input/dep/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:30",
       "definition": [
-        "include-expose/with-dependency-reference-input/dep:1:1-1:1"
+        "include-expose/with-dependency-reference-input/dep/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "7:37",
       "definition": [
-        "include-expose/with-dependency-reference-input/dep:1:1-1:1"
+        "include-expose/with-dependency-reference-input/dep/terragrunt.hcl:1:1-1:1"
       ]
     },
     {

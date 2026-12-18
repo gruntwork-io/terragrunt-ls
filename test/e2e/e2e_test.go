@@ -62,18 +62,7 @@ var slowToPublish = map[string]struct{}{
 // knownIssues are server bugs that the sweep finds, by fixture path, with the
 // error each one causes. A listed fixture must still fail with only that error,
 // so fixing a bug fails the test until its entries go.
-var knownIssues = map[string]error{
-	// Go to definition on a dependency's config_path returns the dependency's
-	// directory, which editors cannot open as a location.
-	"include-expose/with-dependency-reference-input/child/terragrunt.hcl": e2e.ErrNotFile,
-	"include-multiple/expose/child/terragrunt.hcl":                        e2e.ErrNotFile,
-	"multiinclude-dependency/depa.hcl":                                    e2e.ErrNotFile,
-	"multiinclude-dependency/depb.hcl":                                    e2e.ErrNotFile,
-	"multiinclude-dependency/depc.hcl":                                    e2e.ErrNotFile,
-	"read-config/iam_roles_multiple_modules/terragrunt.hcl":               e2e.ErrNotFile,
-	"regressions/exclude-dependency/amazing-app/k8s/terragrunt.hcl":       e2e.ErrNotFile,
-	"regressions/exclude-dependency/testapp/k8s/terragrunt.hcl":           e2e.ErrNotFile,
-}
+var knownIssues = map[string]error{}
 
 // updating is set once an editor's test has claimed the goldens for -update.
 // Two editors that both wrote them would leave whichever finished last.

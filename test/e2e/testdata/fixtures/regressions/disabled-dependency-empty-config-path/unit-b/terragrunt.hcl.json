@@ -76,18 +76,6 @@
       ]
     },
     {
-      "at": "17:3",
-      "definition": [
-        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
-      "at": "17:17",
-      "definition": [
-        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
-      ]
-    },
-    {
       "rename": {
         "range": "17:27-17:38",
         "edits": [
@@ -97,9 +85,6 @@
       },
       "at": "17:21",
       "hover": "```hcl\nunit_a_path = \"\"\n```",
-      "definition": [
-        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
-      ],
       "references": [
         "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14",
         "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38"
@@ -115,9 +100,6 @@
       },
       "at": "17:27",
       "hover": "```hcl\nunit_a_path = \"\"\n```",
-      "definition": [
-        "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:1:1-1:1"
-      ],
       "references": [
         "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:13:3-13:14",
         "regressions/disabled-dependency-empty-config-path/unit-b/terragrunt.hcl:17:27-17:38"

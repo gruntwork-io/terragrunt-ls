@@ -43,20 +43,20 @@
     {
       "at": "10:3",
       "definition": [
-        "regressions/exclude-dependency/clusters/eks:1:1-1:1"
+        "regressions/exclude-dependency/clusters/eks/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "10:20",
       "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)",
       "definition": [
-        "regressions/exclude-dependency/clusters/eks:1:1-1:1"
+        "regressions/exclude-dependency/clusters/eks/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "10:41",
       "definition": [
-        "regressions/exclude-dependency/clusters/eks:1:1-1:1"
+        "regressions/exclude-dependency/clusters/eks/terragrunt.hcl:1:1-1:1"
       ]
     },
     {

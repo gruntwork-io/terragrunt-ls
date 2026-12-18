@@ -13,20 +13,20 @@
     {
       "at": "2:3",
       "definition": [
-        "multiinclude-dependency/depc:1:1-1:1"
+        "multiinclude-dependency/depc/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "2:20",
       "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)",
       "definition": [
-        "multiinclude-dependency/depc:1:1-1:1"
+        "multiinclude-dependency/depc/terragrunt.hcl:1:1-1:1"
       ]
     },
     {
       "at": "2:48",
       "definition": [
-        "multiinclude-dependency/depc:1:1-1:1"
+        "multiinclude-dependency/depc/terragrunt.hcl:1:1-1:1"
       ]
     }
   ],
