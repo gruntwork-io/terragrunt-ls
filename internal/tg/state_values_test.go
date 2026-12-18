@@ -539,7 +539,7 @@ func TestState_ValuesBlock_IncludePathRunCmdDenied(t *testing.T) {
 	rootURI := uri.File(filepath.Join(rootDir, "root.hcl"))
 	marker := filepath.Join(rootDir, "ran")
 	unit := `include "env" {
-  path = run_cmd("--", "touch", "` + marker + `")
+  path = run_cmd("--", "touch", "` + filepath.ToSlash(marker) + `")
 }
 
 include "root" {
