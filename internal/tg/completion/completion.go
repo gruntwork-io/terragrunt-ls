@@ -4,6 +4,7 @@ package completion
 import (
 	"bytes"
 	"slices"
+	"strconv"
 	"strings"
 	"terragrunt-ls/internal/ast"
 	"terragrunt-ls/internal/docs"
@@ -736,7 +737,7 @@ func memberCompletions(
 			}
 		}
 
-		if !needsBreak && !existing && editingType == "" && afterNestedClose(document, offset) {
+		if !existing && editingType == "" && afterNestedClose(document, offset) && !strings.HasPrefix(snippet, "\n") {
 			snippet = "\n" + snippet
 		}
 
@@ -747,8 +748,9 @@ func memberCompletions(
 			TextEdit:         &protocol.TextEdit{Range: editRange, NewText: snippet},
 		}
 
-		if blurb, ok := d.Blurb(cfg, item.Kind, item.Name); ok {
-			completion.Documentation = &protocol.MarkupContent{Kind: protocol.MarkupKindMarkdown, Value: blurb}
+		completion.Documentation = &protocol.MarkupContent{
+			Kind:  protocol.MarkupKindMarkdown,
+			Value: d.ItemBlurb(item),
 		}
 
 		completions = append(completions, completion)
@@ -900,6 +902,13 @@ func catalogCompletions(
 			continue
 		}
 
+		closed := blockClosed(document, block)
+		sameLine := closed && block.OpenBraceRange.Start.Line == block.CloseBraceRange.Start.Line
+
+		if sameLine && len(declared) > 0 && !existing && editingType == "" && candidate.kind == docs.KindAttribute {
+			continue
+		}
+
 		if existing && candidate.kind != docs.KindAttribute && !blockAttributeForm(candidate.label) {
 			continue
 		}
@@ -934,11 +943,17 @@ func catalogCompletions(
 		text := candidate.snippet
 
 		if candidate.label == generateBlock {
-			text = strings.Replace(text, `"provider"`, `"${1:`+freeGenerateLabel(block)+`}"`, 1)
+			text = strings.Replace(text, `"provider"`, `"${5:`+freeGenerateLabel(block)+`}"`, 1)
 		}
 
-		if candidate.kind == docs.KindBlock && braceLine(block, document, position) {
+		onBrace := candidate.kind == docs.KindBlock && braceLine(block, document, position)
+
+		if onBrace {
 			text = "\n\t" + text + "\n"
+		}
+
+		if !onBrace && afterNestedClose(document, offset) {
+			text = "\n" + text
 		}
 
 		if candidate.kind == docs.KindAttribute && attributeNeedsBreak(block, document, position) {
@@ -1040,7 +1055,17 @@ func onCloseLine(block *hclsyntax.Block, position protocol.Position) bool {
 }
 
 func afterNestedClose(document string, offset int) bool {
-	return offset > 0 && offset <= len(document) && document[offset-1] == '}'
+	if offset <= 0 || offset > len(document) {
+		return false
+	}
+
+	i := offset - 1
+
+	for i >= 0 && (document[i] == ' ' || document[i] == '\t') {
+		i--
+	}
+
+	return i >= 0 && document[i] == '}'
 }
 
 func freeGenerateLabel(block *hclsyntax.Block) string {
@@ -1062,5 +1087,12 @@ func freeGenerateLabel(block *hclsyntax.Block) string {
 		}
 	}
 
-	return "providers2"
+	for n := 2; n <= 100; n++ {
+		label := "providers" + strconv.Itoa(n)
+		if _, ok := used[label]; !ok {
+			return label
+		}
+	}
+
+	return "providers101"
 }

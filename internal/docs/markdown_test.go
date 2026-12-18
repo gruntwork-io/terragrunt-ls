@@ -77,7 +77,9 @@ func TestParseBlockMembersNested(t *testing.T) {
 		"### `validation`\n\n" +
 		"Goes inside a `value` block and rejects a value.\n\n" +
 		"Attributes:\n\n" +
-		"- `condition` (`bool`, required): Returns true for a valid value.\n"
+		"- `condition` (`bool`, required): Returns true for a valid value.\n" +
+		"\n" +
+		"  It can't call `get_env()`.\n"
 
 	items, err := docs.ParseBlockMembers("values", []byte(page))
 	require.NoError(t, err)
@@ -85,7 +87,11 @@ func TestParseBlockMembersNested(t *testing.T) {
 		{Kind: docs.KindBlock, Name: "values.value", Description: "Declares one value."},
 		{Kind: docs.KindAttribute, Name: "value.type", Description: "The type of the value."},
 		{Kind: docs.KindBlock, Name: "value.validation", Description: "Goes inside a `value` block and rejects a value."},
-		{Kind: docs.KindAttribute, Name: "validation.condition", Description: "Returns true for a valid value."},
+		{
+			Kind:        docs.KindAttribute,
+			Name:        "validation.condition",
+			Description: "Returns true for a valid value.\nIt can't call `get_env()`.",
+		},
 	}, items)
 }
 

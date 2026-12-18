@@ -84,15 +84,18 @@ func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, stri
 			}
 		case *hclsyntax.Attribute:
 			if node.NameRange.ContainsOffset(offset) {
-				if node.Name == "remote_state" || node.Name == "generate" {
+				parent, hasParent := parentBlockType(n)
+				alias := node.Name == "remote_state" || node.Name == "generate"
+
+				if alias && (!hasParent || parent == "autoinclude") {
 					return docs.KindBlock, node.Name, true
 				}
 
-				if parent, ok := parentBlockType(n); ok && parent == "autoinclude" {
+				if hasParent && parent == "autoinclude" {
 					return docs.KindAttribute, node.Name, true
 				}
 
-				if parent, ok := parentBlockType(n); ok {
+				if hasParent {
 					return docs.KindAttribute, parent + "." + node.Name, true
 				}
 

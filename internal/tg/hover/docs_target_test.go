@@ -26,6 +26,12 @@ inputs = {
 locals {
   inputs = "not the attribute"
 }
+
+remote_state {
+  generate = {}
+}
+
+generate = {}
 `
 
 	tc := []struct {
@@ -70,6 +76,20 @@ locals {
 			position: protocol.Position{Line: 9, Character: 3},
 			kind:     docs.KindAttribute,
 			target:   "locals.inputs",
+			found:    true,
+		},
+		{
+			name:     "attribute named generate",
+			position: protocol.Position{Line: 13, Character: 4},
+			kind:     docs.KindAttribute,
+			target:   "remote_state.generate",
+			found:    true,
+		},
+		{
+			name:     "top-level generate attribute",
+			position: protocol.Position{Line: 16, Character: 0},
+			kind:     docs.KindBlock,
+			target:   "generate",
 			found:    true,
 		},
 	}

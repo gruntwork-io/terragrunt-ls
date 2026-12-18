@@ -324,6 +324,11 @@ func (d *Docs) Blurb(cfg Config, kind Kind, name string) (string, bool) {
 	return d.blurb(item), true
 }
 
+// ItemBlurb returns the Markdown description of item and the link to its page.
+func (d *Docs) ItemBlurb(item Item) string {
+	return d.blurb(item)
+}
+
 // Hover returns the Markdown docs of the item of kind with name when the item is valid in cfg.
 func (d *Docs) Hover(ctx context.Context, cfg Config, kind Kind, name string) (string, bool) {
 	if text, ok := d.hoverItem(ctx, cfg, kind, name); ok {

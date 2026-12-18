@@ -496,14 +496,21 @@ func listedAttributes(lines []string) []listedAttribute {
 		}
 
 		m := listedAttr.FindStringSubmatch(line)
-		if m == nil {
+		if m != nil {
+			attrs = append(attrs, listedAttribute{
+				name: m[1],
+				desc: asciiDocs(markdownEscape.ReplaceAllString(m[2], "$1")),
+			})
+
 			continue
 		}
 
-		attrs = append(attrs, listedAttribute{
-			name: m[1],
-			desc: asciiDocs(markdownEscape.ReplaceAllString(m[2], "$1")),
-		})
+		if len(attrs) == 0 || line == "" {
+			continue
+		}
+
+		last := &attrs[len(attrs)-1]
+		last.desc += "\n" + asciiDocs(markdownEscape.ReplaceAllString(line, "$1"))
 	}
 
 	return attrs

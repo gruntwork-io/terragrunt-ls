@@ -893,3 +893,73 @@ func TestGetCompletionsValues(t *testing.T) {
 		})
 	}
 }
+
+func TestGetCompletionsAfterNestedBlock(t *testing.T) {
+	t.Parallel()
+
+	document := "dependency \"vpc\" {\n  expansion { count = 1 } \n}\n"
+	indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(document))
+	require.NoError(t, err)
+
+	st := &store.Store{AST: indexed, Document: document, FileType: store.FileTypeUnit}
+	position := protocol.Position{Line: 1, Character: uint32(len("  expansion { count = 1 } "))}
+	completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, position)
+	require.NotEmpty(t, completions)
+
+	for _, item := range completions {
+		edit, ok := item.TextEdit.(*protocol.TextEdit)
+		require.True(t, ok)
+		assert.True(t, strings.HasPrefix(edit.NewText, "\n"), item.Label)
+	}
+}
+
+func TestGetCompletionsOneLineAutoinclude(t *testing.T) {
+	t.Parallel()
+
+	document := "autoinclude { prevent_destroy = true }"
+	indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(document))
+	require.NoError(t, err)
+
+	st := &store.Store{AST: indexed, Document: document, FileType: store.FileTypeUnit}
+	position := protocol.Position{Line: 0, Character: uint32(len(document) - 1)}
+	completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, position)
+
+	for _, item := range completions {
+		assert.NotEqual(t, "download_dir", item.Label)
+	}
+}
+
+func TestGetCompletionsGenerateLabel(t *testing.T) {
+	t.Parallel()
+
+	document := "autoinclude {\n" +
+		"  generate \"providers\" {}\n" +
+		"  generate \"provider\" {}\n" +
+		"  generate \"backend\" {}\n" +
+		"  generate \"providers2\" {}\n" +
+		"  \n" +
+		"}\n"
+	indexed, err := ast.ParseHCLFile("terragrunt.hcl", []byte(document))
+	require.NoError(t, err)
+
+	st := &store.Store{AST: indexed, Document: document, FileType: store.FileTypeUnit}
+	position := protocol.Position{Line: 5, Character: 2}
+	completions := completion.GetCompletions(testutils.NewTestLogger(t), testutils.NewDocs(t), st, position)
+
+	var snippet string
+
+	for _, item := range completions {
+		if item.Label != "generate" {
+			continue
+		}
+
+		edit, ok := item.TextEdit.(*protocol.TextEdit)
+		require.True(t, ok)
+
+		snippet = edit.NewText
+	}
+
+	require.NotEmpty(t, snippet)
+	assert.Contains(t, snippet, "${5:providers3}")
+	assert.NotContains(t, snippet, "${1:providers3}")
+}
