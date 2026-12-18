@@ -14,6 +14,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The flag's value when no `--feature` flag or `TG_FEATURE` environment variable sets it. It's an expression, so it can call a function, e.g. `run_cmd` to ask an external feature flag service.\n- **Type:** `any`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/#default)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "default"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
     },
@@ -21,6 +31,16 @@
       "at": "5:2",
       "completion": [
         "feature"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The flag's value when no `--feature` flag or `TG_FEATURE` environment variable sets it. It's an expression, so it can call a function, e.g. `run_cmd` to ask an external feature flag service.\n- **Type:** `any`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/#default)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "default"
       ]
     },
     {
@@ -34,6 +54,16 @@
       ]
     },
     {
+      "at": "10:3",
+      "hover": "The flag's value when no `--feature` flag or `TG_FEATURE` environment variable sets it. It's an expression, so it can call a function, e.g. `run_cmd` to ask an external feature flag service.\n- **Type:** `any`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/#default)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "default"
+      ]
+    },
+    {
       "at": "13:1",
       "hover": "Configures the OpenTofu/Terraform backend that stores a unit's state.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/)"
     },
@@ -41,6 +71,26 @@
       "at": "13:2",
       "completion": [
         "remote_state"
+      ]
+    },
+    {
+      "at": "14:3",
+      "hover": "The [backend](https://opentofu.org/docs/language/settings/backends/configuration/#available-backends) to store state in, e.g. `s3`, `gcs`, or `azurerm`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#backend)"
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "backend"
+      ]
+    },
+    {
+      "at": "16:3",
+      "hover": "The backend's configuration. Terragrunt passes it to the OpenTofu/Terraform `backend` block, except for the keys Terragrunt uses to create the backend's storage. See [Backend config keys](https://docs.terragrunt.com/reference/hcl/blocks/remote_state#backend-config-keys).\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#config)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "config"
       ]
     },
     {

@@ -266,6 +266,38 @@
       ]
     },
     {
+      "at": "12:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "14:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
+    },
+    {
       "rename": {
         "range": "17:25-17:36",
         "edits": [

@@ -11,6 +11,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to get the engine, e.g. a GitHub repository, an HTTP(S) URL to a release archive, or a local absolute path.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },

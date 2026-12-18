@@ -13,6 +13,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Runs OpenTofu/Terraform in the unit's directory instead of a copy in `.terragrunt-cache`. Files a run creates stay in the unit's directory. Setting it with `source` or `--source` is an error.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#no_dot_terragrunt_cache)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "no_dot_terragrunt_cache"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
@@ -20,6 +30,16 @@
       "at": "5:2",
       "completion": [
         "generate"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -32,6 +52,28 @@
       "completion": [
         "path.download",
         "path.unit"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
       ]
     }
   ],

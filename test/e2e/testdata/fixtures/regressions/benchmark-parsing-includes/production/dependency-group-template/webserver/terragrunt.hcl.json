@@ -11,6 +11,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
       "at": "2:10",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
@@ -26,8 +36,15 @@
     },
     {
       "at": "6:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "regressions/benchmark-parsing-includes/production/environment.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -45,8 +62,15 @@
     },
     {
       "at": "7:3",
+      "hover": "Makes the included file's configuration readable as `include.<name>`, e.g. `include.root.locals.region` or `include.root.inputs`. It's not accepted in a `terragrunt.stack.hcl` file.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#expose)",
       "definition": [
         "regressions/benchmark-parsing-includes/production/environment.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "expose"
       ]
     },
     {
@@ -67,8 +91,15 @@
     },
     {
       "at": "11:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "regressions/benchmark-parsing-includes/production/dependency-group-template/app.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -86,8 +117,15 @@
     },
     {
       "at": "12:3",
+      "hover": "Makes the included file's configuration readable as `include.<name>`, e.g. `include.root.locals.region` or `include.root.inputs`. It's not accepted in a `terragrunt.stack.hcl` file.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#expose)",
       "definition": [
         "regressions/benchmark-parsing-includes/production/dependency-group-template/app.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "expose"
       ]
     },
     {
@@ -106,6 +144,16 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "16:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "source"
       ]
     },
     {

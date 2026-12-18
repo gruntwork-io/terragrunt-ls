@@ -3,6 +3,86 @@
     {
       "at": "1:1",
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "2:3",
+      "hover": "Treats a matching error as success. Terragrunt logs a warning with `message` and carries on.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "ignore"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "Regular expressions for the errors to ignore. A pattern that starts with `!` keeps a matching error from being ignored. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "ignorable_errors"
+      ]
+    },
+    {
+      "at": "6:5",
+      "hover": "The warning Terragrunt logs when it ignores an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "6:6",
+      "completion": [
+        "message"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "Values Terragrunt writes as JSON to `error-signals.json` in the unit's directory when it ignores an error. See [Error signals](https://docs.terragrunt.com/reference/hcl/blocks/errors#error-signals).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "signals"
+      ]
+    },
+    {
+      "at": "15:3",
+      "hover": "Treats a matching error as success. Terragrunt logs a warning with `message` and carries on.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "ignore"
+      ]
+    },
+    {
+      "at": "16:5",
+      "hover": "Regular expressions for the errors to ignore. A pattern that starts with `!` keeps a matching error from being ignored. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "16:6",
+      "completion": [
+        "ignorable_errors"
+      ]
+    },
+    {
+      "at": "19:5",
+      "hover": "The warning Terragrunt logs when it ignores an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "19:6",
+      "completion": [
+        "message"
+      ]
+    },
+    {
+      "at": "21:5",
+      "hover": "Values Terragrunt writes as JSON to `error-signals.json` in the unit's directory when it ignores an error. See [Error signals](https://docs.terragrunt.com/reference/hcl/blocks/errors#error-signals).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "21:6",
+      "completion": [
+        "signals"
+      ]
     }
   ],
   "formats": false

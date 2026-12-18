@@ -11,6 +11,57 @@
         "terraform_binary",
         "terraform_version_constraint"
       ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Runs a command when `tofu`/`terraform` fails with an error that matches one of `on_errors`. Error hooks run after the before and after hooks.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "The `tofu`/`terraform` commands whose errors trigger the hook. Use `init-from-module` to catch errors while Terragrunt downloads `source`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "The command to run and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Regular expressions matched against the error message, e.g. `[\".*\"]` for any error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "on_errors"
+      ]
     }
   ],
   "formats": false

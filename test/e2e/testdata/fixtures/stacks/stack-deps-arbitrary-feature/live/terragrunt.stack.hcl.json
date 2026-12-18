@@ -12,14 +12,61 @@
     },
     {
       "at": "5:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-arbitrary-feature/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "5:13",
       "definition": [
         "stacks/stack-deps-arbitrary-feature/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Declares a feature flag that the configuration reads as feature.<name>.value, with a default the --feature flag can override.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "feature"
+      ]
+    },
+    {
+      "at": "10:7",
+      "hover": "The flag's value when no `--feature` flag or `TG_FEATURE` environment variable sets it. It's an expression, so it can call a function, e.g. `run_cmd` to ask an external feature flag service.\n- **Type:** `any`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/#default)"
+    },
+    {
+      "at": "10:8",
+      "completion": [
+        "default"
       ]
     }
   ],

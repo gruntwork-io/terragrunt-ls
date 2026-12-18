@@ -9,6 +9,16 @@
       "completion": [
         "engine"
       ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Where to get the engine, e.g. a GitHub repository, an HTTP(S) URL to a release archive, or a local absolute path.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#source)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "source"
+      ]
     }
   ],
   "formats": true

@@ -15,8 +15,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -34,8 +41,15 @@
     },
     {
       "at": "3:3",
+      "hover": "Makes the included file's configuration readable as `include.<name>`, e.g. `include.root.locals.region` or `include.root.inputs`. It's not accepted in a `terragrunt.stack.hcl` file.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#expose)",
       "definition": [
         "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "expose"
       ]
     },
     {
@@ -46,8 +60,15 @@
     },
     {
       "at": "4:3",
+      "hover": "How to merge the included file into this one, `shallow`, `deep`, or `no_merge`. `no_merge` merges nothing, so with `expose = true` the unit only reads the file's values. See [Merge strategies](https://docs.terragrunt.com/reference/hcl/blocks/include#merge-strategies). It's not accepted in a `terragrunt.stack.hcl` file.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"shallow\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#merge_strategy)",
       "definition": [
         "exclude/exposed-include-missing-dependencies/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "merge_strategy"
       ]
     },
     {
@@ -64,6 +85,26 @@
       "at": "7:2",
       "completion": [
         "exclude"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "if"
+      ]
+    },
+    {
+      "at": "9:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "actions"
       ]
     }
   ],

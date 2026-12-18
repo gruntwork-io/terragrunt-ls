@@ -11,21 +11,96 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
       "at": "2:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "Describes the value for readers of the config.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "default",
+        "description"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "7:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "8:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "default",
+        "description"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "12:4",
       "completion": [
-        "values"
+        "value"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "default",
+        "description"
       ]
     },
     {

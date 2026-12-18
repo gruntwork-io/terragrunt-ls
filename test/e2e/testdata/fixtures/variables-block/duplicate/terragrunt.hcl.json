@@ -8,6 +8,20 @@
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
+      "at": "2:3",
+      "hover": "How Terragrunt passes the inputs. `env` sets `TF_VAR_` environment variables, as the `inputs` attribute does. `tfvar` writes a `terragrunt.auto.tfvars` file, and `json` writes a `terragrunt.auto.tfvars.json` file, in the directory where OpenTofu/Terraform runs.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"env\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#kind)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "kind"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
+    },
+    {
       "at": "3:4",
       "completion": [
         "inputs"
@@ -16,6 +30,20 @@
     {
       "at": "6:1",
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "7:3",
+      "hover": "How Terragrunt passes the inputs. `env` sets `TF_VAR_` environment variables, as the `inputs` attribute does. `tfvar` writes a `terragrunt.auto.tfvars` file, and `json` writes a `terragrunt.auto.tfvars.json` file, in the directory where OpenTofu/Terraform runs.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"env\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#kind)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "kind"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
     },
     {
       "at": "8:4",

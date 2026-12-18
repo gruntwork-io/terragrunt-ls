@@ -12,14 +12,31 @@
     },
     {
       "at": "2:3",
+      "hover": "Where to fetch the stack's `terragrunt.stack.hcl` file from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#source)",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "2:13",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/stacks/networking/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The directory to generate the stack in, relative to the parent stack's `.terragrunt-stack` directory. Each stack in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#path)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -34,14 +51,31 @@
     },
     {
       "at": "7:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "7:13",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -56,14 +90,31 @@
     },
     {
       "at": "12:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/strict/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "12:13",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/strict/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -78,14 +129,31 @@
     },
     {
       "at": "17:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/malformed/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "17:13",
       "definition": [
         "stacks/stack-deps-stack-mock-rustfs/units/malformed/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "path"
       ]
     }
   ],

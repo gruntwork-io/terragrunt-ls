@@ -11,8 +11,28 @@
       ]
     },
     {
+      "at": "2:2",
+      "hover": "Where to fetch the stack's `terragrunt.stack.hcl` file from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#source)"
+    },
+    {
+      "at": "2:3",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "2:14",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "3:2",
+      "hover": "The directory to generate the stack in, relative to the parent stack's `.terragrunt-stack` directory. Each stack in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#path)"
+    },
+    {
+      "at": "3:3",
+      "completion": [
+        "path"
+      ]
     }
   ],
   "formats": true

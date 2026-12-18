@@ -11,6 +11,16 @@
       ]
     },
     {
+      "at": "3:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
       "at": "3:10",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
@@ -22,6 +32,16 @@
       "at": "6:2",
       "completion": [
         "include"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "path"
       ]
     },
     {

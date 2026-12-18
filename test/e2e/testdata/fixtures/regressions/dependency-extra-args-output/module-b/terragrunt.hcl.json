@@ -13,6 +13,47 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "Environment variables to set when Terragrunt calls `tofu`/`terraform`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "env_vars"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "CLI arguments to pass.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "arguments"
+      ]
+    },
+    {
       "at": "11:1",
       "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
@@ -20,6 +61,40 @@
       "at": "11:2",
       "completion": [
         "dependency"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "14:3",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     }
   ],

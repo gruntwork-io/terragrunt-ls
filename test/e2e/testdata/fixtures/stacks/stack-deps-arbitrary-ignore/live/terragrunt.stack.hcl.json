@@ -12,14 +12,93 @@
     },
     {
       "at": "5:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-arbitrary-ignore/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "5:13",
       "definition": [
         "stacks/stack-deps-arbitrary-ignore/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "engine",
+        "errors",
+        "exclude"
+      ]
+    },
+    {
+      "at": "10:7",
+      "hover": "Treats a matching error as success. Terragrunt logs a warning with `message` and carries on.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "10:8",
+      "completion": [
+        "ignore"
+      ]
+    },
+    {
+      "at": "11:9",
+      "hover": "Regular expressions for the errors to ignore. A pattern that starts with `!` keeps a matching error from being ignored. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "11:10",
+      "completion": [
+        "ignorable_errors"
+      ]
+    },
+    {
+      "at": "12:9",
+      "hover": "The warning Terragrunt logs when it ignores an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "12:10",
+      "completion": [
+        "message"
+      ]
+    },
+    {
+      "at": "14:9",
+      "hover": "Values Terragrunt writes as JSON to `error-signals.json` in the unit's directory when it ignores an error. See [Error signals](https://docs.terragrunt.com/reference/hcl/blocks/errors#error-signals).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "14:10",
+      "completion": [
+        "signals"
       ]
     }
   ],

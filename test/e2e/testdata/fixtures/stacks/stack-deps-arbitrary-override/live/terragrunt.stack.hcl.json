@@ -12,14 +12,83 @@
     },
     {
       "at": "5:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-arbitrary-override/catalog/units/gen/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "5:13",
       "definition": [
         "stacks/stack-deps-arbitrary-override/catalog/units/gen/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "generate"
+      ]
+    },
+    {
+      "at": "10:7",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "10:8",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "11:7",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "11:8",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "12:7",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "12:8",
+      "completion": [
+        "comment_prefix",
+        "contents"
       ]
     }
   ],

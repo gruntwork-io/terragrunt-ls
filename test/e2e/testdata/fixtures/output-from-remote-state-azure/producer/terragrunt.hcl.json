@@ -22,8 +22,15 @@
     },
     {
       "at": "4:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "output-from-remote-state-azure/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "path"
       ]
     },
     {

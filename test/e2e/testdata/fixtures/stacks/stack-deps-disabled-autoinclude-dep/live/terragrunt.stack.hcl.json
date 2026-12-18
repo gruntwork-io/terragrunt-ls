@@ -12,14 +12,71 @@
     },
     {
       "at": "5:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-disabled-autoinclude-dep/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "5:13",
       "definition": [
         "stacks/stack-deps-disabled-autoinclude-dep/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "10:7",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "10:8",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "11:7",
+      "hover": "When `false`, Terragrunt ignores the block. The unit doesn't wait for the dependency in a run queue, and `dependency.<name>.outputs` doesn't exist.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `true`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#enabled)"
+    },
+    {
+      "at": "11:8",
+      "completion": [
+        "enabled"
       ]
     }
   ],

@@ -12,8 +12,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -31,8 +38,15 @@
     },
     {
       "at": "3:3",
+      "hover": "Makes the included file's configuration readable as `include.<name>`, e.g. `include.root.locals.region` or `include.root.inputs`. It's not accepted in a `terragrunt.stack.hcl` file.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#expose)",
       "definition": [
         "fileset-pattern/common.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "expose"
       ]
     },
     {

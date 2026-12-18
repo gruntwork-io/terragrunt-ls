@@ -3,6 +3,46 @@
     {
       "at": "1:1",
       "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)"
+    },
+    {
+      "at": "2:3",
+      "hover": "Declares one output of the unit. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/#output)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "output"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The value dependents read until the unit has a real one. It can use `local` values and functions. It cannot read a `dependency` output, because dependents read this block without resolving the unit's own dependencies. A dependency with `skip_outputs = true` reads the mock value too, for a command that may use the mock values.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/#output)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "mock_value"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Declares one output of the unit. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/#output)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "output"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "The value dependents read until the unit has a real one. It can use `local` values and functions. It cannot read a `dependency` output, because dependents read this block without resolving the unit's own dependencies. A dependency with `skip_outputs = true` reads the mock value too, for a command that may use the mock values.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/#output)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "mock_value"
+      ]
     }
   ],
   "formats": false

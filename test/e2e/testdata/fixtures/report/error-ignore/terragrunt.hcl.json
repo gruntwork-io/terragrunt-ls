@@ -13,8 +13,38 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "6:3",
+      "hover": "Treats a matching error as success. Terragrunt logs a warning with `message` and carries on.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "ignore"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "Regular expressions for the errors to ignore. A pattern that starts with `!` keeps a matching error from being ignored. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "ignorable_errors"
+      ]
     }
   ],
   "formats": false

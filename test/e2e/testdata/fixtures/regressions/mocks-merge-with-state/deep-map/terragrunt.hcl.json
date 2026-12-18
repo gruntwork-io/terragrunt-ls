@@ -12,14 +12,34 @@
     },
     {
       "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "regressions/mocks-merge-with-state/module/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
       "at": "2:18",
       "definition": [
         "regressions/mocks-merge-with-state/module/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "How `mock_outputs` fill in outputs the dependency doesn't have. `no_merge` uses the dependency's outputs as they are, and uses `mock_outputs` only when it has none. `shallow` adds a top-level output that only `mock_outputs` has. `deep_map_only` also adds the missing keys of map outputs. Lists don't merge.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"no_merge\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_merge_strategy_with_state)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     },
     {

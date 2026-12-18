@@ -11,21 +11,85 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
       "at": "2:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "default",
+        "description"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "7:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "8:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "11:4",
       "completion": [
-        "values"
+        "value"
+      ]
+    },
+    {
+      "at": "12:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "12:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "default",
+        "description"
       ]
     },
     {
@@ -38,6 +102,16 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "18:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -71,8 +145,15 @@
     },
     {
       "at": "22:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "values-block/dependency/net/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "22:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -95,6 +176,19 @@
       ]
     },
     {
+      "at": "23:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "23:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
       "at": "26:1",
       "hover": "Leaves the unit out of a run queue when a condition is true, for the commands you list.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/)"
     },
@@ -102,6 +196,16 @@
       "at": "26:2",
       "completion": [
         "exclude"
+      ]
+    },
+    {
+      "at": "27:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "27:4",
+      "completion": [
+        "if"
       ]
     },
     {
@@ -121,6 +225,16 @@
         "values.net_path",
         "values.skip_destroy",
         "values.source"
+      ]
+    },
+    {
+      "at": "28:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "28:4",
+      "completion": [
+        "actions"
       ]
     },
     {
