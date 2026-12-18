@@ -33,14 +33,31 @@
     },
     {
       "at": "6:3",
+      "hover": "Where to fetch the stack's `terragrunt.stack.hcl` file from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#source)",
       "definition": [
         "path-variable/stack-refs/stacks/net/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "6:13",
       "definition": [
         "path-variable/stack-refs/stacks/net/terragrunt.stack.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "The directory to generate the stack in, relative to the parent stack's `.terragrunt-stack` directory. Each stack in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#path)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -55,8 +72,15 @@
     },
     {
       "at": "11:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "path-variable/stack-refs/units/app/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -64,6 +88,20 @@
       "definition": [
         "path-variable/stack-refs/units/app/terragrunt.hcl:1:1-1:1"
       ]
+    },
+    {
+      "at": "12:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "14:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the unit's `terragrunt.hcl` file. The unit reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the unit's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#values)"
     },
     {
       "at": "14:4",

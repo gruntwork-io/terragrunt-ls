@@ -11,6 +11,36 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "if"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "actions"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Also stops a single-unit command, e.g. `terragrunt run -- plan`, when `if` is `true` and `actions` matches the command. Without it, `exclude` only affects a run queue, e.g. `run --all`.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#no_run)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "no_run"
+      ]
+    },
+    {
       "at": "7:1",
       "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
@@ -20,6 +50,16 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "source"
       ]
     },
     {

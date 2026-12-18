@@ -13,6 +13,46 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "5:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
       "at": "9:1",
       "hover": "Runs the unit's OpenTofu/Terraform commands through an IaC engine plugin.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/)"
     },
@@ -20,6 +60,36 @@
       "at": "9:2",
       "completion": [
         "engine"
+      ]
+    },
+    {
+      "at": "10:3",
+      "hover": "Where to get the engine, e.g. a GitHub repository, an HTTP(S) URL to a release archive, or a local absolute path.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#source)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "The release of a GitHub `source` to download. Without it, Terragrunt downloads the latest release.\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#version)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "version"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "The engine type. `rpc` is the only type.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"rpc\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#type)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "type"
       ]
     }
   ],

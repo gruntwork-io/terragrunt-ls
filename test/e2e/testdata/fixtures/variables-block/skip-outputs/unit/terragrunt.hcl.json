@@ -12,14 +12,31 @@
     },
     {
       "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "variables-block/skip-outputs/dep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
       "at": "2:19",
       "definition": [
         "variables-block/skip-outputs/dep/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "skip_outputs"
       ]
     },
     {
@@ -35,6 +52,10 @@
     {
       "at": "8:1",
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "9:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
     },
     {
       "at": "9:4",

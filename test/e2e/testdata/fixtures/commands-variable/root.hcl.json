@@ -53,6 +53,27 @@
       ]
     },
     {
+      "at": "6:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
       "rename": {
         "range": "7:23-7:30",
         "edits": [
@@ -93,6 +114,36 @@
       ]
     },
     {
+      "at": "8:5",
+      "hover": "CLI arguments to pass.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "arguments"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "12:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "12:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
       "at": "12:16",
       "hover": "Each field holds the list of OpenTofu/Terraform commands that accept one set of flags.\n\n**Experimental:** The Terragrunt CLI reads this only with `--experiment commands-variable`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/variables/commands/)"
     },
@@ -104,6 +155,16 @@
         "commands.accept_locking",
         "commands.accept_parallelism",
         "commands.accept_vars"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "execute"
       ]
     },
     {

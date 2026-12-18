@@ -60,9 +60,7 @@ func GetHoverTargetWithContext(l logger.Logger, st *store.Store, position protoc
 	return "", HoverContextNull
 }
 
-// GetDocsTarget returns the kind and name of the HCL reference item under the
-// cursor: the name of a function call, a variable or its field, or the type of a top-level block or the
-// name of a top-level attribute.
+// GetDocsTarget returns the docs item under the cursor, including an attribute of the block around it.
 func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, string, bool) {
 	if st.AST == nil {
 		return "", "", false
@@ -77,11 +75,30 @@ func GetDocsTarget(st *store.Store, position protocol.Position) (docs.Kind, stri
 				return docs.KindFunction, node.Name, true
 			}
 		case *hclsyntax.Block:
-			if node.TypeRange.ContainsOffset(offset) && isTopLevel(n) {
+			if node.TypeRange.ContainsOffset(offset) {
+				if parent, ok := parentBlockType(n); ok {
+					return docs.KindBlock, parent + "." + node.Type, true
+				}
+
 				return docs.KindBlock, node.Type, true
 			}
 		case *hclsyntax.Attribute:
-			if node.NameRange.ContainsOffset(offset) && isTopLevel(n) {
+			if node.NameRange.ContainsOffset(offset) {
+				parent, hasParent := parentBlockType(n)
+				alias := node.Name == "remote_state" || node.Name == "generate"
+
+				if alias && (!hasParent || parent == "autoinclude") {
+					return docs.KindBlock, node.Name, true
+				}
+
+				if hasParent && parent == "autoinclude" {
+					return docs.KindAttribute, node.Name, true
+				}
+
+				if hasParent {
+					return docs.KindAttribute, parent + "." + node.Name, true
+				}
+
 				return docs.KindAttribute, node.Name, true
 			}
 		case *hclsyntax.ScopeTraversalExpr:
@@ -171,9 +188,67 @@ func declaredByFor(n *ast.IndexedNode, name string, offset int) bool {
 	return false
 }
 
-// isTopLevel reports whether a block or attribute is in the file's body rather
-// than in a block. Its parent is the body's list of attributes or blocks, whose
-// parent is the body, and the file's body has no parent.
-func isTopLevel(n *ast.IndexedNode) bool {
-	return n.Parent != nil && n.Parent.Parent != nil && n.Parent.Parent.Parent == nil
+// MemberConfig returns the unit index inside a unit autoinclude body.
+func MemberConfig(st *store.Store, position protocol.Position, cfg docs.Config) docs.Config {
+	if st == nil || st.AST == nil || cfg != docs.ConfigStack {
+		return cfg
+	}
+
+	offset := ast.ByteOffset(st.Document, position)
+
+	var auto *ast.IndexedNode
+
+	for n := st.AST.FindNodeAt(position); n != nil; n = n.Parent {
+		block, ok := n.Node.(*hclsyntax.Block)
+		if !ok || block.Type != "autoinclude" || !bodyContains(block, st.Document, offset) {
+			continue
+		}
+
+		auto = n
+
+		break
+	}
+
+	if auto == nil {
+		return cfg
+	}
+
+	parent := ast.FindFirstParentMatch(auto.Parent, ast.IsBlock)
+	if parent == nil {
+		return cfg
+	}
+
+	if parent.Node.(*hclsyntax.Block).Type == "unit" {
+		return docs.ConfigUnit
+	}
+
+	return cfg
+}
+
+func bodyContains(block *hclsyntax.Block, document string, offset int) bool {
+	if offset < block.OpenBraceRange.End.Byte {
+		return false
+	}
+
+	start := block.CloseBraceRange.Start.Byte
+	end := block.CloseBraceRange.End.Byte
+
+	if start < 0 || end <= start || end > len(document) || document[start:end] != "}" {
+		return true
+	}
+
+	return offset < end
+}
+
+func parentBlockType(n *ast.IndexedNode) (string, bool) {
+	if n == nil || n.Parent == nil {
+		return "", false
+	}
+
+	block := ast.FindFirstParentMatch(n.Parent, ast.IsBlock)
+	if block == nil {
+		return "", false
+	}
+
+	return block.Node.(*hclsyntax.Block).Type, true
 }

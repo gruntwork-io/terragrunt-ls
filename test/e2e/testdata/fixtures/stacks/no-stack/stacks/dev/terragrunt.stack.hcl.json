@@ -11,8 +11,39 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "2:32",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "3:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Resolves `path` against the stack file's directory, so the unit is generated outside `.terragrunt-stack`. Use it to move existing units into a stack file without moving their directories or their state. See [Where the unit is generated](https://docs.terragrunt.com/reference/hcl/blocks/unit#where-the-unit-is-generated).\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#no_dot_terragrunt_stack)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "no_dot_terragrunt_stack",
+        "no_validation"
+      ]
     },
     {
       "at": "7:1",
@@ -25,8 +56,32 @@
       ]
     },
     {
+      "at": "8:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "8:15",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "9:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "10:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the unit's `terragrunt.hcl` file. The unit reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the unit's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#values)"
     },
     {
       "at": "10:4",
@@ -45,8 +100,32 @@
       ]
     },
     {
+      "at": "16:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "16:15",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "17:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "18:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the unit's `terragrunt.hcl` file. The unit reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the unit's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#values)"
     },
     {
       "at": "18:4",
@@ -65,8 +144,32 @@
       ]
     },
     {
+      "at": "24:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)"
+    },
+    {
+      "at": "24:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "24:15",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "25:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "25:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "26:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the unit's `terragrunt.hcl` file. The unit reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the unit's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#values)"
     },
     {
       "at": "26:4",

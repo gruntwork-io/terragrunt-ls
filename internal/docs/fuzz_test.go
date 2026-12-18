@@ -62,6 +62,36 @@ func FuzzParseVariable(f *testing.F) {
 	})
 }
 
+// FuzzParseBlockMembers tests that every member ParseBlockMembers returns has a safe name.
+func FuzzParseBlockMembers(f *testing.F) {
+	f.Add([]byte("## Attributes\n### `config_path`\nThe directory.\n"))
+	f.Add([]byte("```\n### `config_path`\n```\n## Blocks\n### `expansion`\nRepeats it.\n"))
+
+	const nestedMembers = "## Blocks\n### `value`\n\nDeclares one value.\n\n" +
+		"Attributes:\n\n- `type` (`type`, optional): The type.\n"
+
+	f.Add([]byte(nestedMembers))
+
+	f.Fuzz(func(t *testing.T, page []byte) {
+		items, err := docs.ParseBlockMembers("dependency", page)
+		if err != nil {
+			return
+		}
+
+		require.LessOrEqual(t, len(items), docs.MaxIndexItems)
+
+		for _, item := range items {
+			assert.Contains(t, []docs.Kind{docs.KindBlock, docs.KindAttribute}, item.Kind)
+
+			owner, field, ok := strings.Cut(item.Name, ".")
+			require.True(t, ok, item.Name)
+			assert.Regexp(t, itemName, owner)
+			assert.Regexp(t, itemName, field)
+			assert.NotEmpty(t, item.Description)
+		}
+	})
+}
+
 // FuzzSummarize tests that Summarize handles any page.
 func FuzzSummarize(f *testing.F) {
 	base, err := url.Parse(docs.DefaultBaseURL)

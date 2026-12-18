@@ -5,6 +5,46 @@
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
     },
     {
+      "at": "2:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "retryable_errors"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "5:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
+    },
+    {
       "at": "9:1",
       "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
@@ -14,6 +54,36 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "10:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "11:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "11:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "12:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "12:6",
+      "completion": [
+        "execute"
       ]
     }
   ],

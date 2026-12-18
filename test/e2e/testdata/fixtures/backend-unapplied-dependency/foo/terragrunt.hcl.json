@@ -12,8 +12,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "backend-unapplied-dependency/bar/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -30,6 +37,26 @@
       "at": "5:2",
       "completion": [
         "remote_state"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The [backend](https://opentofu.org/docs/language/settings/backends/configuration/#available-backends) to store state in, e.g. `s3`, `gcs`, or `azurerm`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#backend)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "backend"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "The backend's configuration. Terragrunt passes it to the OpenTofu/Terraform `backend` block, except for the keys Terragrunt uses to create the backend's storage. See [Backend config keys](https://docs.terragrunt.com/reference/hcl/blocks/remote_state#backend-config-keys).\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#config)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "config"
       ]
     },
     {

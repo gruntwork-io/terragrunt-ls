@@ -13,6 +13,7 @@ import (
 	"terragrunt-ls/internal/docs"
 	"terragrunt-ls/internal/testutils"
 	"testing"
+	"testing/fstest"
 	"time"
 
 	"github.com/stretchr/testify/assert"
@@ -315,6 +316,55 @@ func TestDocsHoverWaitsAfterAFailedFetch(t *testing.T) {
 	cached, err := os.ReadDir(opts.CacheDir)
 	require.NoError(t, err)
 	assert.Empty(t, cached)
+}
+
+func TestDocsHoverBlockMember(t *testing.T) {
+	t.Parallel()
+
+	d := testutils.NewDocs(t)
+
+	hover, ok := d.Hover(t.Context(), docs.ConfigUnit, docs.KindAttribute, "dependency.config_path")
+	require.True(t, ok)
+	assert.Contains(t, hover, "The directory of the unit to read.")
+	assert.Contains(t, hover, "/reference/hcl/blocks/dependency/#config_path")
+	assert.NotContains(t, hover, docs.FetchingNote)
+
+	_, ok = d.Hover(t.Context(), docs.ConfigStack, docs.KindAttribute, "dependency.config_path")
+	assert.False(t, ok)
+
+	members := d.BlockMembers(docs.ConfigUnit, "dependency")
+	require.NotEmpty(t, members)
+	assert.Equal(t, "dependency.config_path", members[0].Name)
+	assert.Empty(t, d.BlockMembers(docs.ConfigStack, "dependency"))
+}
+
+func TestDocsHoverNestedBlockFallsBackToTheBlock(t *testing.T) {
+	t.Parallel()
+
+	snapshot := testutils.DocsSnapshot()
+	units := string(snapshot["units.md"].Data)
+	units = strings.Replace(units, "## Functions\n",
+		"| [`terraform`](/reference/hcl/blocks/terraform/) | Configures OpenTofu/Terraform. |\n"+
+			"| [`expansion`](/reference/hcl/blocks/expansion/) | Repeats a block. |\n\n## Functions\n", 1)
+	snapshot["units.md"].Data = []byte(units)
+
+	const terraformMembers = "## Blocks\n\n### `extra_arguments`\n\nAdds arguments.\n"
+
+	snapshot["blocks/terraform.md"] = &fstest.MapFile{Data: []byte(terraformMembers)}
+
+	base, err := url.Parse(docs.DefaultBaseURL)
+	require.NoError(t, err)
+
+	d, err := docs.New(&docs.Options{Snapshot: snapshot, BaseURL: base, Logger: testutils.NewTestLogger(t)})
+	require.NoError(t, err)
+
+	hover, ok := d.Hover(t.Context(), docs.ConfigUnit, docs.KindBlock, "terraform.extra_arguments")
+	require.True(t, ok)
+	assert.Contains(t, hover, "Adds arguments.")
+
+	hover, ok = d.Hover(t.Context(), docs.ConfigUnit, docs.KindBlock, "terraform.expansion")
+	require.True(t, ok)
+	assert.Contains(t, hover, "Repeats a block.")
 }
 
 func TestDocsHoverOnlyItemsValidInTheConfig(t *testing.T) {

@@ -11,6 +11,38 @@
       ]
     },
     {
+      "at": "5:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
+    },
+    {
       "at": "21:1",
       "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
@@ -23,8 +55,49 @@
       ]
     },
     {
+      "at": "22:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "22:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "23:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "23:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "24:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "24:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
       "at": "24:16",
       "hover": "Returns the OpenTofu/Terraform commands that accept `-var` and `-var-file`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terraform_commands_that_need_vars/)"
+    },
+    {
+      "at": "25:5",
+      "hover": "CLI arguments to pass.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "25:6",
+      "completion": [
+        "arguments"
+      ]
     }
   ],
   "formats": true

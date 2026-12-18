@@ -98,6 +98,16 @@
       "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
     },
     {
+      "at": "17:3",
+      "hover": "URLs of module catalogs. Each is a local path or a remote URL, e.g. a GitHub repository. Relative paths resolve against the configuration file.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#urls)"
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "urls"
+      ]
+    },
+    {
       "rename": {
         "range": "20:33-20:45",
         "edits": [

@@ -11,6 +11,68 @@
         "terraform_binary",
         "terraform_version_constraint"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "Environment variables to set when Terragrunt calls `tofu`/`terraform`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "env_vars"
+      ]
+    },
+    {
+      "at": "9:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "10:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "10:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "12:5",
+      "hover": "Environment variables to set when Terragrunt calls `tofu`/`terraform`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "12:6",
+      "completion": [
+        "env_vars"
+      ]
     }
   ],
   "formats": true

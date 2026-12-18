@@ -12,8 +12,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "outputs-block-variables/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -25,6 +32,20 @@
     {
       "at": "5:1",
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "6:3",
+      "hover": "How Terragrunt passes the inputs. `env` sets `TF_VAR_` environment variables, as the `inputs` attribute does. `tfvar` writes a `terragrunt.auto.tfvars` file, and `json` writes a `terragrunt.auto.tfvars.json` file, in the directory where OpenTofu/Terraform runs.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"env\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#kind)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "kind"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
     },
     {
       "at": "8:4",

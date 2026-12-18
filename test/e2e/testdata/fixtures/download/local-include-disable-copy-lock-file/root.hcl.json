@@ -13,6 +13,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Glob patterns for files to copy into the OpenTofu/Terraform working directory that Terragrunt would otherwise skip, e.g. hidden files such as `.python-version`. Patterns are relative to the source directory. With the [`symlinks`](https://docs.terragrunt.com/reference/experiments/active#symlinks) experiment, a pattern can name a symlinked directory, and Terragrunt copies the link target's contents. It skips a link that points back at a directory it's already copying, or at a parent of one, and logs a warning.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#include_in_copy)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "include_in_copy"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Lists the units that run before this one in a run queue, without reading their outputs.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/)"
     },
@@ -20,6 +30,16 @@
       "at": "5:2",
       "completion": [
         "dependencies"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Paths to the units this unit depends on. Relative paths resolve against the unit's directory, even in a file the unit includes. A path to a stack directory adds every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack).\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/#paths)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "paths"
       ]
     }
   ],

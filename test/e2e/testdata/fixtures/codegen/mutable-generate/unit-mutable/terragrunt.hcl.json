@@ -9,6 +9,48 @@
       "completion": [
         "generate"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Writes an ordinary writable file. Otherwise Terragrunt stores the contents in the [content-addressable store (CAS)](https://docs.terragrunt.com/features/caching/cas), and the file at `path` is a read-only link to the stored copy, shared by every unit that generates the same contents. Set it when something edits the file in place, e.g. a hook. With `--no-cas`, Terragrunt writes ordinary files and `mutable` has no effect.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#mutable)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "mutable"
+      ]
+    },
+    {
+      "at": "5:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
     }
   ],
   "formats": false

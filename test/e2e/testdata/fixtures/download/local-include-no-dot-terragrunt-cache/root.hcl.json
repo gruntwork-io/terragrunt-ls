@@ -11,6 +11,16 @@
         "terraform_binary",
         "terraform_version_constraint"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "Runs OpenTofu/Terraform in the unit's directory instead of a copy in `.terragrunt-cache`. Files a run creates stay in the unit's directory. Setting it with `source` or `--source` is an error.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#no_dot_terragrunt_cache)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "no_dot_terragrunt_cache"
+      ]
     }
   ],
   "formats": false

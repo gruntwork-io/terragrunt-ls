@@ -11,6 +11,26 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "skip_outputs"
+      ]
+    },
+    {
       "at": "6:1",
       "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
@@ -21,6 +41,46 @@
       ]
     },
     {
+      "at": "7:3",
+      "hover": "Generates one instance of a dependency, unit, or stack block per element of a collection.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "expansion"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "A set, map, or object to iterate over. Each element produces one instance, and the block body reads the element as `each.key` and `each.value`. Set either `for_each` or `count`, not both.\n- **Type:** `any`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/#for_each)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "for_each"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "skip_outputs"
+      ]
+    },
+    {
       "at": "15:1",
       "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
@@ -28,6 +88,46 @@
       "at": "15:2",
       "completion": [
         "dependency"
+      ]
+    },
+    {
+      "at": "16:3",
+      "hover": "Generates one instance of a dependency, unit, or stack block per element of a collection.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "expansion"
+      ]
+    },
+    {
+      "at": "17:5",
+      "hover": "The number of instances to produce, a whole number of zero or more. The block body reads the instance's zero-based position as `count.index`. Set either `for_each` or `count`, not both.\n- **Type:** `number`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/#count)"
+    },
+    {
+      "at": "17:6",
+      "completion": [
+        "count"
+      ]
+    },
+    {
+      "at": "20:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "20:4",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "21:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "21:4",
+      "completion": [
+        "skip_outputs"
       ]
     },
     {

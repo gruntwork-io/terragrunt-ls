@@ -39,6 +39,26 @@
       ]
     },
     {
+      "at": "6:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "Skips the hook when `false`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "if"
+      ]
+    },
+    {
       "rename": {
         "range": "7:16-7:24",
         "edits": [
@@ -79,6 +99,46 @@
       ]
     },
     {
+      "at": "8:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "Runs a command after `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "after_hook"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "Skips the hook when `false`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "if"
+      ]
+    },
+    {
       "rename": {
         "range": "13:17-13:25",
         "edits": [
@@ -116,6 +176,26 @@
         "hooks/if-parameter/terragrunt.hcl:2:3-2:11",
         "hooks/if-parameter/terragrunt.hcl:7:16-7:24",
         "hooks/if-parameter/terragrunt.hcl:13:17-13:25"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook after. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `terragrunt-read-config`, `init-from-module`, and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "15:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "15:6",
+      "completion": [
+        "execute"
       ]
     }
   ],

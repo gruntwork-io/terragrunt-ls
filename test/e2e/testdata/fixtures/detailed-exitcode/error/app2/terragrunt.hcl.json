@@ -9,6 +9,16 @@
       "completion": [
         "dependencies"
       ]
+    },
+    {
+      "at": "10:3",
+      "hover": "Paths to the units this unit depends on. Relative paths resolve against the unit's directory, even in a file the unit includes. A path to a stack directory adds every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack).\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/#paths)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "paths"
+      ]
     }
   ],
   "formats": false

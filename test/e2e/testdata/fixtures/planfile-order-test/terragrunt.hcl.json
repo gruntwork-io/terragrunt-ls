@@ -11,6 +11,38 @@
       ]
     },
     {
+      "at": "3:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
+    },
+    {
       "at": "12:1",
       "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
@@ -23,12 +55,74 @@
       ]
     },
     {
+      "at": "13:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "18:5",
+      "hover": "CLI arguments to pass.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "18:6",
+      "completion": [
+        "arguments"
+      ]
+    },
+    {
       "at": "19:15",
       "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
     },
     {
       "at": "21:10",
       "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "26:3",
+      "hover": "Passes extra CLI arguments, variable files, or environment variables to `tofu`/`terraform` for the commands you list. See [Extra arguments](https://docs.terragrunt.com/features/units/extra-arguments).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "26:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "27:5",
+      "hover": "The `tofu`/`terraform` commands to pass the arguments to, e.g. `[\"apply\", \"plan\"]`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "27:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "31:5",
+      "hover": "CLI arguments to pass.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#extra_arguments)"
+    },
+    {
+      "at": "31:6",
+      "completion": [
+        "arguments"
+      ]
     },
     {
       "at": "32:10",

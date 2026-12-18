@@ -13,8 +13,99 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Runs a command when `tofu`/`terraform` fails with an error that matches one of `on_errors`. Error hooks run after the before and after hooks.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "5:5",
+      "hover": "The `tofu`/`terraform` commands whose errors trigger the hook. Use `init-from-module` to catch errors while Terragrunt downloads `source`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "6:5",
+      "hover": "The command to run and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "6:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "Regular expressions matched against the error message, e.g. `[\".*\"]` for any error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "on_errors"
+      ]
+    },
+    {
       "at": "11:1",
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "12:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
+    },
+    {
+      "at": "15:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "15:6",
+      "completion": [
+        "retryable_errors"
+      ]
     }
   ],
   "formats": false

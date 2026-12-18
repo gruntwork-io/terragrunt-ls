@@ -147,6 +147,36 @@
       ]
     },
     {
+      "at": "15:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "if"
+      ]
+    },
+    {
+      "at": "16:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "actions"
+      ]
+    },
+    {
+      "at": "17:3",
+      "hover": "Also stops a single-unit command, e.g. `terragrunt run -- plan`, when `if` is `true` and `actions` matches the command. Without it, `exclude` only affects a run queue, e.g. `run --all`.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#no_run)"
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "no_run"
+      ]
+    },
+    {
       "at": "20:1",
       "hover": "Sets the IAM role Terragrunt assumes before invoking OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/iam_role/)"
     },
@@ -193,6 +223,46 @@
     {
       "at": "26:1",
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "27:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "27:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "28:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "28:6",
+      "completion": [
+        "retryable_errors"
+      ]
+    },
+    {
+      "at": "32:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "32:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "33:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "33:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
     },
     {
       "at": "37:1",

@@ -28,6 +28,16 @@
     {
       "at": "5:1",
       "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
+    },
+    {
+      "at": "6:3",
+      "hover": "Path to the [Boilerplate](https://github.com/gruntwork-io/boilerplate) template to scaffold with when a module has no `.boilerplate` directory of its own.\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#default_template)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "default_template"
+      ]
     }
   ],
   "formats": false

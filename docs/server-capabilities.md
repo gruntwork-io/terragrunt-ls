@@ -30,6 +30,8 @@ When a Language Server client hovers over a token, the server will provide infor
 
 Hovering over a local variable shows its evaluated value. Hovering over the name of a Terragrunt function, or of a block or attribute at the top level of the file, shows its docs from the [Terragrunt docs](https://docs.terragrunt.com/reference/hcl/). See [Docs](./setup.md#docs) for where those come from.
 
+A hover on an attribute inside a block, such as `config_path` in `dependency`, shows the docs of that attribute. A hover on a nested block shows the docs of that block when the block has a page. Otherwise the hover shows the text that the parent gives for the nested block.
+
 Hovering over the `path` or `commands` variable, or one of its fields, such as `path.unit` or `commands.accept_vars`, shows its docs and a note that the variable is experimental.
 
 Hovering over `values.<name>` shows the `value` block that declares it, with its type, default and `nullable` setting, followed by its description.
@@ -53,6 +55,8 @@ The server provides completion suggestions.
 When a Language Server client requests completions for a token, the server will provide a list of suggestions.
 
 At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs.
+
+Inside a block, the server suggests the attributes and nested blocks of that block, such as `config_path` in `dependency`. A value in the block gets no block-name suggestion.
 
 After `path.`, the server suggests the fields of the `path` variable that the file can read:
 

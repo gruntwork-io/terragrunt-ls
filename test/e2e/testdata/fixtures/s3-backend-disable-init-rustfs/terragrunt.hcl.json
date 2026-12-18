@@ -9,6 +9,37 @@
       "completion": [
         "remote_state"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "The [backend](https://opentofu.org/docs/language/settings/backends/configuration/#available-backends) to store state in, e.g. `s3`, `gcs`, or `azurerm`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#backend)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "backend"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Stops Terragrunt from creating or updating the backend's storage, e.g. an S3 bucket. OpenTofu/Terraform still initializes the backend, and `generate` still writes the backend configuration. Terragrunt can create storage for the `s3`, `gcs`, and `azurerm` backends. See [Backend bootstrapping](https://docs.terragrunt.com/reference/hcl/blocks/remote_state#backend-bootstrapping).\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#disable_init)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "disable_dependency_optimization",
+        "disable_init"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "The backend's configuration. Terragrunt passes it to the OpenTofu/Terraform `backend` block, except for the keys Terragrunt uses to create the backend's storage. See [Backend config keys](https://docs.terragrunt.com/reference/hcl/blocks/remote_state#backend-config-keys).\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#config)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "config"
+      ]
     }
   ],
   "formats": false

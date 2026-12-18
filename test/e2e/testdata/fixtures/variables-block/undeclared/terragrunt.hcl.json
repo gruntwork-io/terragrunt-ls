@@ -5,6 +5,20 @@
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
+      "at": "2:3",
+      "hover": "When `true`, the run stops before OpenTofu/Terraform starts if the module doesn't declare every variable the block sets.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#validate)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "validate"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
+    },
+    {
       "at": "3:4",
       "completion": [
         "inputs"

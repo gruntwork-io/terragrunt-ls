@@ -9,6 +9,49 @@
       "completion": [
         "generate"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Leaves out the signature line, e.g. for a file format with no comment syntax. Without the signature, `overwrite_terragrunt` and `remove_terragrunt` can't tell that Terragrunt generated the file.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#disable_signature)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "disable",
+        "disable_signature"
+      ]
+    },
+    {
+      "at": "5:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
     }
   ],
   "formats": false

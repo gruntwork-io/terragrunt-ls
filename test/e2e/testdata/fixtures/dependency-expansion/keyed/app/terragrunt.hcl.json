@@ -12,8 +12,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "dependency-expansion/keyed/vpc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -33,9 +40,36 @@
       ]
     },
     {
+      "at": "6:3",
+      "hover": "Generates one instance of a dependency, unit, or stack block per element of a collection.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "expansion"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "A set, map, or object to iterate over. Each element produces one instance, and the block body reads the element as `each.key` and `each.value`. Set either `for_each` or `count`, not both.\n- **Type:** `any`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/#for_each)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "for_each"
+      ]
+    },
+    {
       "at": "10:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "dependency-expansion/keyed/aurora-api/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -67,9 +101,36 @@
       ]
     },
     {
+      "at": "14:3",
+      "hover": "Generates one instance of a dependency, unit, or stack block per element of a collection.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/)"
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "expansion"
+      ]
+    },
+    {
+      "at": "15:5",
+      "hover": "The number of instances to produce, a whole number of zero or more. The block body reads the instance's zero-based position as `count.index`. Set either `for_each` or `count`, not both.\n- **Type:** `number`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/#count)"
+    },
+    {
+      "at": "15:6",
+      "completion": [
+        "count"
+      ]
+    },
+    {
       "at": "18:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "dependency-expansion/keyed/shard-0/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "config_path"
       ]
     },
     {

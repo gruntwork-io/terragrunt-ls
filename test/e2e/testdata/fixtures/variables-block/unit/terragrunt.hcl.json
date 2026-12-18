@@ -12,8 +12,15 @@
     },
     {
       "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "variables-block/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -44,6 +51,40 @@
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
     },
     {
+      "at": "8:3",
+      "hover": "How Terragrunt passes the inputs. `env` sets `TF_VAR_` environment variables, as the `inputs` attribute does. `tfvar` writes a `terragrunt.auto.tfvars` file, and `json` writes a `terragrunt.auto.tfvars.json` file, in the directory where OpenTofu/Terraform runs.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"env\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#kind)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "kind"
+      ]
+    },
+    {
+      "at": "9:3",
+      "hover": "When `true`, a `null` value sets its variable to `null`. Otherwise Terragrunt drops `null` values, so the variable keeps its default.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#nullable)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "nullable"
+      ]
+    },
+    {
+      "at": "10:3",
+      "hover": "When `true`, the run stops before OpenTofu/Terraform starts if the module doesn't declare every variable the block sets.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#validate)"
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "validate"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
+    },
+    {
       "at": "11:4",
       "completion": [
         "inputs"
@@ -52,6 +93,10 @@
     {
       "at": "14:1",
       "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "15:3",
+      "hover": "A map of variable names to values, written the same way as the [`inputs`](https://docs.terragrunt.com/reference/hcl/attributes/inputs) attribute.\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/#inputs)"
     },
     {
       "at": "15:4",
