@@ -59,6 +59,7 @@ func ParseIndex(page []byte) ([]Item, error) {
 			Kind:        Kind(m[2]),
 			Name:        m[1],
 			Description: markdownEscape.ReplaceAllString(m[4], "$1"),
+			Experiment:  ItemExperiment(Kind(m[2]), m[1]),
 		})
 	}
 

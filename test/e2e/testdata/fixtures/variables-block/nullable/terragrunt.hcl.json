@@ -2,7 +2,13 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment variables-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "variables"
+      ]
     },
     {
       "at": "3:4",
@@ -12,7 +18,13 @@
     },
     {
       "at": "6:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment variables-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "6:2",
+      "completion": [
+        "variables"
+      ]
     },
     {
       "at": "9:4",
@@ -22,7 +34,13 @@
     },
     {
       "at": "12:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment variables-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "12:2",
+      "completion": [
+        "variables"
+      ]
     },
     {
       "at": "13:4",
@@ -32,7 +50,13 @@
     },
     {
       "at": "16:1",
-      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+      "hover": "Sets OpenTofu/Terraform variables like the inputs attribute, and chooses how Terragrunt passes them.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment variables-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/variables/)"
+    },
+    {
+      "at": "16:2",
+      "completion": [
+        "variables"
+      ]
     },
     {
       "at": "18:4",

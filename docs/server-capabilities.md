@@ -30,7 +30,7 @@ When a Language Server client hovers over a token, the server will provide infor
 
 Hovering over a local variable shows its evaluated value. Hovering over the name of a Terragrunt function, or of a block or attribute at the top level of the file, shows its docs from the [Terragrunt docs](https://docs.terragrunt.com/reference/hcl/). See [Docs](./setup.md#docs) for where those come from.
 
-Hovering over the `path` or `commands` variable, or one of its fields, such as `path.unit` or `commands.accept_vars`, shows its docs and a note that the variable is experimental.
+Hovering over the `path` or `commands` variable, or one of its fields, such as `path.unit` or `commands.accept_vars`, shows its docs and a note that a Terragrunt CLI before v1.3.0 reads the variable only with its experiment. Hovering over the `outputs`, `values` or `variables` block shows the same note for its experiment. So does the `to_slash` or `from_slash` function, when the fetched docs index lists it.
 
 Hovering over `values.<name>` shows the `value` block that declares it, with its type, default and `nullable` setting, followed by its description.
 
@@ -52,7 +52,7 @@ The server provides completion suggestions.
 
 When a Language Server client requests completions for a token, the server will provide a list of suggestions.
 
-At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs.
+At the moment, the server completes the names of attributes and blocks, the fields of the `path` and `commands` variables, and `values.<name>`. When requesting completions for an attribute or block name, the server will provide a list of suggestions based on the current context, each with its description from the Terragrunt docs. The suggestions for the `outputs`, `values` and `variables` blocks have the detail `Experimental before v1.3.0`, and their documentation names the experiment flag.
 
 After `path.`, the server suggests the fields of the `path` variable that the file can read:
 
@@ -61,9 +61,9 @@ After `path.`, the server suggests the fields of the `path` variable that the fi
 - All fields in a file that a unit can include, such as a `root.hcl`.
 - No fields in `terragrunt.values.hcl`, or in an `.hcl` file that is not a Terragrunt configuration.
 
-Terragrunt rejects `path.download` in `locals`, so the server does not suggest it in a `locals` block. The server suggests no fields in a string, a heredoc or a comment. Each suggestion is marked as experimental. A `.` starts a completion request.
+Terragrunt rejects `path.download` in `locals`, so the server does not suggest it in a `locals` block. The server suggests no fields in a string, a heredoc or a comment. Each suggestion has the detail `Experimental before v1.3.0`. A `.` starts a completion request.
 
-After `commands.`, the server suggests the 4 fields of the `commands` variable, such as `commands.accept_vars`, in the same files and places as the fields of `path`. Each field has the same value in every file, so the server suggests all of them, also in a `locals` block. Each suggestion is marked as experimental.
+After `commands.`, the server suggests the 4 fields of the `commands` variable, such as `commands.accept_vars`, in the same files and places as the fields of `path`. Each field has the same value in every file, so the server suggests all of them, also in a `locals` block. Each suggestion has the detail `Experimental before v1.3.0`.
 
 After `values.`, the server suggests each value that the file's `values` block declares, with the declaration as its documentation. In a file without a `values` block, it suggests nothing.
 

@@ -57,7 +57,7 @@ func FuzzGetCompletions(f *testing.F) {
 			return
 		}
 
-		word := text.GetCursorWord(document, position)
+		word, _ := text.GetCursorWord(document, position)
 		if word == "" {
 			require.NotEmpty(t, items, "an empty cursor word matches the whole catalog")
 		}

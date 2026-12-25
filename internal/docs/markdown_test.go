@@ -17,9 +17,11 @@ func TestParseIndex(t *testing.T) {
 		"## Blocks\n\n" +
 		"| Name | Description |\n" +
 		"| --- | --- |\n" +
-		"| [`terraform`](/reference/hcl/blocks/terraform/)   | Configures the module.   |\n\n" +
+		"| [`terraform`](/reference/hcl/blocks/terraform/)   | Configures the module.   |\n" +
+		"| [`outputs`](/reference/hcl/blocks/outputs/) | Declares the outputs. |\n\n" +
 		"## Functions\n\n" +
 		"| [`get_platform`](/reference/hcl/functions/get_platform/) | Returns the OS, e.g. \\`linux\\`. |\n" +
+		"| [`to_slash`](/reference/hcl/functions/to_slash/) | Converts separators. |\n" +
 		"| [`mismatched`](/reference/hcl/functions/other/) | Names a different page. |\n" +
 		"| [`Upper`](/reference/hcl/functions/Upper/) | Isn't a valid name. |\n"
 
@@ -28,7 +30,9 @@ func TestParseIndex(t *testing.T) {
 
 	assert.Equal(t, []docs.Item{
 		{Kind: docs.KindBlock, Name: "terraform", Description: "Configures the module."},
+		{Kind: docs.KindBlock, Name: "outputs", Description: "Declares the outputs.", Experiment: "outputs-block"},
 		{Kind: docs.KindFunction, Name: "get_platform", Description: "Returns the OS, e.g. `linux`."},
+		{Kind: docs.KindFunction, Name: "to_slash", Description: "Converts separators.", Experiment: "slash-fns"},
 	}, items)
 }
 

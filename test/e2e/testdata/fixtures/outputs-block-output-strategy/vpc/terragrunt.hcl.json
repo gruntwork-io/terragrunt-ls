@@ -2,7 +2,25 @@
   "probes": [
     {
       "at": "1:1",
-      "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)"
+      "hover": "Declares a unit's outputs and the mock values its dependents read before the unit is applied.\n\n**Experimental:** A Terragrunt CLI before v1.3.0 reads this only with `--experiment outputs-block`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/outputs/)"
+    },
+    {
+      "at": "1:2",
+      "completion": [
+        "outputs"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "outputs"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "outputs"
+      ]
     }
   ],
   "formats": false
