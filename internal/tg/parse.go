@@ -120,6 +120,21 @@ func ParseTerragruntBuffer(
 	p venv.Policy,
 	filename, text string,
 ) (*config.TerragruntConfig, []protocol.Diagnostic) {
+	cfg, diags, err := parseTerragruntBuffer(ctx, l, v, p, filename, text)
+	if err != nil {
+		l.Error("Error parsing Terragrunt config", "error", err)
+	}
+
+	return cfg, diags
+}
+
+func parseTerragruntBuffer(
+	ctx context.Context,
+	l logger.Logger,
+	v *venv.Venv,
+	p venv.Policy,
+	filename, text string,
+) (*config.TerragruntConfig, []protocol.Diagnostic, error) {
 	tgLogger := newTGLogger(l)
 	v, denials := restrict(v, p)
 
@@ -127,7 +142,7 @@ func ParseTerragruntBuffer(
 	if err != nil {
 		l.Error("Error building the Terragrunt parsing context", "error", err)
 
-		return nil, []protocol.Diagnostic{}
+		return nil, []protocol.Diagnostic{}, nil
 	}
 
 	cfg, err := new(config.Store).ResolveRunConfigFromBytes(
@@ -138,10 +153,6 @@ func ParseTerragruntBuffer(
 		filename,
 		[]byte(text),
 	)
-	if err != nil {
-		// Just log the error for now
-		l.Error("Error parsing Terragrunt config", "error", err)
-	}
 
 	filteredDiags := filterHCLDiags(l, *parseDiags, filename, text)
 
@@ -152,7 +163,7 @@ func ParseTerragruntBuffer(
 		undeclaredValueDiagnostics(l, filename, text),
 	)
 
-	return cfg, append(diags, denials.diagnostics()...)
+	return cfg, append(diags, denials.diagnostics()...), err
 }
 
 // valuesBlockInIncludeDiagnostics returns an Error diagnostic for a [config.ValuesBlockInIncludeError] in err. The
