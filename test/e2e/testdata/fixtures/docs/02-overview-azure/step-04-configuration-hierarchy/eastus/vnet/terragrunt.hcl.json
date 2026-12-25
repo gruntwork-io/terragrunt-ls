@@ -12,8 +12,15 @@
     },
     {
       "at": "3:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)",
       "definition": [
         "docs/02-overview-azure/step-04-configuration-hierarchy/root.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -42,6 +49,16 @@
       ]
     },
     {
+      "at": "7:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "10:1",
       "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
@@ -53,14 +70,45 @@
     },
     {
       "at": "11:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
       "at": "11:18",
       "definition": [
         "docs/02-overview-azure/step-04-configuration-hierarchy/eastus/rg/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "17:3",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     },
     {

@@ -9,6 +9,26 @@
       "completion": [
         "remote_state"
       ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The [backend](https://opentofu.org/docs/language/settings/backends/configuration/#available-backends) to store state in, e.g. `s3`, `gcs`, or `azurerm`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#backend)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "backend"
+      ]
+    },
+    {
+      "at": "5:3",
+      "hover": "The backend's configuration. Terragrunt passes it to the OpenTofu/Terraform `backend` block, except for the keys Terragrunt uses to create the backend's storage. See [Backend config keys](https://docs.terragrunt.com/reference/hcl/blocks/remote_state#backend-config-keys).\n- **Type:** `map(any)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/remote_state/#config)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "config"
+      ]
     }
   ],
   "formats": false

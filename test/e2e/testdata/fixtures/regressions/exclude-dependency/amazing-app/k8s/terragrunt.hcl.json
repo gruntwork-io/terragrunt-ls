@@ -11,6 +11,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
       "at": "2:10",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
@@ -24,6 +34,16 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -42,8 +62,15 @@
     },
     {
       "at": "10:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "regressions/exclude-dependency/clusters/eks:1:1-1:1"
+      ]
+    },
+    {
+      "at": "10:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -57,6 +84,29 @@
       "at": "10:42",
       "definition": [
         "regressions/exclude-dependency/clusters/eks:1:1-1:1"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "skip_outputs"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     },
     {

@@ -5,8 +5,88 @@
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
     },
     {
+      "at": "2:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "retryable_errors"
+      ]
+    },
+    {
       "at": "3:24",
       "hover": "Returns Terragrunt's built-in patterns for transient OpenTofu/Terraform errors.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_default_retryable_errors/)"
+    },
+    {
+      "at": "4:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "5:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "retryable_errors"
+      ]
+    },
+    {
+      "at": "10:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "10:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "11:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "11:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
     },
     {
       "at": "15:1",

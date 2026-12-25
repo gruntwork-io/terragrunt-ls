@@ -13,8 +13,48 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Runs a command after `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "after_hook"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook after. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `terragrunt-read-config`, `init-from-module`, and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
       "at": "4:33",
       "hover": "Returns the absolute path of the directory of the unit or stack file.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_terragrunt_dir/)"
+    },
+    {
+      "at": "5:5",
+      "hover": "Runs the hook even when an earlier hook or the `tofu`/`terraform` command failed.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "run_on_error"
+      ]
     }
   ],
   "formats": false

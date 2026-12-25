@@ -9,6 +9,26 @@
       "completion": [
         "exclude"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "if"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "actions"
+      ]
     }
   ],
   "formats": false

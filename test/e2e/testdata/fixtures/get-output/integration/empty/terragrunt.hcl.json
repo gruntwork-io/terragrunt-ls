@@ -12,14 +12,31 @@
     },
     {
       "at": "3:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
       "at": "3:18",
       "definition": [
         "get-output/integration/app1/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "skip_outputs"
       ]
     }
   ],

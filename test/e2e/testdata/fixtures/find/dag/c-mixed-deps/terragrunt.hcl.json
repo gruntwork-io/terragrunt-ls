@@ -12,8 +12,15 @@
     },
     {
       "at": "3:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "find/dag/a-dependent/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -23,9 +30,16 @@
       ]
     },
     {
-      "at": "6:6",
+      "at": "5:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "5:4",
       "completion": [
-        "values"
+        "mock_outputs",
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     },
     {
@@ -39,6 +53,16 @@
       ]
     },
     {
+      "at": "11:3",
+      "hover": "Paths to the units this unit depends on. Relative paths resolve against the unit's directory, even in a file the unit includes. A path to a stack directory adds every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack).\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependencies/#paths)"
+    },
+    {
+      "at": "11:4",
+      "completion": [
+        "paths"
+      ]
+    },
+    {
       "at": "14:1",
       "hover": "Configures where Terragrunt gets the OpenTofu/Terraform module and how it runs tofu or terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/)"
     },
@@ -48,6 +72,16 @@
         "terraform",
         "terraform_binary",
         "terraform_version_constraint"
+      ]
+    },
+    {
+      "at": "15:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "source"
       ]
     }
   ],

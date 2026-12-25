@@ -25,15 +25,6 @@
       "references": [
         "hcl-filter/validate/semantic-error/incomplete-block/terragrunt.hcl:2:3-2:4"
       ]
-    },
-    {
-      "at": "2:4",
-      "completion": [
-        "terraform",
-        "terraform_binary",
-        "terraform_version_constraint",
-        "terragrunt_version_constraint"
-      ]
     }
   ],
   "formats": false

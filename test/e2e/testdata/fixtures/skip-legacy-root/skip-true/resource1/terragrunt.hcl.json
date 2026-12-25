@@ -11,6 +11,16 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
       "at": "2:10",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
     },
@@ -22,6 +32,36 @@
       "at": "5:2",
       "completion": [
         "exclude"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Whether to exclude the unit. It's an expression, e.g. a [feature flag](https://docs.terragrunt.com/reference/hcl/blocks/feature), but it can't read `dependency` outputs, because Terragrunt evaluates it while building the run queue, before any dependency has run.\n- **Type:** `bool`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#if)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "if"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "The OpenTofu/Terraform commands to exclude the unit from, e.g. `plan` or `apply`. `all` matches every command, and `all_except_output` matches every command except `output`, so other units can still read this unit's outputs through `dependency` blocks.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#actions)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "actions"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Also stops a single-unit command, e.g. `terragrunt run -- plan`, when `if` is `true` and `actions` matches the command. Without it, `exclude` only affects a run queue, e.g. `run --all`.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/exclude/#no_run)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "no_run"
       ]
     },
     {

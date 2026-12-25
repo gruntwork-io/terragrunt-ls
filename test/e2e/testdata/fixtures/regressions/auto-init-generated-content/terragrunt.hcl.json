@@ -11,6 +11,38 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
+    },
+    {
       "at": "15:1",
       "hover": "Writes a file into the directory where Terragrunt runs OpenTofu/Terraform, e.g. a provider configuration shared by many units.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/)"
     },
@@ -18,6 +50,38 @@
       "at": "15:2",
       "completion": [
         "generate"
+      ]
+    },
+    {
+      "at": "16:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "16:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "17:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "17:4",
+      "completion": [
+        "if_disabled",
+        "if_exists"
+      ]
+    },
+    {
+      "at": "18:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
       ]
     },
     {

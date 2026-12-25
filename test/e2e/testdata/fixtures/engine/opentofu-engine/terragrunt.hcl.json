@@ -11,6 +11,36 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Where to get the engine, e.g. a GitHub repository, an HTTP(S) URL to a release archive, or a local absolute path.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The release of a GitHub `source` to download. Without it, Terragrunt downloads the latest release.\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#version)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "version"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "The engine type. `rpc` is the only type.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"rpc\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/engine/#type)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "type"
+      ]
+    },
+    {
       "at": "7:1",
       "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
     },

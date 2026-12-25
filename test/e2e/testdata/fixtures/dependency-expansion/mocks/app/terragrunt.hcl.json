@@ -11,9 +11,36 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Generates one instance of a dependency, unit, or stack block per element of a collection.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "expansion"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "A set, map, or object to iterate over. Each element produces one instance, and the block body reads the element as `each.key` and `each.value`. Set either `for_each` or `count`, not both.\n- **Type:** `any`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/expansion/#for_each)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "for_each"
+      ]
+    },
+    {
       "at": "6:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)",
       "definition": [
         "dependency-expansion/mocks/aurora-api/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "config_path"
       ]
     },
     {
@@ -32,6 +59,29 @@
       "at": "6:36",
       "definition": [
         "dependency-expansion/mocks/aurora-api/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "When `true`, Terragrunt doesn't read the dependency's outputs, and `dependency.<name>.outputs` is `mock_outputs`. Without `mock_outputs`, `dependency.<name>.outputs` doesn't exist. The unit still waits for the dependency in a run queue.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#skip_outputs)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "skip_outputs"
+      ]
+    },
+    {
+      "at": "9:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     },
     {

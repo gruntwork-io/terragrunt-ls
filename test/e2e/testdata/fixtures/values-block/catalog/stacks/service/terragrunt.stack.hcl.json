@@ -11,21 +11,85 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
       "at": "2:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "6:4",
       "completion": [
-        "values"
+        "value"
       ]
+    },
+    {
+      "at": "7:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "default",
+        "description"
+      ]
+    },
+    {
+      "at": "11:3",
+      "hover": "Declares one value. Declaring the same name twice is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
     },
     {
       "at": "11:4",
       "completion": [
-        "values"
+        "value"
+      ]
+    },
+    {
+      "at": "12:5",
+      "hover": "The type of the value, written as for an [OpenTofu variable](https://opentofu.org/docs/language/values/variables/#type-constraints), e.g. `map(string)` or `object({ size = optional(number, 1) })`. Write the type without quotes, since `\"string\"` is an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "12:6",
+      "completion": [
+        "type"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "The value to use when nothing sets it, or when it is set to `null` and `nullable` is `false`. Without a default, the value is required. A `null` default needs `nullable = true`. The default has to be a constant, so it can't read `local`, `values`, or `dependency`, or call a function.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/values/#value)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "default",
+        "description"
       ]
     },
     {
@@ -39,8 +103,28 @@
       ]
     },
     {
+      "at": "18:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "18:15",
       "hover": "Returns the absolute path of the root of the Git repository.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_repo_root/)"
+    },
+    {
+      "at": "19:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "19:4",
+      "completion": [
+        "path"
+      ]
     },
     {
       "at": "19:19",
@@ -60,6 +144,10 @@
         "values.instance_count",
         "values.name"
       ]
+    },
+    {
+      "at": "21:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the unit's `terragrunt.hcl` file. The unit reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the unit's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#values)"
     },
     {
       "at": "21:4",

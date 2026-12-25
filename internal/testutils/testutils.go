@@ -214,6 +214,19 @@ const DocsCommandsVariable = "# commands\n\n" +
 	"- [`commands.accept_parallelism`](/reference/hcl/variables/commands/accept_parallelism/): Accept `-parallelism`.\n" +
 	"- [`commands.accept_vars`](/reference/hcl/variables/commands/accept_vars/): Accept `-var`.\n"
 
+// DocsDependencyBlock is the attribute section of the dependency block that [NewDocs] starts from.
+const DocsDependencyBlock = "## Attributes\n\n" +
+	"### `config_path`\n\n" +
+	"The directory of the unit to read.\n\n" +
+	"- **Type:** `string`\n\n" +
+	"### `enabled`\n\n" +
+	"When false, Terragrunt ignores the block.\n\n" +
+	"### `mock_outputs`\n\n" +
+	"Outputs to use when the dependency has none.\n\n" +
+	"## Blocks\n\n" +
+	"### `expansion`\n\n" +
+	"Repeats the block once per element.\n"
+
 // DocsSnapshot returns a snapshot holding [DocsUnitsIndex], [DocsStacksIndex] and the page of each variable.
 func DocsSnapshot() fstest.MapFS {
 	return fstest.MapFS{
@@ -221,6 +234,7 @@ func DocsSnapshot() fstest.MapFS {
 		"stacks.md":             {Data: []byte(DocsStacksIndex)},
 		"variables/commands.md": {Data: []byte(DocsCommandsVariable)},
 		"variables/path.md":     {Data: []byte(DocsPathVariable)},
+		"blocks/dependency.md":  {Data: []byte(DocsDependencyBlock)},
 	}
 }
 

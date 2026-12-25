@@ -13,6 +13,107 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "3:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "3:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "4:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "4:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "Runs a command after `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "after_hook"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook after. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `terragrunt-read-config`, `init-from-module`, and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "12:3",
+      "hover": "Runs a command when `tofu`/`terraform` fails with an error that matches one of `on_errors`. Error hooks run after the before and after hooks.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "12:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "The `tofu`/`terraform` commands whose errors trigger the hook. Use `init-from-module` to catch errors while Terragrunt downloads `source`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "The command to run and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "15:5",
+      "hover": "Regular expressions matched against the error message, e.g. `[\".*\"]` for any error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "15:6",
+      "completion": [
+        "on_errors"
+      ]
+    },
+    {
       "at": "19:1",
       "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
     },
@@ -20,6 +121,40 @@
       "at": "19:2",
       "completion": [
         "dependency"
+      ]
+    },
+    {
+      "at": "20:3",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "20:4",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "21:3",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "21:4",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "22:3",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "22:4",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
       ]
     }
   ],

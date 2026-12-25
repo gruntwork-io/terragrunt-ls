@@ -12,8 +12,15 @@
     },
     {
       "at": "4:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-merge-precedence/catalog/units/target/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -23,9 +30,37 @@
       ]
     },
     {
-      "at": "9:8",
+      "at": "5:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "5:4",
       "completion": [
-        "values"
+        "path"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "8:5",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "8:6",
+      "completion": [
+        "iam_assume_role_duration",
+        "iam_assume_role_session_name",
+        "iam_role",
+        "iam_web_identity_token",
+        "inputs"
       ]
     }
   ],

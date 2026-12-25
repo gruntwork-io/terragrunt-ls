@@ -23,6 +23,26 @@
       ]
     },
     {
+      "at": "6:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "Copies the `.terraform.lock.hcl` file from the OpenTofu/Terraform working directory back to the unit's directory. Set it to `false` to keep the lock file out of the unit's directory, e.g. when you don't commit it. See [Lock files](https://docs.terragrunt.com/features/units/lock-files).\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `true`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#copy_terraform_lock_file)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "copy_terraform_lock_file"
+      ]
+    },
+    {
       "at": "10:1",
       "hover": "Stops the destroy and run --all destroy commands from destroying a unit's resources.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/prevent_destroy/)"
     },
@@ -40,6 +60,16 @@
       "at": "12:2",
       "completion": [
         "include"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "path"
       ]
     },
     {

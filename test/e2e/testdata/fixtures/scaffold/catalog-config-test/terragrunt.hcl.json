@@ -3,6 +3,36 @@
     {
       "at": "2:1",
       "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
+    },
+    {
+      "at": "3:3",
+      "hover": "URLs of module catalogs. Each is a local path or a remote URL, e.g. a GitHub repository. Relative paths resolve against the configuration file.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#urls)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "urls"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Disables shell commands in Boilerplate templates during scaffolding. The `--no-shell` flag overrides it.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#no_shell)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "no_shell"
+      ]
+    },
+    {
+      "at": "5:3",
+      "hover": "Disables hooks in Boilerplate templates during scaffolding. The `--no-hooks` flag overrides it.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#no_hooks)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "no_hooks"
+      ]
     }
   ],
   "formats": true

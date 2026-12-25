@@ -13,6 +13,208 @@
       ]
     },
     {
+      "at": "4:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "5:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "5:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "6:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "6:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "7:5",
+      "hover": "Runs the hook even when an earlier hook failed.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "7:6",
+      "completion": [
+        "run_on_error"
+      ]
+    },
+    {
+      "at": "13:3",
+      "hover": "Runs a command before `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "13:4",
+      "completion": [
+        "before_hook"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook before. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `init-from-module` and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "15:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "15:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "16:5",
+      "hover": "Runs the hook even when an earlier hook failed.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#before_hook)"
+    },
+    {
+      "at": "16:6",
+      "completion": [
+        "run_on_error"
+      ]
+    },
+    {
+      "at": "21:3",
+      "hover": "Runs a command after `tofu`/`terraform` runs one of the commands you list. Hooks run in the order you declare them. See [Hooks](https://docs.terragrunt.com/features/units/hooks).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "21:4",
+      "completion": [
+        "after_hook"
+      ]
+    },
+    {
+      "at": "22:5",
+      "hover": "The `tofu`/`terraform` commands to run the hook after. It also takes the [hook commands](https://docs.terragrunt.com/reference/hcl/blocks/terraform#hook-commands) `terragrunt-read-config`, `init-from-module`, and `init`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "22:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "23:5",
+      "hover": "The command to run and its arguments, e.g. `[\"echo\", \"Foo\"]` runs `echo Foo`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "23:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "24:5",
+      "hover": "Runs the hook even when an earlier hook or the `tofu`/`terraform` command failed.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#after_hook)"
+    },
+    {
+      "at": "24:6",
+      "completion": [
+        "run_on_error"
+      ]
+    },
+    {
+      "at": "27:3",
+      "hover": "Runs a command when `tofu`/`terraform` fails with an error that matches one of `on_errors`. Error hooks run after the before and after hooks.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "27:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "28:5",
+      "hover": "The `tofu`/`terraform` commands whose errors trigger the hook. Use `init-from-module` to catch errors while Terragrunt downloads `source`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "28:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "29:5",
+      "hover": "The command to run and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "29:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "30:5",
+      "hover": "Regular expressions matched against the error message, e.g. `[\".*\"]` for any error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "30:6",
+      "completion": [
+        "on_errors"
+      ]
+    },
+    {
+      "at": "33:3",
+      "hover": "Runs a command when `tofu`/`terraform` fails with an error that matches one of `on_errors`. Error hooks run after the before and after hooks.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "33:4",
+      "completion": [
+        "error_hook",
+        "extra_arguments"
+      ]
+    },
+    {
+      "at": "34:5",
+      "hover": "The `tofu`/`terraform` commands whose errors trigger the hook. Use `init-from-module` to catch errors while Terragrunt downloads `source`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "34:6",
+      "completion": [
+        "commands"
+      ]
+    },
+    {
+      "at": "35:5",
+      "hover": "The command to run and its arguments.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "35:6",
+      "completion": [
+        "execute"
+      ]
+    },
+    {
+      "at": "36:5",
+      "hover": "Regular expressions matched against the error message, e.g. `[\".*\"]` for any error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#error_hook)"
+    },
+    {
+      "at": "36:6",
+      "completion": [
+        "on_errors"
+      ]
+    },
+    {
       "at": "40:1",
       "hover": "Merges another Terragrunt configuration file into this one, e.g. a root.hcl that every unit shares.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/)"
     },
@@ -20,6 +222,16 @@
       "at": "40:2",
       "completion": [
         "include"
+      ]
+    },
+    {
+      "at": "41:3",
+      "hover": "The configuration file to include, often found with [`find_in_parent_folders`](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders). A relative path resolves against the directory of the file that declares the `include`.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/include/#path)"
+    },
+    {
+      "at": "41:4",
+      "completion": [
+        "path"
       ]
     },
     {

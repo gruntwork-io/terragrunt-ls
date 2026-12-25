@@ -11,6 +11,26 @@
         "terraform_binary",
         "terraform_version_constraint"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "Where to fetch the OpenTofu/Terraform module from. It takes the same syntax as an OpenTofu/Terraform [module source](https://opentofu.org/docs/language/modules/sources/), e.g. a local path or a Git URL with a `ref`, plus `tfr://` registry sources and `oci://` sources. Terragrunt downloads the whole repository, the part before `//`, so relative paths between modules in it keep working. See [Module sources](https://docs.terragrunt.com/reference/hcl/blocks/terraform#module-sources).\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#source)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Glob patterns for files to copy into the OpenTofu/Terraform working directory that Terragrunt would otherwise skip, e.g. hidden files such as `.python-version`. Patterns are relative to the source directory. With the [`symlinks`](https://docs.terragrunt.com/reference/experiments/active#symlinks) experiment, a pattern can name a symlinked directory, and Terragrunt copies the link target's contents. It skips a link that points back at a directory it's already copying, or at a parent of one, and logs a warning.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#include_in_copy)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "include_in_copy"
+      ]
     }
   ],
   "formats": false

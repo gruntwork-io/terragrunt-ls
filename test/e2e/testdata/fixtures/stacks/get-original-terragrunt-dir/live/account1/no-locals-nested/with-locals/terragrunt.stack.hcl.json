@@ -25,8 +25,32 @@
       ]
     },
     {
+      "at": "6:3",
+      "hover": "Where to fetch the stack's `terragrunt.stack.hcl` file from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#source)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "source"
+      ]
+    },
+    {
       "at": "6:12",
       "hover": "Returns the absolute path of the nearest file or directory with a given name in a folder above the configuration.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/find_in_parent_folders/)"
+    },
+    {
+      "at": "7:3",
+      "hover": "The directory to generate the stack in, relative to the parent stack's `.terragrunt-stack` directory. Each stack in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#path)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "9:3",
+      "hover": "Values to write to a `terragrunt.values.hcl` file next to the generated `terragrunt.stack.hcl` file. The nested stack file reads each one as `values.<name>`. A `terragrunt.values.hcl` file in the stack's source supplies the values when the block sets none, and `values` replaces it otherwise.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/stack/#values)"
     },
     {
       "at": "9:4",

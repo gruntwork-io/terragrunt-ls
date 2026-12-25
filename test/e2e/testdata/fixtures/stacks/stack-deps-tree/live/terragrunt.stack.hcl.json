@@ -12,14 +12,31 @@
     },
     {
       "at": "14:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-d/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "14:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "14:13",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-d/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "15:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "15:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -34,14 +51,31 @@
     },
     {
       "at": "19:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-e/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "19:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "19:13",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-e/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "20:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "20:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -56,14 +90,31 @@
     },
     {
       "at": "24:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "24:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "24:13",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-c/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "25:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "25:4",
+      "completion": [
+        "path"
       ]
     },
     {
@@ -78,8 +129,15 @@
     },
     {
       "at": "29:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-b/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "29:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -89,15 +147,125 @@
       ]
     },
     {
-      "at": "38:10",
+      "at": "30:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "30:4",
       "completion": [
-        "values"
+        "path"
       ]
     },
     {
-      "at": "47:10",
+      "at": "32:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "32:4",
       "completion": [
-        "values"
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "33:5",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "33:6",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "34:7",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "34:8",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "36:7",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "36:8",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "37:7",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "37:8",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "42:5",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "42:6",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "43:7",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "43:8",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "45:7",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "45:8",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "46:7",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "46:8",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "51:5",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "51:6",
+      "completion": [
+        "iam_assume_role_duration",
+        "iam_assume_role_session_name",
+        "iam_role",
+        "iam_web_identity_token",
+        "inputs"
       ]
     },
     {
@@ -112,8 +280,15 @@
     },
     {
       "at": "59:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-tree/catalog/units/unit-a/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "59:4",
+      "completion": [
+        "source"
       ]
     },
     {
@@ -123,15 +298,125 @@
       ]
     },
     {
-      "at": "68:10",
+      "at": "60:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "60:4",
       "completion": [
-        "values"
+        "path"
       ]
     },
     {
-      "at": "77:10",
+      "at": "62:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "62:4",
       "completion": [
-        "values"
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "63:5",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "63:6",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "64:7",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "64:8",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "66:7",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "66:8",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "67:7",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "67:8",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "72:5",
+      "hover": "Reads another unit's outputs, and runs that unit first in a run queue.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/)"
+    },
+    {
+      "at": "72:6",
+      "completion": [
+        "dependency"
+      ]
+    },
+    {
+      "at": "73:7",
+      "hover": "The directory of the unit to read, relative to this unit's directory. A directory with a `terragrunt.stack.hcl` file reads every unit the stack generates. See [Depending on a stack](https://docs.terragrunt.com/reference/hcl/blocks/dependency#depending-on-a-stack). Setting it to a file is deprecated. See the [`dependency-config-path-file`](https://docs.terragrunt.com/reference/strict-controls/active#dependency-config-path-file) strict control.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#config_path)"
+    },
+    {
+      "at": "73:8",
+      "completion": [
+        "config_path"
+      ]
+    },
+    {
+      "at": "75:7",
+      "hover": "The commands that can use `mock_outputs`, e.g. `[\"validate\", \"plan\"]`. When it's unset, every command can. Any other command gets no mock values, so `apply` can't run with them.\n- **Type:** `list(string)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs_allowed_terraform_commands)"
+    },
+    {
+      "at": "75:8",
+      "completion": [
+        "mock_outputs_allowed_terraform_commands",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "76:7",
+      "hover": "Outputs to use when the dependency has none, e.g. before its first `apply`, so this unit can run `plan`.\n- **Type:** `map(any)`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/dependency/#mock_outputs)"
+    },
+    {
+      "at": "76:8",
+      "completion": [
+        "mock_outputs",
+        "mock_outputs_merge_strategy_with_state",
+        "mock_outputs_merge_with_state"
+      ]
+    },
+    {
+      "at": "81:5",
+      "hover": "Sets the input variables Terragrunt passes to OpenTofu/Terraform.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/attributes/inputs/)"
+    },
+    {
+      "at": "81:6",
+      "completion": [
+        "iam_assume_role_duration",
+        "iam_assume_role_session_name",
+        "iam_role",
+        "iam_web_identity_token",
+        "inputs"
       ]
     }
   ],

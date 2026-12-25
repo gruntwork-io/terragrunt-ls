@@ -5,6 +5,26 @@
       "hover": "Configures the module catalogs that the catalog and scaffold commands read.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/)"
     },
     {
+      "at": "2:3",
+      "hover": "URLs of module catalogs. Each is a local path or a remote URL, e.g. a GitHub repository. Relative paths resolve against the configuration file.\n- **Type:** `list(string)`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#urls)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "urls"
+      ]
+    },
+    {
+      "at": "3:3",
+      "hover": "Path to the [Boilerplate](https://github.com/gruntwork-io/boilerplate) template to scaffold with when a module has no `.boilerplate` directory of its own.\n- **Type:** `string`\n- **Required:** No\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/catalog/#default_template)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "default_template"
+      ]
+    },
+    {
       "at": "3:25",
       "hover": "Returns the absolute path of an included file's directory.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/functions/get_parent_terragrunt_dir/)"
     }

@@ -12,14 +12,93 @@
     },
     {
       "at": "5:3",
+      "hover": "Where to fetch the unit's configuration from, in the same syntax as the `source` attribute of the [`terraform`](https://docs.terragrunt.com/reference/hcl/blocks/terraform/) block. The [`--source-map`](https://docs.terragrunt.com/reference/cli/commands/run#source-map) flag can replace it.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#source)",
       "definition": [
         "stacks/stack-deps-arbitrary-retry/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "source"
       ]
     },
     {
       "at": "5:13",
       "definition": [
         "stacks/stack-deps-arbitrary-retry/catalog/units/svc/terragrunt.hcl:1:1-1:1"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "The directory to generate the unit in, relative to the stack's `.terragrunt-stack` directory. Each unit in a stack file needs its own path. Terragrunt rejects an absolute path and a path that leaves the stack directory.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/unit/#path)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "8:3",
+      "hover": "Adds dependencies and other configuration to a unit or stack when Terragrunt generates it.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/autoinclude/)"
+    },
+    {
+      "at": "8:4",
+      "completion": [
+        "autoinclude"
+      ]
+    },
+    {
+      "at": "9:5",
+      "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "9:6",
+      "completion": [
+        "engine",
+        "errors",
+        "exclude"
+      ]
+    },
+    {
+      "at": "10:7",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "10:8",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "11:9",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "11:10",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "12:9",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "12:10",
+      "completion": [
+        "sleep_interval_sec"
+      ]
+    },
+    {
+      "at": "13:9",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "13:10",
+      "completion": [
+        "retryable_errors"
       ]
     }
   ],

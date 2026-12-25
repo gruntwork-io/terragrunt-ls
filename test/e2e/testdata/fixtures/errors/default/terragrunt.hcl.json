@@ -11,8 +11,98 @@
       ]
     },
     {
+      "at": "2:3",
+      "hover": "The flag's value when no `--feature` flag or `TG_FEATURE` environment variable sets it. It's an expression, so it can call a function, e.g. `run_cmd` to ask an external feature flag service.\n- **Type:** `any`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/feature/#default)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "default"
+      ]
+    },
+    {
       "at": "5:1",
       "hover": "Retries or ignores errors from OpenTofu/Terraform commands and source downloads that match patterns you set.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/)"
+    },
+    {
+      "at": "9:3",
+      "hover": "Runs the command again when its error matches one of `retryable_errors`. [`--no-auto-retry`](https://docs.terragrunt.com/reference/cli/commands/run#no-auto-retry) turns off retries for a run.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "9:4",
+      "completion": [
+        "retry"
+      ]
+    },
+    {
+      "at": "10:5",
+      "hover": "Regular expressions for the errors to retry. A pattern that starts with `!` keeps a matching error from being retried. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "10:6",
+      "completion": [
+        "retryable_errors"
+      ]
+    },
+    {
+      "at": "13:5",
+      "hover": "How many times to run the command in total, the first run included, e.g. `3` for up to two retries. It must be at least `1`.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "13:6",
+      "completion": [
+        "max_attempts"
+      ]
+    },
+    {
+      "at": "14:5",
+      "hover": "Seconds to wait between attempts.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#retry)"
+    },
+    {
+      "at": "14:6",
+      "completion": [
+        "sleep_interval_sec"
+      ]
+    },
+    {
+      "at": "18:3",
+      "hover": "Treats a matching error as success. Terragrunt logs a warning with `message` and carries on.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "18:4",
+      "completion": [
+        "ignore"
+      ]
+    },
+    {
+      "at": "20:5",
+      "hover": "Regular expressions for the errors to ignore. A pattern that starts with `!` keeps a matching error from being ignored. See [Matching errors](https://docs.terragrunt.com/reference/hcl/blocks/errors#matching-errors).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "20:6",
+      "completion": [
+        "ignorable_errors"
+      ]
+    },
+    {
+      "at": "24:5",
+      "hover": "The warning Terragrunt logs when it ignores an error.\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "24:6",
+      "completion": [
+        "message"
+      ]
+    },
+    {
+      "at": "26:5",
+      "hover": "Values Terragrunt writes as JSON to `error-signals.json` in the unit's directory when it ignores an error. See [Error signals](https://docs.terragrunt.com/reference/hcl/blocks/errors#error-signals).\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/errors/#ignore)"
+    },
+    {
+      "at": "26:6",
+      "completion": [
+        "signals"
+      ]
     }
   ],
   "formats": false

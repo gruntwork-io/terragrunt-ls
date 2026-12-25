@@ -11,6 +11,16 @@
         "terraform_binary",
         "terraform_version_constraint"
       ]
+    },
+    {
+      "at": "2:3",
+      "hover": "Copies the `.terraform.lock.hcl` file from the OpenTofu/Terraform working directory back to the unit's directory. Set it to `false` to keep the lock file out of the unit's directory, e.g. when you don't commit it. See [Lock files](https://docs.terragrunt.com/features/units/lock-files).\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `true`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/terraform/#copy_terraform_lock_file)"
+    },
+    {
+      "at": "2:4",
+      "completion": [
+        "copy_terraform_lock_file"
+      ]
     }
   ],
   "formats": false

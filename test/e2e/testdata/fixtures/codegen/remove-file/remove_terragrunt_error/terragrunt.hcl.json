@@ -9,6 +9,58 @@
       "completion": [
         "generate"
       ]
+    },
+    {
+      "at": "3:3",
+      "hover": "The file to write. A relative path resolves against the directory where Terragrunt runs OpenTofu/Terraform.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#path)"
+    },
+    {
+      "at": "3:4",
+      "completion": [
+        "path"
+      ]
+    },
+    {
+      "at": "4:3",
+      "hover": "Turns off the block, so Terragrunt doesn't write the file. `if_disabled` sets what happens to a file already at `path`.\n- **Type:** `bool`\n- **Required:** No\n- **Default:** `false`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#disable)"
+    },
+    {
+      "at": "4:4",
+      "completion": [
+        "disable",
+        "disable_signature"
+      ]
+    },
+    {
+      "at": "5:3",
+      "hover": "What to do with a file at `path` when `disable` is `true`. `remove` deletes it, `remove_terragrunt` deletes it only if Terragrunt generated it and fails otherwise, and `skip` leaves it.\n- **Type:** `string`\n- **Required:** No\n- **Default:** `\"skip\"`\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_disabled)"
+    },
+    {
+      "at": "5:4",
+      "completion": [
+        "if_disabled"
+      ]
+    },
+    {
+      "at": "6:3",
+      "hover": "What to do when a file exists at `path`. `overwrite` replaces it, `overwrite_terragrunt` replaces it only if Terragrunt generated it and fails otherwise, `skip` leaves it as it is, and `error` fails.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#if_exists)"
+    },
+    {
+      "at": "6:4",
+      "completion": [
+        "if_exists"
+      ]
+    },
+    {
+      "at": "7:3",
+      "hover": "The contents of the file.\n- **Type:** `string`\n- **Required:** Yes\n\n[Terragrunt docs](https://docs.terragrunt.com/reference/hcl/blocks/generate/#contents)"
+    },
+    {
+      "at": "7:4",
+      "completion": [
+        "comment_prefix",
+        "contents"
+      ]
     }
   ],
   "formats": false

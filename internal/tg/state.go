@@ -285,6 +285,10 @@ func (s *State) docsHover(ctx context.Context, st *store.Store, position protoco
 		return "", false
 	}
 
+	if kind == docs.KindBlock || kind == docs.KindAttribute {
+		cfg = hover.MemberConfig(st, position, cfg)
+	}
+
 	return s.Docs.Hover(ctx, cfg, kind, name)
 }
 
